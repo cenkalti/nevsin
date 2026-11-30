@@ -1,173 +1,221 @@
 # Bugün Ne Oldu?
 
-*29 November 2026 tarihli günlük haber raporu - 8 haber birleştirildi*
+*30 November 2026 tarihli günlük haber raporu - 10 haber birleştirildi*
 
-## 1. Fon Soruşturmasında Ödemeler ve Şeffaflık Tartışması
+## 1. İmamoğlu’nun Yeni Diplomasıyla Adaylık Tartışması Yenilendi
 
-- Fon soruşturmasında 638 şüpheli bulunduğu, 138 kişinin tutuklandığı açıklandı.
-- Yetkililer, yatırımcılara nakit ve varlıklarla yaklaşık 199,25 milyar lira ödendiğini bildirdi.
-- Yaklaşık 54 bin yatırımcının ödemesinin eksik kaldığı, 9 bininin ödeme alamadığı belirtiliyor.
-- Yatırımcılar, ödemelerin el koyma tarihinden sonra düşen fiyatlarla hesaplanmasına itiraz ediyor.
-- Gönüllü iadelerle 45,36 milyar lira toplandığı, yurtdışında 13 milyarın dondurulduğu açıklandı.
-- Ramazan Başak ve Ahmet Şık, soruşturmanın kurumsal bağlantılarının araştırılmasını istiyor.
-- Yaklaşık 188 milyarlık haksız kazanç sağladığı açıklanan 214 kişinin isimleri isteniyor.
-- Metropol araştırmasında katılımcıların yüzde 65,7’si iktidarın krizi aydınlatma çabasını başarısız buldu.
-- SPK, A1 Capital Portföy ve Pardus'un 26 fonunun 30 Kasım’da açılmasını onayladı.
-- Merkez Bankası, Mustafa Yazıcı’ya ait Fintlix şirketinin faaliyet iznini iptal etti.
+- İmamoğlu’nun İstanbul Üniversitesi diplomasının iptali ardından Belçika’dan yeni diploma aldığı açıklandı.
+- Brüksel’deki VUB, İmamoğlu’nun işletme ekonomisinden 2 Temmuz 2026’da mezuniyetini doğruladı.
+- Suat Özçağdaş, üniversitenin 24 dersi saydığını, altı dersin tamamlandığını söyledi.
+- Üniversite, tutukluluk nedeniyle bazı sınavlar yerine bireysel yazılı ödevler uygulandığını belirtti.
+- Üniversite, eğitim sürecindeki uyarlamaların akademik mezuniyet koşullarını değiştirmediğini özellikle vurguladı.
+- Özgür Özel, diplomanın aslını ve noter onaylı Türkçe çevirisini kamuoyuna sundu.
+- Ankara Cumhuriyet Başsavcılığı, diploma belgeleriyle ilgili resmi belgede sahtecilik soruşturması başlattı.
+- Soruşturma kapsamında belgeyi çeviren tercüman ve noterin ifadelerine başvurulduğu aktarıldı.
+- Yeni diplomanın YÖK tarafından denk sayılıp sayılmayacağı ve adaylığa etkisi belirsiz.
+- Özel adaylıkta engel bulunmadığını savunurken, diğer davalardan siyasi yasak ihtimali sürüyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=FlsY2ueuFIo&t=72s) (⏱️ 01:12-53:24)
-- [Murat Yetkin](https://www.youtube.com/watch?v=rvLI-M2tXow&t=11s) (⏱️ 00:11-18:18)
-- [Inan Demirel](https://www.youtube.com/watch?v=qkbUtHf4gj4&t=1966s) (⏱️ 32:46-37:30)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=Xib-id_bqdE&t=1196s) (⏱️ 19:56-20:45)
-- [Serdar Akinan](https://www.youtube.com/watch?v=b4QrILt0p3E) (⏱️ 00:00-02:34)
-- [Hilal Koylu](https://www.youtube.com/watch?v=jyLMfiVENuU&t=129s) (⏱️ 02:09-10:29)
+- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=jGitRA1ZyF0&t=132s) (⏱️ 02:12-09:49)
+- [Rusen Cakir](https://www.youtube.com/watch?v=LJfvXmBpAMU&t=1s) (⏱️ 00:01-56:55)
+- [Cigdem Toker](https://www.youtube.com/watch?v=0Y4Se8iqMO4&t=14s) (⏱️ 00:14-14:55)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=T_A3MGf_2so&t=92s) (⏱️ 01:32-15:33)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=bbfDAMIREsI&t=484s) (⏱️ 08:04-08:58)
+- [Onlar TV](https://www.youtube.com/watch?v=aXmVVhH68QA&t=57s) (⏱️ 00:57-13:44)
+- [Hilal Koylu](https://www.youtube.com/watch?v=0SmqyeXMDZk&t=13s) (⏱️ 00:13-30:59)
+- [Murat Yetkin](https://www.youtube.com/watch?v=PtXauCjxYsU&t=12s) (⏱️ 00:12-14:58)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=TC6LAEr2Elo) (⏱️ 00:00-12:06)
+- [Inan Demirel](https://www.youtube.com/watch?v=XBVRWYdxnKE&t=360s) (⏱️ 06:00-09:55)
+- [Unsal Unlu](https://www.youtube.com/watch?v=hSzpxMGEpWg&t=1241s) (⏱️ 20:41-21:17)
 
 ---
 
-## 2. Özgür Özel’in Adaylık Açıklaması Merak Uyandırdı
+## 2. Fon Soruşturmasında Açıklanmayan Liste ve Şeffaflık Tartışması
 
-- Özgür Özel, 4 Aralık'ta Ankara'da adaylık konusunda açıklama yapacağını duyurdu.
-- Özel'in ayrıntılarını paylaşmadığı açıklamanın fon soruşturmasını gölgeleyebileceği eleştirileri de yapıldı.
-- Yorumcular, aday belirleme yönteminin açıklanabileceğini veya ortak aday çağrısı yapılabileceğini belirtti.
-- Mansur Yavaş, açıklamadan habersiz olduğunu ve Ankara'nın sorunlarına odaklandığını söyledi.
-- Zeyrek, Yavaş'ın tutumunun adaylık ihtimalini tamamen ortadan kaldırmadığını ifade etti.
-- Çakır, Yavaş'ın farklı seçmen gruplarından yeterli destek bulamayabileceğini öne sürdü.
-- İmamoğlu'nun adaylığında diploma davası ve Yüksek Seçim Kurulu'nun tutumu belirleyici görülüyor.
-- Sarıgül soruşturmasında Özel ve bazı milletvekilleri hakkında dokunulmazlık fezlekeleri hazırlandığı aktarıldı.
-- CHP'nin izleme komisyonuna katılmama kararı, DEM Parti ile gerilimi artırdı.
-- İBB Meclisi'nde dört üyenin AK Parti'ye katılması, siyasi denge tartışmalarını artırdı.
+- Fon soruşturmasında siyasi bağlantılar ve açıklanmayan isim listesi tartışılıyor.
+- Cevdet Yılmaz, SPK'nın yayımladıkları dışında başka liste bulunmadığını söyledi.
+- Soruşturmada eski BDDK başmurakıbı Sinan Çam dahil 14 kişiye gözaltı kararı verildi.
+- 214 kişi ve şirketin 187 milyar liralık haksız kazanç sağladığı iddia edildi.
+- 95 kişi ve şirketin yaklaşık 45 milyar lirayı iade ettiği aktarıldı.
+- Serdar Turhan'ın İngiltere'de dondurulan 29,2 milyon sterlini için iade başvurusu yapıldığı aktarıldı.
+- Şahap Kavcıoğlu'nun soruşturma iznine rağmen henüz ifadeye çağrılmadığı belirtildi.
+- Ahmet Şık, siyasi bağlantıların ve yatırımcıların araştırılması için önerge verdi.
+- Saadet Partisi'nin isimlerin açıklanması talebiyle başlattığı kampanya dört milyon imzayı aştı.
+- Uzmanlar, eksik ödemelerin piyasadaki nakit sıkışıklığını ve ekonomik sorunları artırdığını belirtiyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=Xib-id_bqdE&t=132s) (⏱️ 02:12-04:09)
-- [Inan Demirel](https://www.youtube.com/watch?v=qkbUtHf4gj4&t=14s) (⏱️ 00:14-03:08)
-- [Hilal Koylu](https://www.youtube.com/watch?v=jyLMfiVENuU&t=1486s) (⏱️ 24:46-33:51)
-- [Rusen Cakir](https://www.youtube.com/watch?v=sqmazgt7GUc&t=5s) (⏱️ 00:05-10:43)
+- [Rusen Cakir](https://www.youtube.com/watch?v=KS7VMrwWGdg&t=7s) (⏱️ 00:07-11:47)
+- [Unsal Unlu](https://www.youtube.com/watch?v=yomA1OKcNdM&t=112s) (⏱️ 01:52-18:13)
+- [Inan Demirel](https://www.youtube.com/watch?v=XBVRWYdxnKE&t=1935s) (⏱️ 32:15-37:37)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=dRlCjbwzKfc&t=3384s) (⏱️ 56:24-60:39)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=bbfDAMIREsI&t=1110s) (⏱️ 18:30-19:35)
+- [Hilal Koylu](https://www.youtube.com/watch?v=sWFpFtCgD7U&t=168s) (⏱️ 02:48-09:15)
+- [Onlar TV](https://www.youtube.com/watch?v=aXmVVhH68QA&t=827s) (⏱️ 13:47-41:36)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=T_A3MGf_2so&t=2962s) (⏱️ 49:22-55:38)
+- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=jGitRA1ZyF0&t=1332s) (⏱️ 22:12-24:27)
 
 ---
 
-## 3. Ekonomi Politikaları ve Seçim Takvimi Tartışılıyor
+## 3. Halk TV Soruşturmasında Ece Üner’e Ev Hapsi
 
-- Şimşek dönemindeki yüksek faizlerin vatandaşların kredi maliyetlerini artırdığı savunuldu.
-- Kısa vadeli dış borcun yüzde 13,3 artarak 238 milyar dolara ulaştığı belirtildi.
-- Bütçe açığının 2,3 trilyona, faiz ödemelerinin 2,5 trilyon liraya ulaştığı aktarıldı.
-- Yıllık enflasyonun yüzde 39,59'dan yüzde 29,77'ye gerilemesi yorumcular tarafından yetersiz bulundu.
-- Gelecek yıl faiz giderlerinin yaklaşık 3,975 trilyon lira hedeflendiği aktarıldı.
-- Kozanoğlu, çalışanları ve emeklileri zorlayan ekonominin 2028'e kadar toparlanamayabileceğini değerlendirdi.
-- Şimşek bütçenin 2028'e göre hazırlandığını, Yılmaz seçimin öne alınabileceğini belirtti.
-- Zeyrek, milletvekillerinin topluca istifasının erken seçim yaratmayabileceği uyarısında bulundu.
-- IMF'nin yüksek emekli gelirlerine vergi ve emeklilik koşullarında değerlendirme önerdiği aktarıldı.
-- Zeyrek, emeklilere vergi uygulanacaksa milletvekili ve bakan emeklilerinden başlanmasını savundu.
+- Halk TV soruşturmasında gözaltına alınan dokuz kişi arasında iki gazeteci bulunuyordu.
+- Ece Üner ve Deniz Bayramoğlu, günlerce gözaltında tutulduktan sonra adliyeye sevk edildi.
+- Savcılıkta ifadeleri alınan gazetecilere, para karşılığında yanıltıcı haber yapmak suçlaması yöneltildi.
+- Maaşlarının bir bölümünün bankadan, kalanının elden ödendiği iddia edildi.
+- Ece Üner’e ev hapsi, Deniz Bayramoğlu’na yurt dışı yasağı getirildi.
+- Çiftin çocuklarının önünde gözaltına alınmasının yaratabileceği psikolojik etkilere dikkat çekildi.
+- Timur Soykan, gazetecilerin mesleklerini yaptıkları için cezalandırıldığını savunarak gözaltılara tepki gösterdi.
+- Yorumcular, gazetecilere yönelik işlemlerde masumiyet ilkesinin gözetilmediğini ve baskının arttığını savundu.
+- Murat Ağırel’in cezaevinde soğuktan rahatsızlandığı ve kilo kaybettiği de aktarıldı.
+- Mustafa Balcı ve Şaban Sevinç’in haftalarca tutukluluğun ardından beraat ettiği belirtildi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Bahar Feyzan](https://www.youtube.com/watch?v=Lkih33SITE4) (⏱️ 00:00-07:20)
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=jq4u5tbo3Uo&t=1591s) (⏱️ 26:31-29:03)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=Xib-id_bqdE&t=1498s) (⏱️ 24:58-25:48)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=bbfDAMIREsI&t=2936s) (⏱️ 48:56-50:55)
+- [Onlar TV](https://www.youtube.com/watch?v=aXmVVhH68QA&t=2910s) (⏱️ 48:30-52:58)
+- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=jGitRA1ZyF0&t=680s) (⏱️ 11:20-13:21)
+- [Hilal Koylu](https://www.youtube.com/watch?v=0SmqyeXMDZk&t=1862s) (⏱️ 31:02-31:26)
+- [Inan Demirel](https://www.youtube.com/watch?v=XBVRWYdxnKE&t=2472s) (⏱️ 41:12-42:56)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=dRlCjbwzKfc&t=3746s) (⏱️ 62:26-63:22)
 
 ---
 
-## 4. Şaban Sevinç ve Mustafa Balcı Tahliye Edildi
+## 4. Anketlerde Seçmen Tercihleri ve Adaylık Dengeleri
 
-- Gazeteciler Şaban Sevinç ve Mustafa Balcı'nın tahliye edildiği bildirildi.
-- Balcı'nın beraat ettiği, Sevinç'in yaklaşık bir yıl üç ay hapis aldığı aktarıldı.
-- Balcı, Osman Arıkan Nacar'ın Ömer Çelik'le fotoğrafını paylaştığı için tutuklandığını söyledi.
-- Balcı, cezaevinde 15 kilo verdiğini, haberlerinden pişman olmadığını belirtti.
-- Zeyrek, gazetecilerin tutukluluğunu hukuken açıklamanın zor olduğunu ifade etti.
-- Ece Üner, Deniz Bayramoğlu ve Kürşat Oğuz hakkında gözaltı kararı bildirildi.
-- Üner ve Bayramoğlu'nun gözaltında, Oğuz'un ise yurt dışında olduğu aktarıldı.
-- Demirel, gazetecilere yönelik gözaltıların basını korkutmayı amaçladığını öne sürdü.
-- Deniz Çakır, Özcan Deniz ve Burcu Özberk'in uyuşturucu testlerinin negatif çıktığı bildirildi.
-- Demirel, soruşturmalarda masumiyet karinesiyle kişilerin lekelenmeme hakkının gözetilmesini istedi.
+- Sonar’da seçmenlerin üçte birinden fazlasının tercih açıklamaması, sonuçların temkinli yorumlanmasını gerektiriyor.
+- Görüş belirtmeyenler dağıtıldığında AK Parti %29,7, Yeni Parti %28,2 aldı.
+- Sonar’da erken seçim isteyenler %61,6, partilerin temsilini yetersiz bulanlar yaklaşık %70.
+- Sonar katılımcılarının %70,4’ü son haftalarda kendi maddi durumlarının kötüleştiğini söyledi.
+- Sonar’da katılımcıların %71,9’u yatırım fonu krizinin iyi yönetilmediğini düşündüğünü belirtti.
+- Metropoll’de katılımcıların %92,1’i haksız kazanç sağlayan bürokratlarla siyasetçilerin açıklanmasını istedi.
+- Seda Demiralp’in paylaştığı araştırmada Mansur Yavaş’ın adaylar arasında önde olduğu aktarıldı.
+- Yavaş, seçim tarihi belirlenmeden adaylık senaryolarına katılmadığını, Ankara’ya odaklandığını söyledi.
+- Başka adayların yarışamadığı senaryoda, %40,5 destekli Özgür Özel’in öne çıkabileceği belirtildi.
+- Zeyrek, milletvekili ve belediye transferlerinin seçmen iradesini etkisizleştirdiğini savundu.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=Xib-id_bqdE&t=1871s) (⏱️ 31:11-31:54)
-- [Hilal Koylu](https://www.youtube.com/watch?v=jyLMfiVENuU&t=645s) (⏱️ 10:45-12:52)
-- [Inan Demirel](https://www.youtube.com/watch?v=qkbUtHf4gj4&t=1408s) (⏱️ 23:28-25:06)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=bbfDAMIREsI&t=538s) (⏱️ 08:58-10:36)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=pBvxQ94oEuo&t=526s) (⏱️ 08:46-11:17)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=exhY6klK0xw) (⏱️ 00:00-01:59)
+- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=jGitRA1ZyF0&t=12s) (⏱️ 00:12-02:07)
 
 ---
 
-## 5. Kartal’da Emek ve Adalet Mitingi
+## 5. Borç Yükü ve Hayat Pahalılığı Tartışılıyor
 
-- İstanbul Kartal Meydanı’nda işçiler ve emekçiler ortak taleplerle miting düzenliyor.
-- DİSK’e bağlı bazı sendikaların çağrısıyla başlayan mitinge katılımın genişlediği belirtiliyor.
-- Mitinge 130’dan fazla kuruluş, siyasi partiler, sanatçılar ve bilim insanları destek veriyor.
-- Gelirde ve vergide adalet, insanca yaşam ve hakça emeklilik isteniyor.
-- Katılımcılar demokratik özgürlükler ve emek hakları için ortak mücadele çağrısı yapıyor.
-- Yoksulluk, yolsuzluk, işçi ölümleri ve hak ihlalleri mitingin gündeminde bulunuyor.
-- Emeklilerin, işçilerin ve fon mağdurlarının birlikte mücadele etmesi gerektiği vurgulanıyor.
-- Mitinge destek verenler arasında yazarlar ve sivil toplum temsilcileri bulunuyor.
-- Sunucu, demokratik ve barışçıl eylemlerin halkın sesini duyurmadaki önemini vurguluyor.
-- Ankara’da 12 Aralık’ta benzer taleplerle başka bir miting yapılacağı belirtiliyor.
+- HGS borçlarının bildirim ulaşmadan başlatılan icra takipleriyle katlandığı iddia edildi.
+- Otoyol şirketlerinin dosyalarında siyasetçilerin yakınlarının görev aldığı iddiaları gündeme getirildi.
+- Cevdet Yılmaz, yeğeni olduğu öne sürülen avukata aracılık yapmadığını söyledi.
+- Şimşek, vergi borçlarında yıllık erteleme faizinin yüzde 29'dan 18'e indirileceğini açıkladı.
+- Vergi borçlarının 72 aya kadar taksitlendirilebileceği de ayrıca açıklandı.
+- Kredi kartı borçlarının faizine eklenen yüzde 30 verginin kaldırılması istendi.
+- Borç kolaylıklarından yararlanacak kişilerin hangi ölçütlerle belirleneceğinin açıklanması da istendi.
+- Elektrik faturalarında enerjinin yüzde 15, dağıtımın yüzde 75 pay aldığı belirtildi.
+- Elektrik dağıtım ücretlerinin son beş yılda yüzde 880 arttığı aktarıldı.
+- Yaklaşık 600 bin sığır ithalatına rağmen et fiyatlarının düşmediği belirtildi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=jq4u5tbo3Uo&t=16s) (⏱️ 00:16-05:26)
-- [Inan Demirel](https://www.youtube.com/watch?v=qkbUtHf4gj4&t=2366s) (⏱️ 39:26-40:08)
-- [Hilal Koylu](https://www.youtube.com/watch?v=jyLMfiVENuU&t=50s) (⏱️ 00:50-02:08)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=pBvxQ94oEuo&t=2190s) (⏱️ 36:30-37:56)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=bbfDAMIREsI&t=1921s) (⏱️ 32:01-34:00)
+- [Onlar TV](https://www.youtube.com/watch?v=aXmVVhH68QA&t=2638s) (⏱️ 43:58-48:26)
 
 ---
 
-## 6. Kamu Görevlerinde Liyakat ve Yakınlık Tartışması
+## 6. Kartal’da İşçilerden Adalet ve Geçim Talebi
 
-- Yusuf Kenan Bağır’ın Bankacılık Düzenleme ve Denetleme Kurumu Başkanlığına atandığı açıklandı.
-- Bağır’ın Merkez Bankası’nda görevden alınıp yeniden göreve döndüğü haberleri hatırlatıldı.
-- HGS icra takiplerinde bazı siyasetçi yakınlarının avukatlık yaptığı iddiaları tartışıldı.
-- Şahap Kavcıoğlu, Lütfü Elvan ve Hayati Yazıcı’nın oğullarının isimleri anıldı.
-- Cevdet Yılmaz’ın, yeğeninin bu faaliyetinden haberi olmadığını söylediği aktarıldı.
-- Vali atamalarında siyasi bağlantılar ve liyakat konusundaki tartışmalar öne çıktı.
-- Kilis Valisi Yusuf Alperen Ayar’ın kaymakamlık veya valilik deneyiminin bulunmadığı aktarıldı.
-- Karabük Valisi Ramazan Bal’ın, Erdoğan’ın koruma teşkilatını yaklaşık 14 yıl yönettiği belirtildi.
-- İdris Akbıyık, Numan Hatipoğlu ve Birol Ekici’nin merkeze alındığı bildirildi.
-- Hatay Valiliği ile AFAD Başkanlığı arasında karşılıklı görev değişikliği yapıldığı aktarıldı.
+- DİSK’e bağlı 14 sendikanın çağrısıyla İstanbul Kartal’da bir miting düzenlendi.
+- Mitinge 130’dan fazla kurum destek verdi, binlerce kişi katıldı.
+- İşçiler, emekliler ve çeşitli siyasi partilerin temsilcileri mitingde buluştu.
+- Katılımcılar soğuk havaya rağmen adalet, özgürlük ve ekmek istedi.
+- Mitingde yoksulluk protesto edildi, geçim koşullarının iyileştirilmesi talep edildi.
+- Katılımcılar ekonomik sıkıntıların yanı sıra fon skandalına da tepki gösterdi.
+- Bir market çalışanı, işyerinde kendilerine oturacak tabure verilmediğini anlattı.
+- Aynı çalışan, içme suyunu da kendi paralarıyla aldıklarını söyledi.
+- Hilmi Hacaloğlu, mitinge katılımın 25-30 bin civarında olabileceğini söyledi.
+- 12 Aralık’ta Ankara’da da benzer bir miting düzenlenmesinin planlandığı belirtildi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Bahar Feyzan](https://www.youtube.com/watch?v=rkCMr6PcMZE) (⏱️ 00:00-07:18)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=Xib-id_bqdE&t=1548s) (⏱️ 25:48-26:22)
+- [Unsal Unlu](https://www.youtube.com/watch?v=hSzpxMGEpWg&t=1095s) (⏱️ 18:15-19:49)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=pBvxQ94oEuo&t=2147s) (⏱️ 35:47-36:29)
+- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=jGitRA1ZyF0&t=807s) (⏱️ 13:27-15:11)
 
 ---
 
-## 7. Çocukların Güvenliği ve Eğitiminde Önlem Çağrısı
+## 7. Asgari ücret maratonunda zam tahminleri gündemde
 
-- Bolu’da gezi sırasında kaybolan 10 kız çocuğu daha sonra bulundu.
-- Şoförün kendi kararıyla kestirme yola girmesi güvenlik riski olarak değerlendirildi.
-- Gezilerde güzergâh, dönüş ve acil durum planlarının önceden hazırlanması istendi.
-- Aramaların uzaması eleştirilirken telefon ve araç takibinin etkinleştirilmesi gerektiği belirtildi.
-- Kurumların çocuk güvenliği için net kurallar belirlemesi gerektiği vurgulandı.
-- Eğitim Reformu Girişimi’ne göre 579.903 çocuk zorunlu eğitimin dışında bulunuyor.
-- Açık liselerde 320 bin öğrenci bulunurken, 57 bin çocuk örgün eğitimden ayrıldı.
-- MESEM’de öğrenci sayısı son üç yılda 120 bin arttı.
-- Meslek liselerinde devamsızlık artarken, 11 ilde kızların okullaşması yüzde 80’in altında.
-- Eğitim harcamalarındaki eşitsizlik vurgulanırken, Türkiye’nin PISA sıralamasındaki düşük konumuna dikkat çekildi.
+- Asgari ücret görüşmeleri, milyonlarca çalışanın gelecek yılki gelirini belirlemek üzere başlıyor.
+- Komisyonun belirleyeceği ücret, çalışanların ekonomik koşullarını yıl boyunca doğrudan etkileyecek.
+- Özgür Erdursun, asgari ücrette yüzde 25-30 arasında artış yapılabileceğini öngördü.
+- Erdursun, ücretin yaklaşık 35 bin ile 36.500 lira arasında olabileceğini belirtti.
+- Deniz Zeyrek ise 2027 için yaklaşık 36.600 liralık ücret beklediğini söyledi.
+- Değerlendirmelerde, beklenen ücretin çalışanların geçimini sağlamaya yine yeterli olmayacağı vurgulandı.
+- Erdursun, özel sektörün büyük ölçüde küçük işletmelerden oluştuğunu özellikle vurguladı.
+- Ücret artışının maliyetini tamamen işverene yüklemenin istihdamı olumsuz etkileyebileceğini söyledi.
+- Devletin prim desteği veya istisnalarıyla net ücretin 40.000 liraya yaklaşabileceğini belirtti.
+- Ancak bu destek örneğinin hükümetin kesinleşmiş bir planı olmadığını vurguladı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=Xib-id_bqdE&t=1914s) (⏱️ 31:54-34:27)
-- [Inan Demirel](https://www.youtube.com/watch?v=qkbUtHf4gj4&t=2250s) (⏱️ 37:30-39:26)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=T_A3MGf_2so&t=1959s) (⏱️ 32:39-35:02)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=bbfDAMIREsI&t=2343s) (⏱️ 39:03-40:02)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=dRlCjbwzKfc&t=3802s) (⏱️ 63:22-64:22)
 
 ---
 
-## 8. Sırbistan ve Gürcistan’da Dayanışma Gündemi
+## 8. Partilerde Güven ve İlişki Tartışmaları
 
-- Kasım 2024’te Novi Sad’daki istasyon sundurmasının çökmesiyle 16 kişi öldü.
-- Yenilenen istasyondaki facia, yolsuzluk ve güvenlik ihmali iddialarını gündeme taşıdı.
-- Anma nöbetlerine saldırılar sonrasında öğrenciler meclisler kurdu, protestolar ülkeye yayıldı.
-- Sırp diasporası bağımsız gruplarla örgütlenerek öğrencilere malzeme ve bağış sağladı.
-- Diaspora, uluslararası farkındalık oluşturdu, hukuki görevler üstlendi, seçimlere destek verdi.
-- Konuşmacılar, diasporanın demokratik değişime desteğinin seçimlerden sonra da sürmesini istedi.
-- Gürcistan’daki maçta Beşiktaş taraftarlarının Filistin’e destek sloganları ayrıca gündeme geldi.
-- Taraftarlara orantısız güç uygulandığı ve bazılarının darbedildiği yönünde iddialar aktarıldı.
-- Türkiye’de farklı takımların taraftarları ve kulüpler, Beşiktaş taraftarlarına destek verdi.
-- Taraftarların yaşadıklarının Gürcistan’da da siyasi tartışmalara yol açtığı ifade edildi.
+- Metin Külünk, AK Parti’ye paylaşımını kopuş değil, dost uyarısı olarak niteledi.
+- Seçmenin güncel sorularına yanıt beklediğini, siyasi kredinin sınırsız olmadığını söyledi.
+- Külünk, yanıtsız kalan soruların partiye duyulan güveni aşındırdığını da belirtti.
+- Nuray Babacan’ın yazısında, Fatma Betül Sayan Kaya’nın tahliyesine tepkiler aktarıldı.
+- Deniz Zeyrek, ekonomik sıkıntılarla partililerin zenginleşmesi arasındaki çelişkiye dikkat çekti.
+- Fon krizi iddialarının tabandaki eşitsizlik algısını güçlendirebileceği ve güveni zedeleyebileceği değerlendirildi.
+- Sinem Dedetaş’ın Kemal Kılıçdaroğlu’nu evinde ağırlaması, siyasi ilişkileri hakkında tartışma yarattı.
+- Görüşmenin Yeni Parti tabanında hayal kırıklığı yarattığı da öne sürüldü.
+- Kulislerde Dedetaş’ın CHP ve Yeni Parti çevrelerinin ortak adayı olabileceği konuşuluyor.
+- Yeni Parti’nin, Saymaz’ın aktardığı soğukluğu Dedetaş’la görüşerek çözmeye çalışacağı belirtiliyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=Xib-id_bqdE&t=2125s) (⏱️ 35:25-36:29)
-- [Serdar Akinan](https://www.youtube.com/watch?v=Bjjw4B4lKqE&t=440s) (⏱️ 07:20-39:25)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=bbfDAMIREsI&t=953s) (⏱️ 15:53-16:51)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=pBvxQ94oEuo&t=918s) (⏱️ 15:18-18:00)
+
+---
+
+## 9. Artan Maliyetler Çiftçiyi ve Öğrencileri Zorluyor
+
+- Bir traktörün 60 litrelik deposunu doldurmak yaklaşık 5.874 liraya mal oluyor.
+- Bu tutarı karşılamak için çiftçinin yaklaşık 1,5 ton limon satması gerekiyor.
+- Havuç, patates, soğan ve diğer ürünlerde gereken satış miktarları karşılaştırıldı.
+- Mazot fiyatındaki yıllık artışın enflasyonun iki katını aştığı belirtildi.
+- Eğitim-İş’in araştırmasına göre bir öğrencinin aylık beslenme maliyeti 2.251 liraya çıktı.
+- Okulların açıldığı eylül ayından bu yana fiyatlar yüzde 11,32 arttı.
+- Eğitim-İş, okullarda öğrencilere ücretsiz bir öğün yemek verilmesini savundu.
+
+**Bu haberi kapsayan muhabirler:**
+
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=bbfDAMIREsI&t=2402s) (⏱️ 40:02-41:22)
+- [Unsal Unlu](https://www.youtube.com/watch?v=hSzpxMGEpWg&t=1202s) (⏱️ 20:02-20:26)
+
+---
+
+## 10. Soğuk Hava İçin Kar ve Fırtına Uyarısı
+
+- Balkanlar’dan gelen soğuk hava Türkiye’ye ulaştı, İstanbul’da da sıcaklıklar düşüyor.
+- İstanbul, Edirne, Kırklareli ve Çanakkale dahil 14 ile sarı uyarı verildi.
+- İstanbul’da sıcaklıkların düşmesiyle birlikte fırtına ve kar yağışı bekleniyor.
+- Trakya’da kar beklenirken, batının bazı kesimlerinde de kar görüldü.
+- Doğu bölgelerinde ise kar yağışının devam ettiği bilgisi paylaşıldı.
+
+**Bu haberi kapsayan muhabirler:**
+
+- [Ozlem Gurses](https://www.youtube.com/watch?v=dRlCjbwzKfc&t=3862s) (⏱️ 64:22-64:42)
+- [Unsal Unlu](https://www.youtube.com/watch?v=hSzpxMGEpWg&t=1644s) (⏱️ 27:24-27:47)
 
 ---
 
