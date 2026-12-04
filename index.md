@@ -1,213 +1,181 @@
 # Bugün Ne Oldu?
 
-*3 December 2026 tarihli günlük haber raporu - 9 haber birleştirildi*
+*4 December 2026 tarihli günlük haber raporu - 8 haber birleştirildi*
 
-## 1. İmamoğlu’nun Diploması Siyaset ve Üniversitelerin Gündeminde
+## 1. Halk TV Soruşturmasında İfadeler ve İddialar
 
-- Ekrem İmamoğlu’nun Belçika’daki Brüksel Özgür Üniversitesinden aldığı diploma tartışma yarattı.
-- Ankara Cumhuriyet Başsavcılığı diploma hakkında Belçika’dan 19 başlıkta bilgi istedi.
-- Sorular ders muafiyetlerini, sınavları, tez hazırlığını ve öğrenci kayıtlarını kapsıyor.
-- Üniversite başvurunun koşulları karşıladığını belirtirken, Flaman Eğitim Bakanı kurumu savundu.
-- ODTÜ, Boğaziçi ve Galatasaray üniversiteleri ilgili üniversiteyle işbirliklerini durdurduklarını açıkladı.
-- ODTÜ’de akademisyenler, öğrenciler ve mezunlar karara akademik özerklik gerekçesiyle tepki gösterdi.
-- Bakanlar diplomayı eleştirirken, Özgür Özel İmamoğlu’nun cumhurbaşkanlığı adaylığının hukuken mümkün olduğunu savundu.
-- Erdoğan’ın eleştirilerine Özel, fon vurgunu iddiaları ve S-400 tartışmasıyla yanıt verdi.
-- Cezaevinde eğitim başvurusu yapılmadığı açıklanırken, Özel İmamoğlu’nun el yazılı ödevlerini gösterdi.
-- Karatepe, diploma tartışmasından ziyade geçim sıkıntısının vatandaşların önceliği olduğunu söyledi.
+- Halk TV soruşturmasında finansman, belediye ihaleleri ve yayınlara müdahale iddiaları araştırılıyor.
+- Kürşat Oğuz, dönüşte gözaltına alındı; ev hapsi talebiyle hâkimliğe sevk edildi.
+- Ebru Baki, Seda Selek ve Gözde Şeker ifadelerinin ardından serbest bırakıldı.
+- Ece Üner'e ev hapsi, Deniz Bayramoğlu'na yurtdışı yasağı ve imza uygulandı.
+- Üner, aylık 1.150.000 liralık ücretinin 850.000 lirasını elden aldığını söyledi.
+- Şeker ve Selek, elden ücret ödemeleri ve basın sigortası sorunları anlattı.
+- Baki, kayıtlı ödeme şartı koyduğunu ve yayınlara müdahale edildiğini söyledi.
+- Tutuklu muhasebeci Harika Akkaya, etkin pişmanlık kapsamında usulsüz para trafiği iddiaları aktardı.
+- Cafer Mahiroğlu, hakkındaki iddiaları reddederek kanalın yayın bağımsızlığını savunduğunu söyledi.
+- Kanala kayyum atanması ve gazetecilere yönelik işlemler basın özgürlüğü tartışmalarını artırdı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Bahar Feyzan](https://www.youtube.com/watch?v=oDMqRUatGOo&t=1083s) (⏱️ 18:03-23:43)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=7EQcHLzq7fw&t=3327s) (⏱️ 55:27-57:28)
-- [Rusen Cakir](https://www.youtube.com/watch?v=_W-5fNMKOvI&t=803s) (⏱️ 13:23-17:12)
-- [Onlar TV](https://www.youtube.com/watch?v=aHDS6mPOhRs&t=990s) (⏱️ 16:30-27:45)
-- [Inan Demirel](https://www.youtube.com/watch?v=eDIaVAFsZCA&t=1452s) (⏱️ 24:12-29:10)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=YokBkFdjpzo&t=183s) (⏱️ 03:03-04:32)
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=TfhULSA4Kwk&t=1899s) (⏱️ 31:39-33:47)
-- [Hilal Koylu](https://www.youtube.com/watch?v=7ohRDkZ6BUc&t=45s) (⏱️ 00:45-01:58)
-- [Murat Yetkin](https://www.youtube.com/watch?v=AIE8m0CTRvM&t=125s) (⏱️ 02:05-03:39)
-- [Unsal Unlu](https://www.youtube.com/watch?v=Nq8QcyQTXYY&t=186s) (⏱️ 03:06-05:18)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=xBck9nR5ub4&t=2847s) (⏱️ 47:27-56:00)
+- [Hilal Koylu](https://www.youtube.com/watch?v=kafNSwcNgF4&t=3s) (⏱️ 00:03-18:26)
+- [Unsal Unlu](https://www.youtube.com/watch?v=q6eZkCe6Az0&t=591s) (⏱️ 09:51-13:35)
+- [Onlar TV](https://www.youtube.com/watch?v=wa4RzJP7rLk&t=2337s) (⏱️ 38:57-47:58)
+- [Rusen Cakir](https://www.youtube.com/watch?v=40LzI-u8X8E&t=2565s) (⏱️ 42:45-44:06)
+- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=aCi9JVlN43g&t=1333s) (⏱️ 22:13-22:47)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=2Owo5MmiDsU&t=116s) (⏱️ 01:56-17:37)
 
 ---
 
-## 2. Kasım Enflasyonu Ücret ve Geçim Tartışmalarını Büyüttü
+## 2. Ücret Zammı Gündeminde Alım Gücü Kaybı
 
-- TÜİK, kasımda aylık enflasyonu yüzde 1,11, yıllık enflasyonu yaklaşık yüzde 30 açıkladı.
-- ENAG'ın yıllık enflasyon hesabı ise yüzde 44,57 ile daha yüksek çıktı.
-- Gıdada yıllık enflasyon yüzde 31,5, kira artışı yaklaşık yüzde 31 açıklandı.
-- TÜİK'in ürün fiyatlarını açıklamamasına gerekçe gösterdiği rekabet savunması tartışıldı.
-- Merkez Bankası'nın sürekli yükseltilen enflasyon tahminleri, güvenilirlik eleştirilerine neden oldu.
-- Yüksek gıda, kira ve enerji giderleri dar gelirlilerin alım gücünü zorluyor.
-- Emekli aylıklarına altı aylık enflasyonla yaklaşık yüzde 10 zam bekleniyor.
-- Karatepe, emeklilere ek zam için bütçede kaynak ayrılmadığını savundu.
-- 2027 asgari ücret görüşmelerinin 9 Aralık'ta başlaması bekleniyor.
-- Kredi ve kart faizlerindeki yüzde 30 verginin kaldırılması önerildi.
+- Kasım enflasyonu aylık yüzde 1,1, yıllık yaklaşık yüzde 30 aktarıldı.
+- Asgari Ücret Tespit Komisyonu’nun ilk toplantısının 9 Aralık’ta yapılması bekleniyor.
+- 2027 asgari ücreti için tahminler 35.000 ile 37.500 lira arasında değişiyor.
+- Asgari ücretin alım gücünün 11 ayda 8.125 lira azaldığı hesaplandı.
+- Yüzde 40 zam bile asgari ücreti 39.508 liralık açlık sınırına ulaştırmıyor.
+- Sendikalar, ücret zamlarında hedeflenen değil, gerçekleşen enflasyonun esas alınmasını istiyor.
+- SSK ve Bağ-Kur emeklilerinin altı aylık zammının yüzde 10 olması bekleniyor.
+- En düşük emekli aylığının ek artışla 30.000 liraya yükseltilmesi henüz kesinleşmedi.
+- Vergi dilimi sınırlarının yetersiz artırılmasının çalışanların net gelirini düşürdüğü savunuldu.
+- Takipteki kredi kartı borçlarının yıllık yüzde 87 artarak 220 milyarı aştığı aktarıldı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Hilal Koylu](https://www.youtube.com/watch?v=7ohRDkZ6BUc&t=1290s) (⏱️ 21:30-24:30)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=oDMqRUatGOo&t=2677s) (⏱️ 44:37-61:10)
-- [Murat Yetkin](https://www.youtube.com/watch?v=AIE8m0CTRvM&t=220s) (⏱️ 03:40-05:02)
-- [Unsal Unlu](https://www.youtube.com/watch?v=hH51DluvFHI&t=1849s) (⏱️ 30:49-32:00)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=YokBkFdjpzo&t=2852s) (⏱️ 47:32-48:51)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=4R8f2eZmhCg) (⏱️ 00:00-11:02)
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=TfhULSA4Kwk&t=1284s) (⏱️ 21:24-22:50)
-- [Inan Demirel](https://www.youtube.com/watch?v=eDIaVAFsZCA&t=2835s) (⏱️ 47:15-51:25)
+- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=aCi9JVlN43g&t=874s) (⏱️ 14:34-15:53)
+- [Murat Yetkin](https://www.youtube.com/watch?v=PUy_8vqAOKc&t=5s) (⏱️ 00:05-09:16)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=7ssDP7YD-Gc&t=17s) (⏱️ 00:17-01:32)
+- [Unsal Unlu](https://www.youtube.com/watch?v=HHcEB9OBhIY&t=64s) (⏱️ 01:04-25:28)
+- [Cigdem Toker](https://www.youtube.com/watch?v=hGhnyDZc_q4&t=384s) (⏱️ 06:24-08:39)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=xBck9nR5ub4&t=2741s) (⏱️ 45:41-47:22)
 
 ---
 
-## 3. Fon Krizinde Kayıplar ve Ödemeler Belirsiz
+## 3. Fon Krizinde Şeffaflık ve Hesap Verme Çağrısı
 
-- Fon krizinden etkilenen yaklaşık 455 bin yatırımcı, ana paralarının iadesini bekliyor.
-- Ali Babacan, krizin toplam ekonomik maliyetini 245 milyar dolar hesapladı.
-- Babacan'a göre 131 fondaki açıklanamayan kayıp 16 milyar dolara ulaşıyor.
-- Hesaplamada şirketlerdeki değer kaybı 173, rezervlerdeki azalma 40 milyar dolar.
-- Cevdet Yılmaz, bir milyon liraya kadarki ödemelerin çoğunun tamamlandığını söyledi.
-- Toplam alacak miktarıyla ödemelerin tamamlanacağı tarihe ilişkin hesaplamalar henüz sonuçlanmadı.
-- Bir işletmenin fonlardaki parasını çekemeyince maaşlarını ödeyemediği, üretimi durdurduğu aktarıldı.
-- Muhalefet, sorumluların belirlenmesini ve fonlardan kazanç sağlayan isimlerin açıklanmasını istiyor.
-- Anayasa Mahkemesi, TMSF ödemelerinin şirket sahiplerinden tahsiline ilişkin iki hükmü iptal etti.
-- PanoramaTR anketinde yüzde 60,2, krizin sorumlularının iktidar tarafından korunduğunu düşünüyor.
+- Fon soruşturmasında siyasi sorumluluğun araştırılması ve şeffaflık sağlanması talep edildi.
+- Ali Babacan, fon krizinde 245 milyar dolar kaybedildiğini ileri sürdü.
+- Bir ifadede, BDDK ziyareti öncesinde 200 bin dolar istendiği öne sürüldü.
+- Turan Çömez, Katılım Evim devrinin kamuya 42–50 milyar liraya mal olabileceğini savundu.
+- Fatma Betül Sayan Kaya’nın 163 milyon liralık yatırımının kaynağı sorgulandı.
+- Gizli mal bildirimlerinin ve mevcut mevzuatın servet denetimini zorlaştırdığı savunuldu.
+- AYM, fon yasasının bazı hükümlerine yönelik iptal başvurusunu esastan görüşecek.
+- Ömer Çelik, dolandırıcıların cezalandırılacağını ve mağdur yatırımcıların yanında olduklarını söyledi.
+- Tasfiyede görevli bürokratları korumaya yönelik son yasa girişiminin çekildiği aktarıldı.
+- Panorama TR araştırmasında iktidarın kriz yönetimine destek yüzde 20’de kaldı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Hilal Koylu](https://www.youtube.com/watch?v=7ohRDkZ6BUc&t=1470s) (⏱️ 24:30-29:37)
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=TfhULSA4Kwk&t=1700s) (⏱️ 28:20-29:40)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=YokBkFdjpzo&t=1079s) (⏱️ 17:59-21:32)
-- [Inan Demirel](https://www.youtube.com/watch?v=eDIaVAFsZCA&t=767s) (⏱️ 12:47-17:39)
-- [Onlar TV](https://www.youtube.com/watch?v=aHDS6mPOhRs&t=1866s) (⏱️ 31:06-39:38)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=7EQcHLzq7fw&t=2507s) (⏱️ 41:47-49:58)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=oDMqRUatGOo&t=3673s) (⏱️ 61:13-73:55)
-- [Unsal Unlu](https://www.youtube.com/watch?v=Nq8QcyQTXYY&t=351s) (⏱️ 05:51-07:25)
+- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=aCi9JVlN43g&t=51s) (⏱️ 00:51-07:59)
+- [Onlar TV](https://www.youtube.com/watch?v=wa4RzJP7rLk&t=1272s) (⏱️ 21:12-38:55)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=xBck9nR5ub4&t=866s) (⏱️ 14:26-18:44)
+- [Rusen Cakir](https://www.youtube.com/watch?v=pfhvloTKnGU&t=12s) (⏱️ 00:12-10:28)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=7ssDP7YD-Gc&t=310s) (⏱️ 05:10-06:32)
 
 ---
 
-## 4. F-35’e Dönüşte S-400 Belirsizliği Sürüyor
+## 4. İmamoğlu’nun Yeni Diploması Üzerinden Siyasi Tartışma
 
-- Türkiye, Rusya’dan aldığı S-400’ler nedeniyle güvenlik gerekçesiyle F-35 programından çıkarılmıştı.
-- Trump, Türkiye’nin S-400’lerden vazgeçmesi karşılığında yeniden F-35 alabileceğini söyledi.
-- Güler’in sahiplikten çıkmaya hazır oldukları açıklamasına rağmen devir yöntemi belirsiz.
-- ABD yasaları, sistemlerden vazgeçilmesini ve Rusya’dan yeniden askeri alım yapılmamasını gerektiriyor.
-- Kongreye bildirim ve 90 günlük bekleme, F-35’e dönüşü garantilemiyor.
-- Lavrov, Türkiye’den talep gelmediğini ancak dost ülkeye devre yaklaşabileceklerini belirtti.
-- Bahçeli, F-35 hakkı savunulurken Rusya’yla ilişkilerin de korunması gerektiğini söyledi.
-- Erdoğan’ın 2019’daki S-400 alımından dönmeme açıklaması yeniden tartışma konusu oldu.
-- Zeyrek, S-400 giderleriyle F-35 kayıplarının yaklaşık 13 milyar doları bulduğunu savundu.
-- Bayraktar, dışa bağımlılık yerine Kızılelma gibi yerli insansız sistemleri savundu.
+- Önceki diploması iptal edilen İmamoğlu’nun Brüksel Özgür Üniversitesi’nden aldığı diploma tartışılıyor.
+- Ankara Başsavcılığı, adli yardım talebiyle üniversiteden 19 başlıkta belge istedi.
+- Yorumcular, noter onayını ve YÖK görüşünü gerekçe göstererek itirazları eleştirdi.
+- Milli Eğitim Bakanı Yusuf Tekin, diplomanın iç hukukta geçersiz olduğunu söyledi.
+- Yorumculara göre yeni diploma, adaylığı engelleyebilecek diğer hukuki süreçleri ortadan kaldırmıyor.
+- Cezaevinden yürütülen diploma süreci, yorumcular tarafından siyasi meydan okuma sayıldı.
+- ODTÜ, Belçika’daki üniversiteyle ilişkilerini askıya aldı; mezunlar derneği karara itiraz etti.
+- Galatasaray Üniversitesi’nin iş birliğini sonlandırmasının öğrenci değişimini etkileyebileceği uyarısı yapıldı.
+- ODTÜ, Boğaziçi ve Galatasaray öğrencilerinin üniversite yönetimlerinin tutumuna tepki gösterdiği aktarıldı.
+- Cumhurbaşkanı Erdoğan, diploma tartışması sırasında İmamoğlu ve Özgür Özel’i hedef aldı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Murat Yetkin](https://www.youtube.com/watch?v=AIE8m0CTRvM&t=305s) (⏱️ 05:05-24:02)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=_Vc4ErPBxKk&t=1541s) (⏱️ 25:41-28:47)
-- [Inan Demirel](https://www.youtube.com/watch?v=eDIaVAFsZCA&t=2552s) (⏱️ 42:32-47:15)
-- [Unsal Unlu](https://www.youtube.com/watch?v=Nq8QcyQTXYY&t=493s) (⏱️ 08:13-11:44)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=YokBkFdjpzo&t=2600s) (⏱️ 43:20-44:52)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=oDMqRUatGOo&t=2408s) (⏱️ 40:08-43:55)
+- [Rusen Cakir](https://www.youtube.com/watch?v=1MMghSwRXAA&t=139s) (⏱️ 02:19-14:02)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=PtV7CaiqgX4) (⏱️ 00:00-12:29)
+- [Onlar TV](https://www.youtube.com/watch?v=wa4RzJP7rLk&t=273s) (⏱️ 04:33-21:11)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=M7cvjCabfxk&t=1454s) (⏱️ 24:14-24:43)
+- [Unsal Unlu](https://www.youtube.com/watch?v=q6eZkCe6Az0&t=1873s) (⏱️ 31:13-31:46)
 
 ---
 
-## 5. Halk TV Soruşturmasında Gözaltı ve İfadeler
+## 5. İzleme Komisyonunun Yetkileri ve Demokratikleşme Tartışması
 
-- Cafer Mahiroğlu, İzmir belediye ihalelerinden haksız kazanç sağlandığı iddiasıyla soruşturuluyor.
-- Soruşturmada, bu gelirlerin Halk TV'nin finansmanında kullanıldığı iddiası da inceleniyor.
-- Ebru Baki, Gözde Şeker ve Seda Selek, bilgi vermeye çağrıldı.
-- Program koordinatörü Kürşat Oğuz, Türkiye'ye dönüşünde havalimanında gözaltına alındı.
-- Harika Akkaya, bazı gazetecilere elden ödeme yapıldığını ifadesinde öne sürdü.
-- Akkaya, Mahiroğlu'nun haberlere, konuk seçimine ve işe alımlara müdahalesini iddia etti.
-- Ebru Baki, maaşının tamamını bankadan aldığını, elden ödeme almadığını söyledi.
-- Ece Üner'e ev hapsi, Deniz Bayramoğlu'na yurtdışı yasağıyla imza şartı getirildiği aktarıldı.
-- Halk TV ve Sözcü TV'ye kayyum atandığı da haberlerde belirtildi.
-- Halk TV'nin internet sitesinin kayyum yönetiminde yayına başladığı da bildirildi.
+- Meclisteki izleme komisyonunun çalışma biçimi, yetkileri ve takvimi belirsizliğini koruyor.
+- Komisyonun silah bırakma, doğrulama ve geri dönüş süreçlerini izlemesi bekleniyor.
+- Değerlendirmelerde komisyonun karar, yaptırım ve kurumları denetleme yetkisinin bulunmadığı savunuluyor.
+- Çerçeve yasa henüz onaylanmazken, sürecin gelecek yıla sarkabileceği belirtiliyor.
+- Yeni Parti ve İYİ Parti'nin komisyona katılmaması siyasi tartışmalara yol açıyor.
+- Cumhurbaşkanı'nın DEVA ve İmralı heyetleriyle görüşmeleri, süreci hızlandırma çabası olarak değerlendiriliyor.
+- Özgür Özel, süreçteki desteklerini demokratikleşme vaatlerinin yerine getirilmesine bağlıyor.
+- Ahmet Türk'ün hapis cezasının onanması ve kayyum süresinin uzatılması gerilimi artırıyor.
+- Suat Özçelebi, lider hâkimiyetinin parti içi demokrasiyi zayıflattığını belirtiyor.
+- Siyasi partiler, seçim yasaları ve siyasetin finansmanında demokratik reformlar öneriliyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Ozlem Gurses](https://www.youtube.com/watch?v=7EQcHLzq7fw&t=3824s) (⏱️ 63:44-69:14)
-- [Inan Demirel](https://www.youtube.com/watch?v=eDIaVAFsZCA&t=84s) (⏱️ 01:24-12:22)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=oDMqRUatGOo&t=83s) (⏱️ 01:23-16:25)
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=TfhULSA4Kwk&t=180s) (⏱️ 03:00-03:54)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=M7cvjCabfxk&t=1483s) (⏱️ 24:43-26:52)
+- [Unsal Unlu](https://www.youtube.com/watch?v=q6eZkCe6Az0&t=533s) (⏱️ 08:53-09:50)
+- [Serdar Akinan](https://www.youtube.com/watch?v=IxEASpr5IJo&t=16s) (⏱️ 00:16-47:34)
+- [Rusen Cakir](https://www.youtube.com/watch?v=40LzI-u8X8E&t=1703s) (⏱️ 28:23-42:44)
 
 ---
 
-## 6. AK Parti’de Hayati Yazıcı’nın Yerine Yıldız
+## 6. Çalışanların Ücret ve İş Güvencesi Gündemi
 
-- Hayati Yazıcı’nın AK Parti genel başkan yardımcılığından ayrıldığı bildirildi.
-- Yazıcı, ayrılığın kendi isteğiyle gerçekleşmediğini daha önce ifade etmişti.
-- Yerine eski Beyoğlu Belediye Başkanı Haydar Ali Yıldız’ın atandığı aktarıldı.
-- Yıldız’ın, Bilal Erdoğan’ın da bulunduğu Okçular Vakfı’nın kurucu başkanı olduğu belirtildi.
-- Bu atama, Bilal Erdoğan’ın partideki etkisinin arttığı yorumlarıyla ilişkilendirildi.
-- Deniz Zeyrek, Yazıcı’nın siyasi geleceğinin henüz belli olmadığını söyledi.
-- Kartalkaya’daki yangında 78 kişinin ölmesinin ardından bazı bürokratlara soruşturma izni verilmedi.
-- Gerekçe olarak bu kişilerle yangın arasında doğrudan bağlantı kurulamadığı belirtildi.
-- Zeyrek, denetim sorumluluğunun incelenmesini istedi; Çorlu’daki benzer kararı hatırlattı.
-- Fon soruşturmasıyla bağlantılı Mustafa Yazıcı’nın otomobilinde ölü bulunduğu aktarıldı.
+- Doruk Madencilik işçileri, ödenmeyen ücretleri nedeniyle Dünya Madenciler Günü’nde eylem yaptı.
+- İşveren, satışların düştüğünü ve piyasada para dönmediğini savunarak ödeme yapamadığını belirtti.
+- TürkNet’in 1 Aralık’taki toplantılar sonrasında küçülme gerekçesiyle 400 çalışanını çıkardığı aktarıldı.
+- Medya, sanayi ve tekstil sektörlerinden de benzer işten çıkarma haberleri geldi.
+- Özgür Özel, geçim için asgari ücretin 60-65 bin liraya ulaşmasını istedi.
+- Özel, daha önce asgari ücretin 50 bin 500 lira olmasını önermişti.
+- DİSK, KESK, TMMOB ve TTB, 12 Aralık’ta Ankara Tandoğan’da miting düzenleyecek.
+- Mitingde insanca yaşamaya yetecek ücret, adil vergi ve bütçe istenecek.
+- Sağlık çalışanlarıyla kamu hastanelerinin mali sorunları, bütçe görüşmeleri öncesinde gündeme getirildi.
+- İlaç ithalatındaki kur farkının eczanelerin alacaklarını ve ilaç tedarikini zorlaştırdığı belirtildi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=YokBkFdjpzo&t=2217s) (⏱️ 36:57-38:26)
-- [Onlar TV](https://www.youtube.com/watch?v=aHDS6mPOhRs&t=2793s) (⏱️ 46:33-47:19)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=_Vc4ErPBxKk&t=1059s) (⏱️ 17:39-18:56)
-- [Inan Demirel](https://www.youtube.com/watch?v=eDIaVAFsZCA&t=1300s) (⏱️ 21:40-24:12)
+- [Unsal Unlu](https://www.youtube.com/watch?v=HHcEB9OBhIY&t=747s) (⏱️ 12:27-12:56)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=M7cvjCabfxk&t=861s) (⏱️ 14:21-16:17)
 
 ---
 
-## 7. Kamu Kaynaklarının Kullanımına İlişkin Usulsüzlük İddiaları
+## 7. Vergi ve Prim Borçlarına Taksit Kolaylığı
 
-- Kaya’ya ABD eğitimi için İSPAK’tan 85.791 dolar, 20.289 lira ödendiği iddia edildi.
-- Zeyrek, Kaya’nın kız kardeşiyle eşinin gri pasaport kullandığı iddiasını doğrulayamadığını belirtti.
-- Fatih’teki üç ihalede, artırılan işlere yüksek fiyat verilerek avantaj sağlandığı aktarıldı.
-- Sayıştay raporuna göre, Fatih’te kamu alanlarındaki işgaller tazminat alınarak sürdürüldü.
-- Belediye araçlarıyla tatile giden personelin yolculuk masraflarının kamu bütçesinden karşılandığı aktarıldı.
-- Fatih Belediyesinin kendisine ait olmayan binayı derneğe 30 yıllığına kiraladığı aktarıldı.
-- Eğitim için vakfa tahsis edilen büroların konut olarak kullanıldığı belirtildi.
-- Babacan, COP31 için 700 milyon dolar harcandığını iddia ederek açıklama istedi.
-- Gelibolu’daki tarihi alanda milyarlık yolsuzluk iddialarıyla altı kişinin gözaltına alındığı aktarıldı.
-- Bölge başkanı, beş milyarlık iddiayı reddetti; müfettişlerle Sayıştay’ın inceleme yaptığını açıkladı.
+- Vergi borçlarına yönelik yeni taksit ve ödeme kolaylıkları gündeme geldi.
+- Vergi borçlarının toplam 72 aya kadar taksitlendirilmesi seçenekler arasında bulunuyor.
+- 10 milyon liraya kadar borçlarda teminat şartının kaldırılması da değerlendiriliyor.
+- Vergi borçlarında yıllık faizin yüzde 18’e çekilmesi de gündemde bulunuyor.
+- SGK ve Bağ-Kur prim borçları için yeni bir genelge yayımlandı.
+- Genelgeyle prim borçlarında tecil faizi yüzde 29’dan yüzde 18’e düşürüldü.
+- Prim borçlarında taksit süresi 48 aydan 72 aya kadar uzatıldı.
+- Düzenleme, Kasım 2026’dan önceki prim borçlarını kapsıyor ve işletmelere rahatlama sağlaması bekleniyor.
+- Ekonomik zorluk yaşayan esnaf ve sanayicinin desteğe ihtiyaç duyduğu vurgulandı.
+- Vergisini zamanında ödeyen mükelleflere daha güçlü indirim veya teşvik önerildi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Hilal Koylu](https://www.youtube.com/watch?v=7ohRDkZ6BUc&t=118s) (⏱️ 01:58-04:32)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=YokBkFdjpzo&t=796s) (⏱️ 13:16-14:56)
-- [Onlar TV](https://www.youtube.com/watch?v=NP5_UKxaa0E&t=19s) (⏱️ 00:19-07:01)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=7ssDP7YD-Gc&t=1855s) (⏱️ 30:55-31:19)
+- [Cigdem Toker](https://www.youtube.com/watch?v=hGhnyDZc_q4&t=14s) (⏱️ 00:14-00:56)
 
 ---
 
-## 8. Tutuklu Gazetecilerin Davaları ve Cezaevi Koşulları
+## 8. Anketlerde Kararsız Seçmen ve Adaylık Belirsizliği
 
-- Can Atalay ve Tayfun Kahraman’ın Anayasa Mahkemesi kararlarına rağmen cezaevinde tutulduğu belirtiliyor.
-- Casuslukla suçlanan Merdan Yanardağ’ın 23 Aralık’taki Silivri duruşmasında tahliyesi umut ediliyor.
-- Programda, 20 kişilik koğuşlarda 70-80 kişinin kaldığı ve yerde yatıldığı aktarılıyor.
-- Gazeteci Tuğba Tekerek’in cezaevinde yerde yatmak zorunda kaldığı belirtiliyor.
-- Gazeteci Murat Arel’in Kandıra Cezaevi’nde soğuk koşullarda kaldığı ifade ediliyor.
-- Hasta mahpusların tedaviye ve hastaneye erişimde çeşitli zorluklar yaşadığı aktarılıyor.
-- Arel, ziyaretçileri aracılığıyla gönderdiği mektupta kendisine destek verenlere teşekkür ediyor.
-- Arel, yaşadığı haksızlığın bitmesini beklediğini ve ülkenin aydınlık geleceğine inandığını yazıyor.
-- Programda, Arel’in cezaevinden haber ve araştırma göndermeyi sürdürdüğü de belirtiliyor.
-- Dinleyicilerden, cezaevindeki gazeteci Arel’e mektup yazarak destek olmaları da isteniyor.
-
-**Bu haberi kapsayan muhabirler:**
-
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=TfhULSA4Kwk&t=1204s) (⏱️ 20:04-21:23)
-- [Onlar TV](https://www.youtube.com/watch?v=aHDS6mPOhRs&t=532s) (⏱️ 08:52-09:55)
-
----
-
-## 9. Dünya Engelliler Günü’nde Somut Adım Çağrısı
-
-- 3 Aralık Dünya Engelliler Günü’nde engelli bireylerin yaşam koşulları gündeme getirildi.
-- Türkiye’de engelli bireylerin aileleriyle birlikte milyonlarca kişiyi oluşturduğu ifade edildi.
-- Engelli bireylerin ve bakım verenlerin haklarının yeterince korunmadığı eleştirisi yapıldı.
-- Sedef Erken, farkındalık mesajları yerine sorunlara somut çözümler bulunmasını istedi.
-- Kaldırımların ve toplu taşımanın engellilerin günlük yaşamını zorlaştırdığı belirtildi.
-- Yollardaki çukurların engelli bireyler için ayrıca tehlike yarattığı aktarıldı.
-- Erişilebilirlik sorunlarının sorumluluğunu yalnızca belediyelere yükleyen yaklaşım ise ayrıca eleştirildi.
-- Kadıköy Salı Pazarı’nda 90 yaşındaki kadın mendil satarak geçiniyor.
-- Kadın, sabah yalnızca çay içtiğini ve henüz yemek yemediğini anlattı.
-- Elektrik ve su giderleri için hayırseverlerin küçük yardımlarına ihtiyaç duyduğunu söyledi.
+- Farklı anketlerde kararsız seçmen oranı yüzde 20'nin altına düşmüyor.
+- Bir araştırmada kararsızların oranının yüzde 30'u da aştığı belirtiliyor.
+- CHP'nin butlan süreci sonrasındaki oy kaybı, bazı seçmenleri kararsızlığa yöneltiyor.
+- Oyları gerileyen yeni partinin büyümesini, büyük partilere yönelik güçlü aidiyetler zorlaştırıyor.
+- Milliyetçi gündem, İYİ Parti ve Zafer Partisi'ne kararsız seçmen çekebiliyor.
+- PanoramaTR araştırmasında AKP ile İYİ Parti arasındaki fark dört puan.
+- Yorumlara göre değişim isteyen kararsızlar, uygun alternatif bulmakta zorlanıyor.
+- Muhalefetin kararsız seçmenlerin alternatif konusundaki kaygılarına yanıt vermesi gerektiği vurgulanıyor.
+- Mansur Yavaş adaylığını açıkça ortaya koymazken, araştırmalarda seçmen ilgisi değişmiyor.
+- İmamoğlu aday olamazsa Yavaş, muhalefeti birleştirebilecek güçlü seçeneklerden biri görülüyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Unsal Unlu](https://www.youtube.com/watch?v=Nq8QcyQTXYY&t=1109s) (⏱️ 18:29-19:20)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=YokBkFdjpzo&t=1655s) (⏱️ 27:35-29:17)
+- [Rusen Cakir](https://www.youtube.com/watch?v=pfhvloTKnGU&t=629s) (⏱️ 10:29-22:10)
+- [Unsal Unlu](https://www.youtube.com/watch?v=q6eZkCe6Az0&t=410s) (⏱️ 06:50-08:21)
 
 ---
 
