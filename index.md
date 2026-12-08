@@ -1,208 +1,184 @@
 # Bugün Ne Oldu?
 
-*7 December 2026 tarihli günlük haber raporu - 10 haber birleştirildi*
+*8 December 2026 tarihli günlük haber raporu - 9 haber birleştirildi*
 
-## 1. Fon Krizinde Geri Ödeme Belirsizliği Sürüyor
+## 1. Fon Krizinde Ayrıcalıklı İşlem İddiaları Meclis'te
 
-- Fon mağdurları, bütçe görüşmeleri sürerken paralarının iadesi için takvim bekliyor.
-- Cevdet Yılmaz, 444.989 yatırımcıya 550 milyar lira ara ödeme yapıldığını açıkladı.
-- Mehmet Şimşek, 46 bin kişinin net yatırımını alamadığını belirtti.
-- Bazı mağdurlar, açıklanan ödemelere rağmen birikimlerinin küçük bölümünü alabildiklerini söylüyor.
-- Babacan'ın hesabında doğrudan fon kaybının 16 milyar dolar olduğu öne sürüldü.
-- Geniş ekonomik etkileri kapsayan 245 milyar dolarlık zarar tahmini tartışılıyor.
-- Bankaların yönlendirmeleri ve fon satışlarına verilen izinlerin araştırılması talep ediliyor.
-- Muhalefet, siyasi bağlantıların açıklanmasını ve üst düzey yöneticilerin araştırılmasını istiyor.
-- Hükümet, benzer sorunları önlemek amacıyla yeni yasal düzenleme hazırlıyor.
-- Yorumcular, diploma ve anayasa tartışmalarının fon krizini gölgelediğini savunuyor.
+- Fon krizi, 7 Aralık'taki 2027 bütçe görüşmelerinde Meclis gündemine taşındı.
+- Şık, Kaya çiftinin 19-25 Ağustos'ta fonlara 819 milyon lira yatırdığını iddia etti.
+- Çiftin 17 Eylül satışlarıyla 63 milyon lira kazandığı öne sürüldü.
+- Diğer yatırımcılar satış yapamazken gerçekleştirildiği ileri sürülen işlemler ayrıcalık şüphesi doğurdu.
+- Şık, 14-17 Eylül'de fonlardan 217 milyar lira çıktığını öne sürdü.
+- Muhalefet listelerin açıklanmasını isterken, MHP sorumluların yargılanması gerektiğini vurguladı.
+- Yılmaz, iddianameler hazırlandıktan sonra soruşturmada yeni isimlerin açıklanabileceğini söyledi.
+- Yılmaz, yaklaşık 445 bin yatırımcıya 199,55 milyar lira ödendiğini açıkladı.
+- Mağdurlar düşük ödemelere itiraz ederken, Kartal'da miting hazırlığı yapıldığı bildirildi.
+- Hazırlanan yasa taslağı, kayıpların sorumlulardan tahsilini ve cezaların artırılmasını öngörüyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=zKQoaTfUvlQ&t=1730s) (⏱️ 28:50-42:38)
-- [Cigdem Toker](https://www.youtube.com/watch?v=WjwjA94jrlc&t=7s) (⏱️ 00:07-07:17)
-- [Murat Yetkin](https://www.youtube.com/watch?v=dGmL6WX5mzc&t=78s) (⏱️ 01:18-12:17)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=3_nWj7sjPmg) (⏱️ 00:00-12:49)
-- [Onlar TV](https://www.youtube.com/watch?v=XKfZCCuR5iI&t=701s) (⏱️ 11:41-28:04)
-- [Unsal Unlu](https://www.youtube.com/watch?v=q6xgCnz2-s0&t=1870s) (⏱️ 31:10-31:30)
-- [Rusen Cakir](https://www.youtube.com/watch?v=QS-qbsCbqQg&t=7s) (⏱️ 00:07-11:53)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=SHuDYVSCsMg&t=547s) (⏱️ 09:07-13:11)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=gV3kFWWQLhc&t=402s) (⏱️ 06:42-08:12)
+- [Unsal Unlu](https://www.youtube.com/watch?v=WpIpGiczAck&t=118s) (⏱️ 01:58-06:23)
+- [Onlar TV](https://www.youtube.com/watch?v=UzdAXZImiA8&t=356s) (⏱️ 05:56-34:38)
+- [Serdar Akinan](https://www.youtube.com/watch?v=v49C0yKBN3M) (⏱️ 00:00-19:54)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=Y_zpMAtz_HE&t=1517s) (⏱️ 25:17-26:19)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=zjLZrqpH1jo&t=1362s) (⏱️ 22:42-25:15)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=dg0uGyskRv4&t=1259s) (⏱️ 20:59-25:48)
+- [Hilal Koylu](https://www.youtube.com/watch?v=KZHPounr9BM&t=3s) (⏱️ 00:03-14:47)
+- [Murat Yetkin](https://www.youtube.com/watch?v=CSiA9FewjUk&t=4s) (⏱️ 00:04-19:35)
 
 ---
 
-## 2. KKTC Seçimlerini Cumhuriyetçi Türk Partisi Kazandı
+## 2. 2027 Bütçesine Vergi ve Faiz Eleştirisi
 
-- KKTC’de 6 Aralık’ta yerel ve genel seçimler ilk kez birlikte yapıldı.
-- Seçime katılım oranı, açıklanan verilere göre yüzde 62’ye ulaştı.
-- Cumhuriyetçi Türk Partisi, seçimleri yaklaşık yüzde 40 oyla kazandı.
-- CTP, 50 üyeli mecliste toplam 25 sandalye elde etti.
-- İktidardaki Ulusal Birlik Partisi’nin oy oranı yüzde 29,68’de kaldı.
-- CTP’nin hükümet kurmak için üç milletvekilli Toplumcu Demokrasi Partisi’yle koalisyonu bekleniyor.
-- CTP Genel Başkanı Sıla Usar İncirli’nin hükümeti kurması bekleniyor.
-- İncirli, hükümeti kurması halinde KKTC’nin ilk kadın başbakanı olacak.
-- Sonuçlar, 10 Aralık’ta New York’ta planlanan Kıbrıs görüşmeleri öncesinde geldi.
+- 2027 bütçesinde 27,3 trilyon lira gider, 23,4 trilyon gelir öngörülüyor.
+- Dervişoğlu, yaklaşık dört trilyon liralık faiz giderinin vatandaşa yükünü eleştirdi.
+- Yaklaşık 20 trilyon liralık vergi hedefi, vergi adaleti tartışmalarını artırdı.
+- Özgür Özel, Meclis'in önemsizleştirildiğini savunarak hükümete erken seçim çağrısı yaptı.
+- Komisyon görüşmelerine katılım yüzde 44'te kalırken iktidarın boş sıraları eleştirildi.
+- Yılmaz, 2027 sonunda enflasyonu yüzde 21'e indirmeyi hedeflediklerini açıkladı.
+- Asgari ücret görüşmeleri öncesinde yüzde 30 zam olasılığı gündeme geldi.
+- İşçilerin vergi ve enflasyon kaybının 3,1 trilyon lirayı aştığı aktarıldı.
+- Ankara'da bazı hanelerin doğalgaz faturalarının 10 bin liraya ulaştığı bildirildi.
+- Otoyollara ödenen 85 milyarın hanehalkı transferi gösterildiği iddiası şeffaflık tartışması yarattı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Bahar Feyzan](https://www.youtube.com/watch?v=r0LuM52Jy3o&t=300s) (⏱️ 05:00-05:13)
-- [Murat Yetkin](https://www.youtube.com/watch?v=dGmL6WX5mzc&t=779s) (⏱️ 12:59-14:49)
-- [Unsal Unlu](https://www.youtube.com/watch?v=q6xgCnz2-s0&t=1403s) (⏱️ 23:23-27:14)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=gV3kFWWQLhc&t=2603s) (⏱️ 43:23-44:00)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=lPi6195RlI0&t=1466s) (⏱️ 24:26-28:20)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=zjLZrqpH1jo&t=951s) (⏱️ 15:51-17:10)
+- [Unsal Unlu](https://www.youtube.com/watch?v=WpIpGiczAck&t=398s) (⏱️ 06:38-07:13)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=dg0uGyskRv4&t=2327s) (⏱️ 38:47-47:59)
+- [Onlar TV](https://www.youtube.com/watch?v=sBh2eQyxYqA&t=664s) (⏱️ 11:04-16:17)
+- [Serdar Akinan](https://www.youtube.com/watch?v=v49C0yKBN3M&t=1200s) (⏱️ 20:00-30:38)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=Ha2q4b5KVoY&t=20s) (⏱️ 00:20-08:09)
 
 ---
 
-## 3. İsrail’de Netanyahu’suz Yeni Hükümet Kurulduğu Bildirildi
+## 3. Umut Erol'un Ölümünde Dört Kişi Tutuklandı
 
-- Eisenkot, Netanyahu’yu dışarıda bırakacak hükümet için yeterli desteği bulduğunu açıkladı.
-- Eisenkot, yeni kabineyi kurabileceğini İsrail Cumhurbaşkanı’na da bildirdiğini ifade etti.
-- Bazı haberlerde Netanyahu’suz yeni bir koalisyon hükümetinin kurulduğu da aktarıldı.
-- Eisenkot’un hükümetin kuruluşunu sosyal medya üzerinden yaptığı bir paylaşımla duyurduğu belirtildi.
-- İsrail Cumhurbaşkanı’nın da yeni hükümetin kurulduğunu açıkladığı haberlerde ayrıca belirtildi.
-- Yeni hükümetin meclisten güvenoyu almasının beklendiği de haberlerde ifade edildi.
-- Eisenkot’a destek veren siyasi oluşumlar arasında İsrailli Filistinlilerin partileri bulunuyor.
-- Azınlık hükümetinin siyasi dengeler nedeniyle kırılgan kalabileceği, yeniden seçimlere gidilebileceği belirtildi.
-- Yeni yönetimin Netanyahu’dan farklı politikalar izleyip izlemeyeceği henüz kesinlik kazanmadı.
-- Hükümet değişikliğinin Gazze’ye ve Filistinlilerin yaşamlarına somut etkileri belirsizliğini koruyor.
+- Konya'nın Akşehir ilçesindeki özel bakım merkezinde kalan Umut Erol öldü.
+- Hayatını kaybeden 16 yaşındaki Umut Erol, özel gereksinimli bir çocuktu.
+- Umut'un taşkınlık gerekçesiyle tekerlekli sandalyeye ve trabzana bağlandığı iddia edildi.
+- Görüntülerde sandalyeden kayarak düşen Umut, kaldırıldığı hastanede yaşamını yitirdi.
+- Görüntülerde bulunan çalışanların ve sağlık personelinin müdahalesinin yetersiz kaldığı öne sürüldü.
+- Ailesine başlangıçta Umut'un ilaç içtiği ve kalbinin durduğu söylendiği aktarıldı.
+- Umut'un ölümüyle ilgili yürütülen soruşturma kapsamında yedi personel gözaltına alındı.
+- Bakım merkezi müdürünün de aralarında bulunduğu dört kişi tutuklandı.
+- Soruşturmada gözaltına alınan diğer üç kişi hakkında adli kontrol kararı verildi.
+- Bakanlık müfettiş görevlendirdi, suç duyurusunda bulundu ve idari yaptırım uygulanacağını açıkladı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Murat Yetkin](https://www.youtube.com/watch?v=dGmL6WX5mzc&t=892s) (⏱️ 14:52-15:57)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=gV3kFWWQLhc&t=2541s) (⏱️ 42:21-43:23)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=lPi6195RlI0&t=1406s) (⏱️ 23:26-24:23)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=r0LuM52Jy3o&t=313s) (⏱️ 05:13-05:38)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=zjLZrqpH1jo&t=2227s) (⏱️ 37:07-39:43)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=dg0uGyskRv4&t=347s) (⏱️ 05:47-06:09)
+- [Unsal Unlu](https://www.youtube.com/watch?v=Uo_thjz9Bdo&t=797s) (⏱️ 13:17-18:25)
 
 ---
 
-## 4. 2027 Asgari Ücretinde Zam Beklentileri
+## 4. Bozdağ ve Akpınar’ın vefatları duyuruldu
 
-- 2027 asgari ücret görüşmelerinin ilk toplantısı 9 Aralık’ta yapılacak.
-- Türk-İş Başkanlar Kurulu toplantısının takvimi belirlendi, işçilerin talepleri bekleniyor.
-- ASKON Başkanı Orhan Aydın, asgari ücrette yaklaşık yüzde 30 zam önerdi.
-- Bu oranla asgari ücretin yaklaşık 36 bin 500 liraya çıkabileceği belirtiliyor.
-- Bütçe temelli tahminler, yüzde 30’un altında artışla 36.400 lirayı öngörüyor.
-- Muhalefet partilerinin asgari ücret için yaklaşık 50 bin lira istediği aktarılıyor.
-- Kabinede ekonomi başlıklarının ve emeklilerin beklediği kararların ele alınması bekleniyor.
-- En düşük emekli maaşına yaklaşık 4 bin liralık ek zam öngörülüyor.
-- Emeklilere daha seçici destek verilmesi de olası senaryolar arasında değerlendiriliyor.
-- Ücret artışlarının büyüklüğünün erken seçim işareti olarak yorumlanabileceği belirtiliyor.
+- Yayınlarda, eski Adalet Bakanı Bekir Bozdağ’ın hayatını kaybettiği bilgisi paylaşıldı.
+- Bozdağ’ın uzun süredir kanser nedeniyle tedavi gördüğü de belirtildi.
+- 9 Aralık’ta Ankara Ahmet Hamdi Akseki Camisi’ndeki namazın ardından defnedileceği belirtildi.
+- Ömer Çelik, Bozdağ’ın vefatı sonrasında sosyal medyada yapılan eleştirilere tepki gösterdi.
+- Çelik, eleştirenlerin olayın tamamını bilmediklerini ve sonradan mahcup olabileceklerini söyledi.
+- Yayında, Çelik’in açıklamasında neyi kastettiğini açıkça anlatmamasına da itiraz edildi.
+- BKM’nin kurucu ortağı yapımcı Necati Akpınar’ın da vefat ettiği bildirildi.
+- 64 yaşındaki Akpınar’ın uzun süredir kanser tedavisi gördüğü bilgisi paylaşıldı.
+- Yılmaz Erdoğan’la BKM’yi kuran Akpınar, birçok oyuncunun yetişmesine katkı sağladı.
+- Sanatçılar ve çalışma arkadaşları, Akpınar’ın ardından taziye ve veda mesajları paylaştı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Bahar Feyzan](https://www.youtube.com/watch?v=6fjRozx7dPQ) (⏱️ 00:00-00:12)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=SHuDYVSCsMg&t=1530s) (⏱️ 25:30-27:40)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=gV3kFWWQLhc&t=2288s) (⏱️ 38:08-39:00)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=Y_zpMAtz_HE&t=2368s) (⏱️ 39:28-40:43)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=dg0uGyskRv4&t=131s) (⏱️ 02:11-02:19)
 
 ---
 
-## 5. Hürmüz’de Askerî Gerilim ve Tanker Saldırıları
+## 5. Kar ve Soğuk Eğitimi Aksattı
 
-- Hürmüz Boğazı’nda bir Amerikan F-16 savaş uçağının dost ateşiyle düştüğü bildirildi.
-- İlk değerlendirmede uçağın başka bir Amerikan uçağınca yanlışlıkla hedeflendiği belirtildi.
-- Pilot, füze ve insansız hava aracı tehditleri sürerken fırlatma koltuğuyla kurtuldu.
-- Hürmüz çevresinde iki petrol tankerinin karıştığı olaylar enerji güvenliği endişelerini artırdı.
-- İran Devrim Muhafızları, bir tankerin deniz mayınına çarparak patladığını açıkladı.
-- Birleşik Arap Emirlikleri yakınlarında başka tankerin, kimliği belirlenemeyen mühimmatla vurulduğu belirtildi.
-- Brent petrolün sabah saatlerinde varil başına 93 dolar seviyesinde olduğu aktarıldı.
-- Ayrı bir haberde Evrensel, Aliağa’da ithal hurdadan üretilen çeliğin ihracatını anlattı.
-- Avrupa ve Amerika’dan gelen hurdanın pahalanmasıyla işçilerin düşük ücretlerle güvensiz çalıştırıldığı aktarıldı.
-- Bu çalışma düzeninin Aliağa’daki işçi ölümleriyle bağlantısı da gündeme getirildi.
+- Türkiye’nin batısından doğusuna kadar kar yağışı ve soğuk hava etkisini sürdürüyor.
+- Ankara’da hissedilen sıcaklığın eksi 11 dereceye kadar düştüğü bilgisi paylaşıldı.
+- Ankara’da gün boyunca da havanın çok soğuk kalması bekleniyor.
+- Soğuk havada dışarıda çalışmak zorunda kalanların durumuna da dikkat çekildi.
+- İstanbul’da kar yağışına rağmen okullar için tatil kararı alınmadı.
+- İstanbul Valisi Davut Gül, meteorolojik verilerin takip edildiğini söyledi.
+- Gül, zorunlu bir durum oluşursa okulların tatil edileceğini de belirtti.
+- Ağrı, Ardahan, Bayburt, Bingöl ve Bolu’da kar nedeniyle eğitime ara verildi.
+- Çanakkale, Düzce, Erzincan, Erzurum ve Giresun’da da eğitime ara verildi.
+- Kars, Kastamonu, Ordu, Sakarya, Samsun ve Tokat’ta da eğitime ara verildi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Unsal Unlu](https://www.youtube.com/watch?v=q6xgCnz2-s0&t=2212s) (⏱️ 36:52-37:59)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=r0LuM52Jy3o&t=341s) (⏱️ 05:41-05:59)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=Ha2q4b5KVoY&t=1576s) (⏱️ 26:16-27:24)
+- [Unsal Unlu](https://www.youtube.com/watch?v=Uo_thjz9Bdo&t=2216s) (⏱️ 36:56-38:05)
 
 ---
 
-## 6. Yüksek Yargı Kararları ve Hak Tartışmaları
+## 6. Kırıkkale ve İstanbul’da Görevden Uzaklaştırmalar
 
-- AYM, TMSF’nin şirket sahiplerinden tahsilat yapmasını sağlayan iki hükmü iptal etti.
-- Karar, tasfiye edilen tasarruf finansman şirketleriyle ilgili ödemelerin tahsilatını kapsıyor.
-- İptal gerekçesinde mülkiyet hakkı ve hukuki belirlilik sorunları öne çıktı.
-- Yayında, ödeme alamadıklarını söyleyen fon ve hisse yatırımcıları için şeffaflık istendi.
-- AYM kararlarının herkesi bağlamasına rağmen bazı kararların uygulanmadığı eleştirisi yapıldı.
-- Can Atalay’ın AYM kararına rağmen cezaevinde tutulduğu, Meclis’te bulunması gerektiği belirtildi.
-- Kararları uygulamayanlara yaptırım getirilmesi ve mevcut anayasal hakların korunması savunuldu.
-- Osman Kavala’nın avukatları, tahliye taleplerini reddeden mahkeme üyelerini HSK’ya şikâyet etti.
-- Avukatlar, AİHM’in kesin ve bağlayıcı ihlal kararının uygulanmadığını ileri sürdü.
-- Kararların kanun yararına bozulması için Adalet Bakanlığı’na da başvurulduğu açıklandı.
+- Kırıkkale’nin Karakeçili ilçesinde Belediye Başkanı Hüseyin Özçelik görevden uzaklaştırıldı.
+- Özçelik’in görevden uzaklaştırılması, kasten yaralama suçlamasıyla tutuklanmasının ardından gerçekleşti.
+- İstanbul Çekmeköy’de Yalçın D.’nin bir polis memuruna tokat attığı görüntülendi.
+- Sosyal medyada yayılan görüntülerdeki Yalçın D.’nin tehditlerde bulunduğu da aktarıldı.
+- Görüntülerin yayılmasının ardından Yalçın D., olayla ilgili olarak gözaltına alındı.
+- Çekmeköy İlçe Emniyet Müdürlüğünde görevli polis memurunun da görevden uzaklaştırıldığı belirtildi.
+- Yalçın D., inşaat ve emlak sektörlerinde çalıştığını ifade etti.
+- Tarafların önceden tanıştığı ve aralarında kişisel anlaşmazlık bulunduğu öne sürüldü.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Bahar Feyzan](https://www.youtube.com/watch?v=6fjRozx7dPQ&t=270s) (⏱️ 04:30-07:50)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=gV3kFWWQLhc&t=1039s) (⏱️ 17:19-20:07)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=dg0uGyskRv4&t=249s) (⏱️ 04:09-04:28)
+- [Onlar TV](https://www.youtube.com/watch?v=sBh2eQyxYqA&t=514s) (⏱️ 08:34-11:00)
 
 ---
 
-## 7. Tahliye Kararları ve Soruşturmalar Gündemde
+## 7. Kilyos’ta Karaya Oturan Gemiden Denizciler Kurtarıldı
 
-- İzmir’in eski Büyükşehir Belediye Başkanı Tunç Soyer, 17 ay sonra tahliye edildi.
-- Soyer, ülkedeki kutuplaşmaya dikkat çekerek vatandaşları bu tuzağa düşmemeye çağırdı.
-- Tahliyesinin ardından Soyer’in ailesiyle birlikte dinlenmeye çekildiği bilgisi paylaşıldı.
-- Fatma Betül’ün 19 gün sonra tahliye edilmesi kamuoyunda tepki topladı.
-- AK Partili milletvekili Serkan Bayram, tutuklama ve tahliye kararlarını değerlendirdi.
-- Bayram, bu kararların topluma açıklanmasının zor olduğunu ifade etti.
-- Bayram, sermaye piyasası suçlarında cezaların ve güvenlik tedbirlerinin yeniden değerlendirilmesini istedi.
-- Halk TV Programlar Koordinatörü Kürşat Oğuz, gözaltının ardından ev hapsiyle tahliye edildi.
-- Kürşat Oğuz hakkındaki soruşturma dosyasının ise halen sürdüğü aktarıldı.
-- Halk TV’deki kadın sunucuların da daha önce ifadelerine başvurulduğu hatırlatıldı.
+- Sarıyer'in Kilyos açıklarında bir yük gemisi fırtına nedeniyle karaya oturdu.
+- Gemideki 15 denizci, halatlarla gerçekleştirilen kurtarma operasyonuyla karaya çıkarıldı.
+- Ayrı bir olayda, FETÖ/PDY soruşturması kapsamında 18 şüpheli gözaltına alındı.
+- Operasyon, MİT ve emniyet birimlerinin yürüttüğü ortak çalışmayla gerçekleştirildi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Ozlem Gurses](https://www.youtube.com/watch?v=lPi6195RlI0&t=1323s) (⏱️ 22:03-23:00)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=r0LuM52Jy3o&t=2905s) (⏱️ 48:25-49:23)
+- [Unsal Unlu](https://www.youtube.com/watch?v=Uo_thjz9Bdo&t=911s) (⏱️ 15:11-15:26)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=dg0uGyskRv4&t=408s) (⏱️ 06:48-07:00)
 
 ---
 
-## 8. Umut Erol’un Ölümüyle İlgili Soruşturma Başlatıldı
+## 8. Gündeme Yansıyan İki Farklı Haber
 
-- Konya’nın Akşehir ilçesindeki bakım merkezinde kalan 16 yaşındaki Umut Erol öldü.
-- Özel gereksinimli çocuğun bağlandığı iddiasını milletvekili Turan Çömez kamuoyuna aktardı.
-- Çömez, çalışanların Umut’u tekerlekli sandalyeye ve duvardaki tırabzana bağladığını söyledi.
-- Düşmesinin ardından hastaneye kaldırılan Umut, yoğun bakım tedavisinde yaşamını yitirdi.
-- Oksijensiz kaldığı, boyun omurlarında kayma ve ağır beyin ödemi bildirildi.
-- Bakanlık, yedi kişinin gözaltına alındığını, müfettiş görevlendirildiğini ve suç duyurusunu açıkladı.
-- Babası Maksut Erol, oğlunun bakım merkezinde boynundan bağlandığını ileri sürdü.
-- Aile, devlet bakımına başvururken merkezin yeterliliği konusunda kendilerine güvence verildiğini anlattı.
-- Ayrıca, 68 kuşağından işçi hakları savunucusu Çetin Uygur’un öldüğü bildirildi.
-- Uygur’un cenazesi, Bağlarbaşı Kültür Merkezi’ndeki törenin ardından Karacaahmet Mezarlığı’na defnedilecek.
+- Mahkeme, Seçil Erzan’ın yeniden yargılanma talebi sonrasında kararını açıkladı.
+- Erzan’a 55 yıl 1 ay 2 gün hapis cezası verildi.
+- Mahkemenin Erzan hakkında ayrıca adli para cezasına hükmettiği de bildirildi.
+- Erzan, duruşmada annesinin sağlık durumunu ve uzun hapis süresini dile getirdi.
+- Ayrı bir haberde, Hasan Mezarcı’nın evliliğinin 2025’te sona erdiği aktarıldı.
+- Mezarcı, 2017’de yaptığı bu evliliği 'İncil’de müjdelenen evlilik' olarak tanımlamıştı.
+- Esin Mezarcı’nın daha sonra eski eşinin çevresinden biriyle evlendiği belirtildi.
+- Haberi aktaran gazeteci, Hasan Mezarcı’yla görüştüğünü ve ayrılığı doğrulattığını söyledi.
+- Esin Mezarcı, anlatılanları genel olarak doğruladı; yeni eşinin 'havari' sayılmasına itiraz etti.
+- Programda, olayın ayrıntıları hakkında ileride bir röportaj yapılabileceği de belirtildi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Unsal Unlu](https://www.youtube.com/watch?v=q6xgCnz2-s0&t=1703s) (⏱️ 28:23-28:56)
-- [Cigdem Toker](https://www.youtube.com/watch?v=WjwjA94jrlc&t=678s) (⏱️ 11:18-15:36)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=Ha2q4b5KVoY&t=1354s) (⏱️ 22:34-23:27)
+- [Onlar TV](https://www.youtube.com/watch?v=UzdAXZImiA8&t=4290s) (⏱️ 71:30-80:11)
 
 ---
 
-## 9. Irak'tan Kürt Gruplara Devir İçin Ültimatom
+## 9. KKTC’de CTP Kazandı, İncirli Başbakan Olabilir
 
-- Irak hükümetinin Kürt gruplara devir konusunda ültimatom verdiği belirtildi.
-- Sınır kapıları ve petrol kuyularının hükümet birliklerine teslimi istendi.
-- 8 Aralık olarak belirlenen teslim süresinin uzatılıp uzatılmayacağı henüz belirsiz.
-- Gelişmenin Türkiye'deki “Terörsüz Türkiye” sürecini de etkileyebileceği ifade edildi.
-- Dışişleri Bakanı Hakan Fidan'ın 7-8 Aralık'ta Irak'ı ziyaret edeceği açıklandı.
-
-**Bu haberi kapsayan muhabirler:**
-
-- [Murat Yetkin](https://www.youtube.com/watch?v=dGmL6WX5mzc&t=749s) (⏱️ 12:29-12:50)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=r0LuM52Jy3o&t=279s) (⏱️ 04:39-04:47)
-
----
-
-## 10. Terörsüz Türkiye Sürecinde Ekonomi ve Müzakere
-
-- Bir gazete, Terörsüz Türkiye sürecinin Güneydoğu ekonomisini canlandırdığını ileri sürdü.
-- Haberde, petrol üretimi ve ihracatının rekor seviyelere ulaştığı iddia edildi.
-- Turist sayısının on kat arttığı, son bir yılda 49 otel açıldığı belirtildi.
-- Ünsal Ünlü, bu ekonomik gelişmelerin hangi koşullarda gerçekleştiğini yayında sorguladı.
-- Tuncer Bakırhan, devlet çatışmada üstün gelseydi müzakere masasının kurulmayacağını söyledi.
-- Bakırhan’ın sözleri, devletin ve güvenlik güçlerinin rolüne ilişkin tartışma yarattı.
-- Bahar Feyzan’ın yayınında, örgüte dış desteğin azalmasının sürece etkisi sorgulandı.
+- KKTC seçimlerini Cumhuriyetçi Türk Partisi yüzde 40,18 oyla kazandı.
+- İktidardaki Ulusal Birlik Partisi ise seçimlerde yüzde 31,58 oyda kaldı.
+- CTP'nin üç milletvekili çıkaran Toplumcu Demokrasi Partisi'yle koalisyon kurması bekleniyor.
+- CTP lideri Sıla Usar İncirli'nin yeni hükümete başkanlık etmesi bekleniyor.
+- İncirli, hükümet kurulursa ülkenin seçilmiş ilk kadın başbakanı olabilecek.
+- CTP'nin kazandığı toplam 25 milletvekilliğinin 11'ini kadın adaylar elde etti.
+- Seçim sonuçlarıyla birlikte Meclis'teki toplam kadın milletvekili sayısı 14'e yükseldi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Unsal Unlu](https://www.youtube.com/watch?v=q6xgCnz2-s0&t=2673s) (⏱️ 44:33-45:14)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=r0LuM52Jy3o&t=3727s) (⏱️ 62:07-63:38)
+- [Unsal Unlu](https://www.youtube.com/watch?v=Uo_thjz9Bdo&t=899s) (⏱️ 14:59-15:09)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=zjLZrqpH1jo&t=2160s) (⏱️ 36:00-37:07)
 
 ---
 
