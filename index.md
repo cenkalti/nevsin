@@ -1,184 +1,215 @@
 # Bugün Ne Oldu?
 
-*8 December 2026 tarihli günlük haber raporu - 9 haber birleştirildi*
+*9 December 2026 tarihli günlük haber raporu - 10 haber birleştirildi*
 
-## 1. Fon Krizinde Ayrıcalıklı İşlem İddiaları Meclis'te
+## 1. Besim Dutlulu’nun Paylaşımı Siyasi Tartışma Yarattı
 
-- Fon krizi, 7 Aralık'taki 2027 bütçe görüşmelerinde Meclis gündemine taşındı.
-- Şık, Kaya çiftinin 19-25 Ağustos'ta fonlara 819 milyon lira yatırdığını iddia etti.
-- Çiftin 17 Eylül satışlarıyla 63 milyon lira kazandığı öne sürüldü.
-- Diğer yatırımcılar satış yapamazken gerçekleştirildiği ileri sürülen işlemler ayrıcalık şüphesi doğurdu.
-- Şık, 14-17 Eylül'de fonlardan 217 milyar lira çıktığını öne sürdü.
-- Muhalefet listelerin açıklanmasını isterken, MHP sorumluların yargılanması gerektiğini vurguladı.
-- Yılmaz, iddianameler hazırlandıktan sonra soruşturmada yeni isimlerin açıklanabileceğini söyledi.
-- Yılmaz, yaklaşık 445 bin yatırımcıya 199,55 milyar lira ödendiğini açıkladı.
-- Mağdurlar düşük ödemelere itiraz ederken, Kartal'da miting hazırlığı yapıldığı bildirildi.
-- Hazırlanan yasa taslağı, kayıpların sorumlulardan tahsilini ve cezaların artırılmasını öngörüyor.
+- Manisa Büyükşehir Belediye Başkanı Besim Dutlulu’nun paylaşımı siyasi tartışma yarattı.
+- Dutlulu sosyal medyada “Ne hırsıza ne hırsızlığa sahip çıkmam” dedi.
+- Paylaşım, Özgür Özel ve Ekrem İmamoğlu’na yönelik mesaj olarak yorumlandı.
+- Dutlulu açıklamasında Özgür Özel’i hedef almadığını daha sonra belirtti.
+- Ferdi Zeyrek döneminde usulsüzlükler yaşandığını ileri süren Dutlulu, rahatsızlığını dile getirdi.
+- Ankara ve Manisa başsavcılıklarından konuyla ilgili yazılar geldiğini söyledi.
+- Kulislerde Zeyrek döneminden kalan çalışanlarla bazı uygulamalardan rahatsız olduğu öne sürüldü.
+- Dutlulu’nun partisinden ayrılabileceği konuşulurken AK Parti’ye geçiş iddiaları da gündeme geldi.
+- Bazı aktarımlarda gayriresmî görüşmelerden söz edilirken başka haberlerde geçişi reddettiği belirtildi.
+- Dutlulu’nun henüz ayrılık kararı almadığı aktarılırken geçiş iddiaları da kesinleşmedi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Unsal Unlu](https://www.youtube.com/watch?v=WpIpGiczAck&t=118s) (⏱️ 01:58-06:23)
-- [Onlar TV](https://www.youtube.com/watch?v=UzdAXZImiA8&t=356s) (⏱️ 05:56-34:38)
-- [Serdar Akinan](https://www.youtube.com/watch?v=v49C0yKBN3M) (⏱️ 00:00-19:54)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=Y_zpMAtz_HE&t=1517s) (⏱️ 25:17-26:19)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=zjLZrqpH1jo&t=1362s) (⏱️ 22:42-25:15)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=dg0uGyskRv4&t=1259s) (⏱️ 20:59-25:48)
-- [Hilal Koylu](https://www.youtube.com/watch?v=KZHPounr9BM&t=3s) (⏱️ 00:03-14:47)
-- [Murat Yetkin](https://www.youtube.com/watch?v=CSiA9FewjUk&t=4s) (⏱️ 00:04-19:35)
+- [Unsal Unlu](https://www.youtube.com/watch?v=2qM7t8vlN00&t=336s) (⏱️ 05:36-09:03)
+- [Onlar TV](https://www.youtube.com/watch?v=W0Pw9d762S4&t=73s) (⏱️ 01:13-05:27)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=V-2HNB_MEJA&t=952s) (⏱️ 15:52-19:55)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=wcyIf7rlgpo&t=2168s) (⏱️ 36:08-37:50)
+- [Murat Yetkin](https://www.youtube.com/watch?v=wHLLOQ9f_H4&t=399s) (⏱️ 06:39-09:23)
+- [Serdar Akinan](https://www.youtube.com/watch?v=HKbSQv2ibwM) (⏱️ 00:00-50:32)
 
 ---
 
-## 2. 2027 Bütçesine Vergi ve Faiz Eleştirisi
+## 2. Fon Krizinin Ekonomik ve Siyasi Yansımaları
 
-- 2027 bütçesinde 27,3 trilyon lira gider, 23,4 trilyon gelir öngörülüyor.
-- Dervişoğlu, yaklaşık dört trilyon liralık faiz giderinin vatandaşa yükünü eleştirdi.
-- Yaklaşık 20 trilyon liralık vergi hedefi, vergi adaleti tartışmalarını artırdı.
-- Özgür Özel, Meclis'in önemsizleştirildiğini savunarak hükümete erken seçim çağrısı yaptı.
-- Komisyon görüşmelerine katılım yüzde 44'te kalırken iktidarın boş sıraları eleştirildi.
-- Yılmaz, 2027 sonunda enflasyonu yüzde 21'e indirmeyi hedeflediklerini açıkladı.
-- Asgari ücret görüşmeleri öncesinde yüzde 30 zam olasılığı gündeme geldi.
-- İşçilerin vergi ve enflasyon kaybının 3,1 trilyon lirayı aştığı aktarıldı.
-- Ankara'da bazı hanelerin doğalgaz faturalarının 10 bin liraya ulaştığı bildirildi.
-- Otoyollara ödenen 85 milyarın hanehalkı transferi gösterildiği iddiası şeffaflık tartışması yarattı.
+- Sonar'ın kasım anketinde katılımcıların yüzde 82,8'i krizin ekonomiyi etkilediğini belirtti.
+- Ankette yaklaşık yüzde 78 yönetimi başarısız, yüzde 48,1 hükümeti sorumlu buldu.
+- Fonlardan 1,3 trilyon, TEFAS'tan 251 milyar liralık net çıkış yaşandığı aktarıldı.
+- Muhalefetin fon krizini araştırmak için sunduğu komisyon önergesi AKP-MHP oylarıyla reddedildi.
+- Cevdet Yılmaz, iddianamede adı geçenlerin kamuoyuna açıklanacağını söyledi.
+- Serkan Bayram, Kaya'nın daha erken açıklama yapıp özür dilemesini savundu.
+- Bazı fon soruşturması şüphelilerinin adli kontrol şartıyla serbest bırakıldığı aktarıldı.
+- Timur Soykan'ın haberinde Odine hisselerinin yapay biçimde yükseltildiği iddia edildi.
+- Hayrettin Karaman'ın fon krizine ilişkin yazıları ilahiyatçılar arasında tartışma yarattı.
+- Deniz Zeyrek, güvenin sağlanması için sorumlulardan hesap sorulması gerektiğini savundu.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=zjLZrqpH1jo&t=951s) (⏱️ 15:51-17:10)
-- [Unsal Unlu](https://www.youtube.com/watch?v=WpIpGiczAck&t=398s) (⏱️ 06:38-07:13)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=dg0uGyskRv4&t=2327s) (⏱️ 38:47-47:59)
-- [Onlar TV](https://www.youtube.com/watch?v=sBh2eQyxYqA&t=664s) (⏱️ 11:04-16:17)
-- [Serdar Akinan](https://www.youtube.com/watch?v=v49C0yKBN3M&t=1200s) (⏱️ 20:00-30:38)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=Ha2q4b5KVoY&t=20s) (⏱️ 00:20-08:09)
+- [Onlar TV](https://www.youtube.com/watch?v=JCNEGIcxY4E&t=950s) (⏱️ 15:50-23:30)
+- [Rusen Cakir](https://www.youtube.com/watch?v=Pvo-xXXVdNU&t=4s) (⏱️ 00:04-14:28)
+- [Murat Yetkin](https://www.youtube.com/watch?v=wHLLOQ9f_H4&t=796s) (⏱️ 13:16-18:05)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=B1UKRmfurrY&t=429s) (⏱️ 07:09-11:40)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=wcyIf7rlgpo&t=1744s) (⏱️ 29:04-31:02)
 
 ---
 
-## 3. Umut Erol'un Ölümünde Dört Kişi Tutuklandı
+## 3. Asgari Ücret Görüşmelerinde Türk-İş Masaya Katılmadı
 
-- Konya'nın Akşehir ilçesindeki özel bakım merkezinde kalan Umut Erol öldü.
-- Hayatını kaybeden 16 yaşındaki Umut Erol, özel gereksinimli bir çocuktu.
-- Umut'un taşkınlık gerekçesiyle tekerlekli sandalyeye ve trabzana bağlandığı iddia edildi.
-- Görüntülerde sandalyeden kayarak düşen Umut, kaldırıldığı hastanede yaşamını yitirdi.
-- Görüntülerde bulunan çalışanların ve sağlık personelinin müdahalesinin yetersiz kaldığı öne sürüldü.
-- Ailesine başlangıçta Umut'un ilaç içtiği ve kalbinin durduğu söylendiği aktarıldı.
-- Umut'un ölümüyle ilgili yürütülen soruşturma kapsamında yedi personel gözaltına alındı.
-- Bakım merkezi müdürünün de aralarında bulunduğu dört kişi tutuklandı.
-- Soruşturmada gözaltına alınan diğer üç kişi hakkında adli kontrol kararı verildi.
-- Bakanlık müfettiş görevlendirdi, suç duyurusunda bulundu ve idari yaptırım uygulanacağını açıkladı.
+- 2027 asgari ücretini belirleyecek komisyon, 9 Aralık'ta ilk toplantısını yaptı.
+- Komisyonun ikinci toplantısı, görüşmelerin sürdürülmesi için 15 Aralık tarihine ertelendi.
+- Türk-İş, görüşmelerde etkili olamadığını belirterek komisyonun ilk toplantısına katılmadı.
+- Türk-İş, net asgari ücretin 46 bin liraya yükseltilmesini talep ediyor.
+- Sendika, temmuzda altı aylık enflasyon kaybını karşılayacak ek zam istiyor.
+- Mevcut 28 bin 75 liralık ücretin geçinmeye yetmediği vurgulanıyor.
+- Ücret belirlenirken çalışanların geçimiyle işletmelerin ödeme kapasitesinin gözetilmesi savunuluyor.
+- DİSK, TMMOB, KESK ve TTB, 12 Aralık'ta Ankara Tandoğan'da miting düzenleyecek.
+- Mitingde hayat pahalılığı, asgari ücret ve emekli zamları gündeme taşınacak.
+- İşçiler, işten çıkarmaların yasaklanmasını, güvenlik önlemlerini ve sendikalaşma engellerinin kaldırılmasını istiyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=zjLZrqpH1jo&t=2227s) (⏱️ 37:07-39:43)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=dg0uGyskRv4&t=347s) (⏱️ 05:47-06:09)
-- [Unsal Unlu](https://www.youtube.com/watch?v=Uo_thjz9Bdo&t=797s) (⏱️ 13:17-18:25)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=V-2HNB_MEJA) (⏱️ 00:00-01:53)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=wcyIf7rlgpo&t=1591s) (⏱️ 26:31-27:55)
+- [Unsal Unlu](https://www.youtube.com/watch?v=2qM7t8vlN00&t=42s) (⏱️ 00:42-01:00)
+- [Murat Yetkin](https://www.youtube.com/watch?v=wHLLOQ9f_H4&t=1086s) (⏱️ 18:06-19:07)
+- [Cigdem Toker](https://www.youtube.com/watch?v=9gyP84BJoHo&t=265s) (⏱️ 04:25-05:26)
 
 ---
 
-## 4. Bozdağ ve Akpınar’ın vefatları duyuruldu
+## 4. İşçi önderi Çetin Uygur son yolculuğuna uğurlandı
 
-- Yayınlarda, eski Adalet Bakanı Bekir Bozdağ’ın hayatını kaybettiği bilgisi paylaşıldı.
-- Bozdağ’ın uzun süredir kanser nedeniyle tedavi gördüğü de belirtildi.
-- 9 Aralık’ta Ankara Ahmet Hamdi Akseki Camisi’ndeki namazın ardından defnedileceği belirtildi.
-- Ömer Çelik, Bozdağ’ın vefatı sonrasında sosyal medyada yapılan eleştirilere tepki gösterdi.
-- Çelik, eleştirenlerin olayın tamamını bilmediklerini ve sonradan mahcup olabileceklerini söyledi.
-- Yayında, Çelik’in açıklamasında neyi kastettiğini açıkça anlatmamasına da itiraz edildi.
-- BKM’nin kurucu ortağı yapımcı Necati Akpınar’ın da vefat ettiği bildirildi.
-- 64 yaşındaki Akpınar’ın uzun süredir kanser tedavisi gördüğü bilgisi paylaşıldı.
-- Yılmaz Erdoğan’la BKM’yi kuran Akpınar, birçok oyuncunun yetişmesine katkı sağladı.
-- Sanatçılar ve çalışma arkadaşları, Akpınar’ın ardından taziye ve veda mesajları paylaştı.
+- İşçi önderi Çetin Uygur, 86 yaşında hayatını kaybetmesinin ardından uğurlandı.
+- İstanbul’da düzenlenen cenaze törenine siyasetçiler, işçiler ve mücadele arkadaşları katıldı.
+- Uygur, 68 kuşağının devrimcilerinden ve önemli işçi önderlerinden biri olarak anıldı.
+- Yeraltı Maden-İş Sendikası'nın kurucu başkanı Uygur, İşçilerin Sesi gazetesini çıkardı.
+- Konuşmalarda Uygur’un ömrünü işçi haklarına ve emek mücadelesine adadığı vurgulandı.
+- Özgür Özel, anma töreninde Uygur’un madencilik ve öğrenci hareketlerindeki rolünü anlattı.
+- Zeyrek, Türkiye’de sendikaların geçmişe kıyasla etkisini kaybettiğini ve işçi mücadelesinin zayıfladığını savundu.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Ozlem Gurses](https://www.youtube.com/watch?v=Y_zpMAtz_HE&t=2368s) (⏱️ 39:28-40:43)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=dg0uGyskRv4&t=131s) (⏱️ 02:11-02:19)
+- [Unsal Unlu](https://www.youtube.com/watch?v=2qM7t8vlN00&t=2657s) (⏱️ 44:17-44:29)
+- [Onlar TV](https://www.youtube.com/watch?v=JCNEGIcxY4E&t=643s) (⏱️ 10:43-13:36)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=wcyIf7rlgpo&t=1406s) (⏱️ 23:26-26:31)
 
 ---
 
-## 5. Kar ve Soğuk Eğitimi Aksattı
+## 5. Doğal Gazda Kademeli Tarife ve Fatura Tartışması
 
-- Türkiye’nin batısından doğusuna kadar kar yağışı ve soğuk hava etkisini sürdürüyor.
-- Ankara’da hissedilen sıcaklığın eksi 11 dereceye kadar düştüğü bilgisi paylaşıldı.
-- Ankara’da gün boyunca da havanın çok soğuk kalması bekleniyor.
-- Soğuk havada dışarıda çalışmak zorunda kalanların durumuna da dikkat çekildi.
-- İstanbul’da kar yağışına rağmen okullar için tatil kararı alınmadı.
-- İstanbul Valisi Davut Gül, meteorolojik verilerin takip edildiğini söyledi.
-- Gül, zorunlu bir durum oluşursa okulların tatil edileceğini de belirtti.
-- Ağrı, Ardahan, Bayburt, Bingöl ve Bolu’da kar nedeniyle eğitime ara verildi.
-- Çanakkale, Düzce, Erzincan, Erzurum ve Giresun’da da eğitime ara verildi.
-- Kars, Kastamonu, Ordu, Sakarya, Samsun ve Tokat’ta da eğitime ara verildi.
+- Kışın başlamasıyla yükselen doğal gaz faturaları ve kademeli tarife tartışılıyor.
+- Enerji Bakanı, kademeli fiyat uygulamasının etkisinin kamuoyunda abartıldığını ifade etti.
+- Bakan, Ankara'da belirtilen ölçüde artış yaşayacak abonelerin oranını yüzde 3 açıkladı.
+- Programlarda bazı faturaların 16 bin ile 30 bin liraya ulaştığı aktarıldı.
+- Bazı faturalarda geçen yıla göre artışın yüzde 125'i bulduğu belirtildi.
+- Deniz Zeyrek, kademe aşılınca tüketimin tamamının yüksek tarifeden hesaplanabildiğini söyledi.
+- Deniz Yavuz Yılmaz'a göre limit aşımı faturadaki devlet desteğini azaltabiliyor.
+- Aylık limitlerin açıklanma zamanının abonelerin tüketim takibini zorlaştırdığı ifade edildi.
+- Google aramalarında fatura hesaplama, yüksek faturalar ve gazın kesilmesi öne çıktı.
+- Yüksek faturaların geçim kaygısını artırdığı belirtilirken, uzmanlar faturaların kontrolünü önerdi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Ozlem Gurses](https://www.youtube.com/watch?v=Ha2q4b5KVoY&t=1576s) (⏱️ 26:16-27:24)
-- [Unsal Unlu](https://www.youtube.com/watch?v=Uo_thjz9Bdo&t=2216s) (⏱️ 36:56-38:05)
+- [Unsal Unlu](https://www.youtube.com/watch?v=2qM7t8vlN00&t=139s) (⏱️ 02:19-02:40)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=wcyIf7rlgpo&t=2395s) (⏱️ 39:55-43:23)
+- [Onlar TV](https://www.youtube.com/watch?v=JCNEGIcxY4E&t=234s) (⏱️ 03:54-08:18)
 
 ---
 
-## 6. Kırıkkale ve İstanbul’da Görevden Uzaklaştırmalar
+## 6. Yargıtay’dan CHP Kurultayı Davasında Usulden Ret
 
-- Kırıkkale’nin Karakeçili ilçesinde Belediye Başkanı Hüseyin Özçelik görevden uzaklaştırıldı.
-- Özçelik’in görevden uzaklaştırılması, kasten yaralama suçlamasıyla tutuklanmasının ardından gerçekleşti.
-- İstanbul Çekmeköy’de Yalçın D.’nin bir polis memuruna tokat attığı görüntülendi.
-- Sosyal medyada yayılan görüntülerdeki Yalçın D.’nin tehditlerde bulunduğu da aktarıldı.
-- Görüntülerin yayılmasının ardından Yalçın D., olayla ilgili olarak gözaltına alındı.
-- Çekmeköy İlçe Emniyet Müdürlüğünde görevli polis memurunun da görevden uzaklaştırıldığı belirtildi.
-- Yalçın D., inşaat ve emlak sektörlerinde çalıştığını ifade etti.
-- Tarafların önceden tanıştığı ve aralarında kişisel anlaşmazlık bulunduğu öne sürüldü.
+- Yargıtay, CHP’nin 2023’teki 38. Olağan Kurultayı hakkındaki temyizi usulden reddetti.
+- CHP temyiz başvurusundan vazgeçtiği için dosya esastan, yani içerik yönünden incelenmedi.
+- Murat Yetkin, kararın beşe karşı dört oyla alındığını aktardı.
+- Deniz Zeyrek, kurultayı geçersiz sayan yerel mahkeme kararının kesinleştiğini belirtti.
+- Lütfü Savaş’ın şikâyetine ilişkin hüküm, konunun YSK’nin görevinde olmasıyla bozuldu.
+- Kararda, Bölge Adliye Mahkemesi’nin bu konuda yetkili olmadığı değerlendirmesi bulunuyor.
+- Çiğdem Toker, yeni kurultayın önünün açıldığını, Kılıçdaroğlu yönetiminin sürdüğünü aktardı.
+- Zeyrek, CHP’nin 45 gün içinde kurultay yapmak zorunda kalabileceğini söyledi.
+- Zeyrek, kurultay takvimi nedeniyle CHP’nin erken seçime katılımının tartışılabileceğini söyledi.
+- Zeyrek, YSK’nin CHP’yi dışlayabileceğini, ancak katılımının engellenmesini beklemediğini ifade etti.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Bahar Feyzan](https://www.youtube.com/watch?v=dg0uGyskRv4&t=249s) (⏱️ 04:09-04:28)
-- [Onlar TV](https://www.youtube.com/watch?v=sBh2eQyxYqA&t=514s) (⏱️ 08:34-11:00)
+- [Cigdem Toker](https://www.youtube.com/watch?v=9gyP84BJoHo&t=97s) (⏱️ 01:37-04:13)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=wcyIf7rlgpo&t=89s) (⏱️ 01:29-06:38)
+- [Murat Yetkin](https://www.youtube.com/watch?v=wHLLOQ9f_H4&t=56s) (⏱️ 00:56-04:15)
 
 ---
 
-## 7. Kilyos’ta Karaya Oturan Gemiden Denizciler Kurtarıldı
+## 7. İBB Soruşturmasında Kripto Para Aktarımı İddiası
 
-- Sarıyer'in Kilyos açıklarında bir yük gemisi fırtına nedeniyle karaya oturdu.
-- Gemideki 15 denizci, halatlarla gerçekleştirilen kurtarma operasyonuyla karaya çıkarıldı.
-- Ayrı bir olayda, FETÖ/PDY soruşturması kapsamında 18 şüpheli gözaltına alındı.
-- Operasyon, MİT ve emniyet birimlerinin yürüttüğü ortak çalışmayla gerçekleştirildi.
+- İBB soruşturması kapsamında düzenlenen operasyonda toplam 20 kişinin gözaltına alındığı bildirildi.
+- Savcılık, kripto para platformları üzerinden yurtdışına 41,6 milyar lira aktarıldığını öne sürdü.
+- Bir gazete, hafriyat soruşturmasındaki Gül İbrahimoğlu’nun para kaçırdığını iddia etti.
+- Gözaltına alınanlar arasında İBB genel sekreterinin de bulunduğu aktarıldı.
+- Kaynaklar, genel sekreterin adını Okan veya Volkan Demir olarak aktardı.
+- Onlar TV, gözaltıların sabaha karşı düzenlenen operasyonla gerçekleştirildiğini aktardı.
+- Demir’in gözaltı öncesinde AKOM’da kar yağışı hazırlıklarında görev yaptığı belirtildi.
+- Demir’in, İmamoğlu’nun tutuklanması sonrasında belediye bütçesinin yönetiminde önemli rol oynadığı aktarıldı.
+- Yayınlarda gözaltılar eleştirilirken, siyasi hamle değerlendirmeleri de yorum olarak sunuldu.
+- İddiaların yargı kararıyla kesinleşmediği, soruşturma ayrıntılarının henüz kamuoyuna açıklanmadığı belirtildi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Unsal Unlu](https://www.youtube.com/watch?v=Uo_thjz9Bdo&t=911s) (⏱️ 15:11-15:26)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=dg0uGyskRv4&t=408s) (⏱️ 06:48-07:00)
+- [Unsal Unlu](https://www.youtube.com/watch?v=2qM7t8vlN00&t=2571s) (⏱️ 42:51-43:49)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=wcyIf7rlgpo&t=1979s) (⏱️ 32:59-33:47)
+- [Onlar TV](https://www.youtube.com/watch?v=JCNEGIcxY4E&t=2635s) (⏱️ 43:55-48:05)
 
 ---
 
-## 8. Gündeme Yansıyan İki Farklı Haber
+## 8. Amasra’daki Maden Patlamasında Bir İşçi Öldü
 
-- Mahkeme, Seçil Erzan’ın yeniden yargılanma talebi sonrasında kararını açıkladı.
-- Erzan’a 55 yıl 1 ay 2 gün hapis cezası verildi.
-- Mahkemenin Erzan hakkında ayrıca adli para cezasına hükmettiği de bildirildi.
-- Erzan, duruşmada annesinin sağlık durumunu ve uzun hapis süresini dile getirdi.
-- Ayrı bir haberde, Hasan Mezarcı’nın evliliğinin 2025’te sona erdiği aktarıldı.
-- Mezarcı, 2017’de yaptığı bu evliliği 'İncil’de müjdelenen evlilik' olarak tanımlamıştı.
-- Esin Mezarcı’nın daha sonra eski eşinin çevresinden biriyle evlendiği belirtildi.
-- Haberi aktaran gazeteci, Hasan Mezarcı’yla görüştüğünü ve ayrılığı doğrulattığını söyledi.
-- Esin Mezarcı, anlatılanları genel olarak doğruladı; yeni eşinin 'havari' sayılmasına itiraz etti.
-- Programda, olayın ayrıntıları hakkında ileride bir röportaj yapılabileceği de belirtildi.
+- Bartın’ın Amasra ilçesindeki maden patlamasında 27 yaşındaki Emre Doğan öldü.
+- Patlamada 16 madenci yaralandı, yaralılardan 15’inin tedavisinin sürdüğü belirtildi.
+- Bir süre ulaşılamayan bazı işçilerin daha sonra madenden çıktığı aktarıldı.
+- Aynı madende daha önceki başka bir patlamada iki işçi ölmüştü.
+- Deniz Zeyrek, son 45 günde üç maden kazası yaşandığını söyledi.
+- Zeyrek, bakanlıkların iş güvenliği önlemlerini ve çalışma koşullarını sorgulamasını istedi.
+- Patlamanın ardından vali, madendeki duruma ilişkin bir basın açıklaması yaptı.
+- Valilik, açıklamaya yalnızca TRT ve Anadolu Ajansı muhabirlerinin katılabileceğini bildirdi.
+- Diğer gazeteciler maden sahasından uzakta bekletildi, açıklamayı izleyip soru soramadı.
+- Gazetecilere yönelik bu kısıtlama, akreditasyon ve basın özgürlüğü tartışmalarını doğurdu.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Ozlem Gurses](https://www.youtube.com/watch?v=Ha2q4b5KVoY&t=1354s) (⏱️ 22:34-23:27)
-- [Onlar TV](https://www.youtube.com/watch?v=UzdAXZImiA8&t=4290s) (⏱️ 71:30-80:11)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=wcyIf7rlgpo&t=1231s) (⏱️ 20:31-23:26)
+- [Onlar TV](https://www.youtube.com/watch?v=JCNEGIcxY4E&t=534s) (⏱️ 08:54-10:38)
 
 ---
 
-## 9. KKTC’de CTP Kazandı, İncirli Başbakan Olabilir
+## 9. Onlar TV Hesaplarına Erişim Engeli
 
-- KKTC seçimlerini Cumhuriyetçi Türk Partisi yüzde 40,18 oyla kazandı.
-- İktidardaki Ulusal Birlik Partisi ise seçimlerde yüzde 31,58 oyda kaldı.
-- CTP'nin üç milletvekili çıkaran Toplumcu Demokrasi Partisi'yle koalisyon kurması bekleniyor.
-- CTP lideri Sıla Usar İncirli'nin yeni hükümete başkanlık etmesi bekleniyor.
-- İncirli, hükümet kurulursa ülkenin seçilmiş ilk kadın başbakanı olabilecek.
-- CTP'nin kazandığı toplam 25 milletvekilliğinin 11'ini kadın adaylar elde etti.
-- Seçim sonuçlarıyla birlikte Meclis'teki toplam kadın milletvekili sayısı 14'e yükseldi.
+- Ankara Cumhuriyet Başsavcılığı, Onlar TV’nin YouTube ve X hesaplarına erişimi engelledi.
+- Karara, kamu düzenini bozabilecek paylaşımlar ve yanıltıcı bilgi şüphesi gerekçe gösterildi.
+- Hangi paylaşımın erişim engeline dayanak oluşturduğu ise kamuoyuna açıklanmadı.
+- Gazeteci Timur Soykan, kendilerine de somut gerekçenin bildirilmediğini söyledi.
+- İlgili suç düzenlemesi 2022’de Türk Ceza Kanunu’na eklenerek yürürlüğe girdi.
+- Düzenleme, basın özgürlüğünü kısıtlayabileceği gerekçesiyle eleştirildi ve iptali istendi.
+- Suçun oluşması için gerçeğe aykırı bilginin alenen yayılması gerekiyor.
+- Bu koşullarla birlikte halkta endişe, korku veya panik yaratma amacı aranıyor.
+- Anayasa Mahkemesi, düzenlemenin iptali için yapılan başvuruyu 2024’te reddetti.
+- Sunucular, kararı haber alma hakkı ve muhalif medyaya kısıtlamalarla ilişkilendirdi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Unsal Unlu](https://www.youtube.com/watch?v=Uo_thjz9Bdo&t=899s) (⏱️ 14:59-15:09)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=zjLZrqpH1jo&t=2160s) (⏱️ 36:00-37:07)
+- [Cigdem Toker](https://www.youtube.com/watch?v=9gyP84BJoHo&t=19s) (⏱️ 00:19-01:28)
+- [Murat Yetkin](https://www.youtube.com/watch?v=wHLLOQ9f_H4&t=641s) (⏱️ 10:41-13:15)
+
+---
+
+## 10. ABD İlişkilerinde Diplomasi ve Lobi Gündemi
+
+- Netanyahu, destekçilerini hükümete güvenoyu verilmemesi için meclis önünde protestoya çağırdı.
+- İsrail Kanal 12, Trump’ın Netanyahu’nun telefonlarına yanıt vermediğini ileri sürdü.
+- Türkiye’nin Washington’daki lobi faaliyetlerinde artık Ballard Partners ile çalıştığı belirtildi.
+- Şirket, Milli Savunma Bakanı Yaşar Güler’in Washington ziyaretini kamuoyuna duyurdu.
+- Bakanlığın şirketle yaklaşık 2,4 milyon dolarlık lobi sözleşmesi yaptığı aktarıldı.
+- Anlaşmanın hedeflerinden birinin Türkiye’nin yeniden F-35 programına dönüşü olduğu belirtildi.
+- Şirketin yabancı hükümetler adına paylaşımlarını yasal gerekliliklerle etiketlediği ifade edildi.
+- Trump’ın Aliyev’le görüşmesinde Azerbaycan’a yönelik bazı kısıtlamaların kaldırılacağı kamuoyuna açıklandı.
+- Savunmayı kapsamayan yardım ve işbirliği kısıtlamalarının geçici askıya alınmak yerine kaldırılması planlanıyor.
+- Azerbaycan’ın önceden aldığı Rus mühimmatının Amerikan savunma yaptırımlarını tetiklemediği belirtildi.
+
+**Bu haberi kapsayan muhabirler:**
+
+- [Unsal Unlu](https://www.youtube.com/watch?v=2qM7t8vlN00&t=2971s) (⏱️ 49:31-51:44)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=ZkAKn4oGSmQ&t=278s) (⏱️ 04:38-06:03)
 
 ---
 
