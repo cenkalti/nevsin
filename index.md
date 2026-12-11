@@ -1,227 +1,219 @@
 # Bugün Ne Oldu?
 
-*10 December 2026 tarihli günlük haber raporu - 10 haber birleştirildi*
+*11 December 2026 tarihli günlük haber raporu - 10 haber birleştirildi*
 
-## 1. Manisa’da Besim Dutlulu’nun Siyasi Geleceği Tartışılıyor
+## 1. Deniz Yavuzyılmaz parti üyeliğinden ve görevlerinden ayrıldı
 
-- Manisa Büyükşehir Belediye Başkanı Besim Dutlulu’nun AK Parti’ye geçeceği iddiaları tartışılıyor.
-- Dutlulu, gayriresmî katılım teklifleri aldığını ancak şu aşamada geçiş düşünmediğini söyledi.
-- CHP’den ayrılmayı değerlendirdiğini belirten Dutlulu, bağımsız görev yapma ihtimalini gündeme getirdi.
-- Sosyal medyada hakarete uğradığını söyleyerek İYİ Parti’nin belediye başkanları toplantısına katılmayacağını açıkladı.
-- Belediyedeki usulsüzlük iddialarını Özgür Özel’e ilettiğini, ancak çözüm üretilmediğini savundu.
-- Dutlulu, Ferdi Zeyrek’in hayatta olsaydı tutuklanabileceğini söyleyerek yeni tartışma yarattı.
-- Nehir Zeyrek, babasının kimsenin hakkına göz dikmediğini söyleyerek açıklamalara tepki gösterdi.
-- Hırsızlığı savunmayacağını belirten Dutlulu, bu sözleriyle Özgür Özel’i kastetmediğini açıkladı.
-- Manisa’nın Özel’in memleketi olması, olası geçişin siyasi önemini artıran unsur olarak değerlendiriliyor.
-- Fatih Altaylı, MHP’nin belediyenin AK Parti’ye geçmesine karşı çıkabileceğini öne sürdü.
+- Zonguldak Milletvekili Deniz Yavuzyılmaz, parti üyeliğinden ve yönetim görevlerinden istifa etti.
+- İstifasını sabaha karşı sosyal medyadan duyuran Yavuzyılmaz, milletvekilliğini bağımsız sürdürecek.
+- Yavuzyılmaz, ailesine yönelik siyasi saldırıların görevini sağlıklı sürdürmesini engellediğini belirtti.
+- Eski danışmanının şikâyeti üzerine danışman ödenekleri ve maaş paylaşımları soruşturuluyor.
+- Haberlerde eşinin de soruşturmada adının geçtiği, ancak iddiaların doğrulanmadığı aktarıldı.
+- Meclisin danışmanlar hakkında soruşturma izni verdiği haberlerde ayrıca belirtildi.
+- Parti yöneticileri, danışman ödeneklerinin geniş bir çalışma ekibine paylaştırıldığını savundu.
+- Parti temsilcileri, ailelere yönelik baskıların istifa kararında etkili olduğunu söyledi.
+- Yavuzyılmaz, 2018'den beri kamu kaynakları ve yolsuzluk iddialarını araştırmasıyla tanınıyordu.
+- Yorumcular, aileler üzerinden baskı iddialarının muhalefeti yalnızlaştırma riskini artırdığını değerlendirdi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Cigdem Toker](https://www.youtube.com/watch?v=33U5VHVMotI&t=948s) (⏱️ 15:48-16:53)
-- [Rusen Cakir](https://www.youtube.com/watch?v=t81PSfgvgtQ&t=3s) (⏱️ 00:03-13:35)
-- [Onlar TV](https://www.youtube.com/watch?v=DI_V_P8WHAg&t=2781s) (⏱️ 46:21-50:40)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=oU15bgyIb54&t=1364s) (⏱️ 22:44-26:05)
-- [Unsal Unlu](https://www.youtube.com/watch?v=Egd3L-HcAV4&t=1905s) (⏱️ 31:45-32:48)
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=jidpGQg4vNo&t=1079s) (⏱️ 17:59-25:14)
-- [Murat Yetkin](https://www.youtube.com/watch?v=xr8d_ZyUj94&t=144s) (⏱️ 02:24-03:47)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=1CQZUB8tW6o&t=165s) (⏱️ 02:45-12:38)
+- [Unsal Unlu](https://www.youtube.com/watch?v=Keq8QbxH-DU&t=197s) (⏱️ 03:17-06:07)
+- [Rusen Cakir](https://www.youtube.com/watch?v=SxrfefVq-uw&t=34s) (⏱️ 00:34-15:50)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=plVHNegd-xk) (⏱️ 00:00-20:28)
+- [Cigdem Toker](https://www.youtube.com/watch?v=ZZqqsogP-V8&t=4s) (⏱️ 00:04-14:33)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=Z6vojoJaP0E&t=47s) (⏱️ 00:47-03:15)
+- [Murat Yetkin](https://www.youtube.com/watch?v=y4oRcbvgUFI&t=112s) (⏱️ 01:52-05:13)
 
 ---
 
-## 2. Yargıtay’ın CHP Kararı Sonrası Kurultay Tartışması
+## 2. Belediyelerde Göreve İade ve Transfer Tartışmaları
 
-- Yargıtay, CHP’nin 38. Olağan Kurultayı hakkındaki temyizi 5’e karşı 4 oyla incelemedi.
-- CHP’nin temyizden vazgeçmesi nedeniyle kurultayı geçersiz sayan kararın sürdüğü aktarıldı.
-- Yayınlarda, Kılıçdaroğlu’nun mahkemece kayyum atanması ve parti merkezine polis girmesi hatırlatıldı.
-- Ayrı kararda, kurultay uyuşmazlığında yetkinin hukuk mahkemelerinde değil, seçim yargısında olduğu belirtildi.
-- Özel, kararın benzer müdahaleleri engellediğini savundu; önceki süreci hukuksuzluk olarak nitelendirdi.
-- Deniz Zeyrek, yetki değerlendirmesiyle temyizden vazgeçilmesinin kabulünü birbiriyle çelişkili buldu.
-- Oğuz Kaan Salıcı, yargı kararlarına sığınılmamasını ve kurultayın toplanmasını istedi.
-- Kılıçdaroğlu yönetiminin olağan kurultay takvimini öne çekmeyi değerlendirdiği haberleştirildi; tarih açıklanmadı.
-- CHP’nin seçimlere katılma yeterliliği tartışılırken YSK kararının gündeme gelebileceği belirtildi.
-- Anayasa Mahkemesi’ne başvuru olasılığı ve Avrupa İnsan Hakları Mahkemesi’nde değerlendirme ihtimali konuşuldu.
+- Ahmet Türk ve Sofya Alağaş, belediye başkanlığı görevlerine iade edildi.
+- Türk, Bahçeli’ye teşekkür etti; Cumhurbaşkanı Erdoğan da kendisini telefonla aradı.
+- DEM Parti, kayyum uygulamalarının tamamen kaldırılması için yasal düzenleme istedi.
+- Ahmet Özer ve Resul Emrah Şahan’ın görevlerine dönmesi beklentisi dile getirildi.
+- İçişleri Bakanlığı, kayyum uygulanan belediyelerin durumunun iki ayda bir değerlendirildiğini açıkladı.
+- Yorumcular, iadeleri barış süreci açısından olumlu ancak yetersiz adımlar olarak değerlendirdi.
+- Özgür Özel, Besim Dutlulu’nun AK Parti’ye geçeceğine ilişkin iddiaları reddetti.
+- Özel, Dutlulu’ya transfer için siyasi baskı ve tehdit uygulandığını öne sürdü.
+- Bakırköy Belediye Başkanı Ayşegül Ovalıoğlu da parti değiştireceği iddialarını reddetti.
+- Yorumcular, belediye başkanı transferlerinin seçmen iradesini zedelediğini ve CHP’yi baskıladığını savundu.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Ozlem Gurses](https://www.youtube.com/watch?v=1CQZUB8tW6o&t=1164s) (⏱️ 19:24-21:30)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=oU15bgyIb54&t=1833s) (⏱️ 30:33-31:20)
-- [Onlar TV](https://www.youtube.com/watch?v=DI_V_P8WHAg&t=2277s) (⏱️ 37:57-44:39)
-- [Unsal Unlu](https://www.youtube.com/watch?v=Egd3L-HcAV4&t=228s) (⏱️ 03:48-15:47)
-- [Cigdem Toker](https://www.youtube.com/watch?v=33U5VHVMotI&t=15s) (⏱️ 00:15-03:27)
+- [Rusen Cakir](https://www.youtube.com/watch?v=DomYWKKTMVA&t=126s) (⏱️ 02:06-11:07)
+- [Onlar TV](https://www.youtube.com/watch?v=wfof1xhnPRo&t=1827s) (⏱️ 30:27-37:10)
+- [Unsal Unlu](https://www.youtube.com/watch?v=LcYBWNPsLV0&t=502s) (⏱️ 08:22-08:58)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=Uj_jJDorOxs&t=1026s) (⏱️ 17:06-18:30)
+- [Murat Yetkin](https://www.youtube.com/watch?v=y4oRcbvgUFI&t=14s) (⏱️ 00:14-01:51)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=Z6vojoJaP0E&t=196s) (⏱️ 03:16-11:40)
 
 ---
 
-## 3. Türk-İş'ten Asgari Ücrette 46 Bin Lira Talebi
+## 3. S-400 Devri ve F-35 İçin Görüşmeler
 
-- 2027 asgari ücret görüşmelerinin ilk toplantısı herhangi bir karar alınmadan tamamlandı.
-- Türk-İş, komisyonun yapısı değişmediği için toplantılara katılmayacağını resmen açıkladı.
-- Türk-İş, mektupla net 46 bin lira ücret ve ara zam istedi.
-- Komisyonda işçi, işveren ve hükümeti temsil eden beşer üye bulunuyor.
-- Atalay, ücretin hükümet ve işveren oylarıyla belirlendiğini, sorumluluklarının sürdüğünü söyledi.
-- Mevcut net ücret 28.075 lirayken, dört kişilik ailenin açlık sınırı 39.508 lira.
-- Komisyonun ikinci toplantısının 15 Aralık tarihinde yapılacağı da açıklandı.
-- Yayınlarda, enflasyonun ücret artışlarını aştığı ve alım gücünün gerilediği belirtildi.
-- İşçilerin, görüşmelere tepki amacıyla 12 Aralık'ta Ankara'da buluşmaya hazırlandığı aktarıldı.
-- Türk-İş üyesi işçiler, genel greve uzanabilecek mücadele kararları alınmasını istedi.
+- Trump, Erdoğan’la pazartesi Miami’de görüşeceğini ve S-400 konusunu konuşacaklarını açıkladı.
+- Türkiye’nin S-400’leri devrederek F-35 programına dönmesi olasılığı görüşmelerin odağında bulunuyor.
+- Trump, Irak’ın sistemlerle ilgilendiğini duyduğunu söylerken yorumlarda Katar ve Pakistan anılıyor.
+- Rusya, devir için izninin gerektiğini ve resmî başvuru almadığını belirtiyor.
+- Rus yetkililer, düşman gördükleri ülkelere sistemlerin satışına izin vermeyeceklerini söylüyor.
+- S-400’lerin devredilmesi, ABD’nin yaptırımları ve yasal kısıtlamaları nedeniyle F-35’i garantilemiyor.
+- ABD yönetiminin, Türkiye’nin Rus silahı bulundurmadığını ve almayacağını Kongre’ye bildirmesi gerekiyor.
+- Yorumcular, anlaşmanın yaptırımları, savunma şirketlerinin dönüşünü ve önceki ödemeleri kapsamasını öneriyor.
+- MSB, ABD’yle F-35 tedariki ve F-16 modernizasyonu için temasların sürdüğünü açıkladı.
+- MSB, S-400 konusunda yalnızca yetkili makamların açıklamalarının dikkate alınmasını istedi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=jidpGQg4vNo&t=1518s) (⏱️ 25:18-29:46)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=oU15bgyIb54&t=1098s) (⏱️ 18:18-18:50)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=hNQ5izpqRac&t=4300s) (⏱️ 71:40-73:33)
-- [Murat Yetkin](https://www.youtube.com/watch?v=xr8d_ZyUj94&t=88s) (⏱️ 01:28-02:21)
-- [Unsal Unlu](https://www.youtube.com/watch?v=Egd3L-HcAV4&t=953s) (⏱️ 15:53-16:15)
+- [Unsal Unlu](https://www.youtube.com/watch?v=LcYBWNPsLV0&t=2062s) (⏱️ 34:22-35:37)
+- [Onlar TV](https://www.youtube.com/watch?v=wfof1xhnPRo&t=3020s) (⏱️ 50:20-52:11)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=Z6vojoJaP0E&t=732s) (⏱️ 12:12-13:35)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=6Tue8-0Jau8) (⏱️ 00:00-10:17)
+- [Murat Yetkin](https://www.youtube.com/watch?v=y4oRcbvgUFI&t=566s) (⏱️ 09:26-19:35)
 
 ---
 
-## 4. Onlar TV’nin Hesaplarına Erişim Engeli
+## 4. Tutuklamalar ve erişim engelleri gündemde
 
-- Onlar TV’nin X hesabına ve YouTube kanalına erişim engeli getirildi.
-- Ankara Cumhuriyet Başsavcılığı, kamu düzenini bozabilecek yanıltıcı bilgiler yayımlandığı iddiasıyla soruşturma başlattı.
-- Kanal ekibi, kararı sosyal medyadan öğrendiklerini ve tebligat almadıklarını açıkladı.
-- Engelin, Timur Soykan’ın Odin Solutions hakkındaki haberinin ardından geldiği aktarıldı.
-- Haberde şirket hisselerindeki büyük artış ve ortakların yetkililere başvurusu anlatılıyordu.
-- Gazeteciler, tek haber gerekçesiyle bütün yayın arşivinin erişime kapatılmasını eleştirdi.
-- Deniz Zeyrek, engelleme yerine doğru bilginin açıklanmasını ve yanıt hakkını savundu.
-- Yayınlarda, yanıltıcı bilgi suçlaması ve kararın basın özgürlüğüne etkileri eleştirildi.
-- YouTube’un engellemeye imkân vermesi ve algoritmaların içerik görünürlüğüne etkisi eleştirildi.
-- Onlar TV, izleyicilere teşekkür ederek aynı gazetecilik ilkeleriyle yayınlarını sürdüreceğini açıkladı.
+- Sendikacı Başaran Aksu, Umut-Sen konferansındaki konuşması nedeniyle yeniden tutuklandı.
+- Yayınlarda Aksu’ya yöneltilen suçlamalar arasında suç işlemeye teşvik gösterildi.
+- Diğer yayında yanıltıcı bilgi yayma, kin ve düşmanlığa tahrik suçlamaları aktarıldı.
+- Aksu’nun işçi ve madenci eylemlerine desteği nedeniyle hedef alındığı savunuldu.
+- Onlar TV’nin YouTube ve X hesaplarına tamamen erişim engeli getirildi.
+- Avukat Hüseyin Ersöz’ün ulaştığı karara göre, soruşturma 9 Aralık’ta açıldı.
+- TCK 217/A kapsamındaki soruşturmada dört video ve iki paylaşım gösterildi.
+- Mahkeme, savcılığın içeriklerin kaldırılması yerine hesapların tamamen engellenmesi talebini kabul etti.
+- Sunucu, Murat Arel’in cezaevinde olduğunu belirterek engellemeyi sansür olarak nitelendirdi.
+- Cevheri Güven’e bilgi sağladıkları iddiasıyla dokuz kişinin gözaltına alındığı aktarıldı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Onlar TV](https://www.youtube.com/watch?v=DI_V_P8WHAg&t=75s) (⏱️ 01:15-02:29)
-- [Unsal Unlu](https://www.youtube.com/watch?v=uTzKU-WC6aQ&t=219s) (⏱️ 03:39-15:57)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=hNQ5izpqRac&t=4562s) (⏱️ 76:02-79:25)
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=jidpGQg4vNo&t=21s) (⏱️ 00:21-16:16)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=oU15bgyIb54&t=30s) (⏱️ 00:30-02:13)
+- [Onlar TV](https://www.youtube.com/watch?v=wfof1xhnPRo&t=1575s) (⏱️ 26:15-30:25)
+- [Unsal Unlu](https://www.youtube.com/watch?v=Keq8QbxH-DU&t=79s) (⏱️ 01:19-01:26)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=Z6vojoJaP0E&t=2051s) (⏱️ 34:11-34:25)
+- [Rusen Cakir](https://www.youtube.com/watch?v=DomYWKKTMVA&t=37s) (⏱️ 00:37-02:04)
 
 ---
 
-## 5. Merkez Bankası Faizi Sabit Tuttu
+## 5. Fon Soruşturmasında Para Çıkışları ve Mağduriyetler
 
-- Merkez Bankası, beklentilere paralel olarak politika faizini sabit tuttu.
-- Fed, faizi çeyrek puan artırarak yüzde 4,25-4,50 aralığına yükseltti.
-- Fed kararının Türkiye'nin dış finansman ve borçlanma koşullarını zorlaştırabileceği değerlendirildi.
-- Yüksek piyasa faizleri, işletmelerin ve vatandaşların finansmana erişimini zorlaştırıyor.
-- Fon krizinin ekonomik maliyetinin 220-230 milyar dolara ulaştığı savunuldu.
-- Nakit sıkışıklığının karşılıksız çekleri ve şirketlerin borç baskısını artırabileceği belirtildi.
-- Dolar 51,10 lirayı görürken, altın fiyatlarına ilişkin farklı seyirler aktarıldı.
-- Hakan Kara, artan döviz talebiyle kur korumalı mevduatın gündeme gelebileceğini söyledi.
-- Yabancı yatırım için hukuk, güven ve istikrarın güçlendirilmesi gerektiği vurgulandı.
-- 2026'da 2,742 trilyon liralık faiz ödemesinin 2027'de 3,975 trilyona çıkması bekleniyor.
+- Ahmet Şık, tasfiye sürecindeki fonlardan 217 milyar lira çıktığını iddia etti.
+- Şık, Fatma Betül Sayan Kaya'nın eşiyle 871 milyon lira yatırdığını savundu.
+- Çiftin 63 milyon kazanıp 17 Eylül'de parasını çektiği iddia edildi.
+- Şık, 14–17 Eylül arasındaki çıkışlara kimlerin izin verdiğinin açıklanmasını istedi.
+- Ramazan Basağ, mağdurların çoğunun yatırımlarının yalnızca yüzde 10–20’sini alabildiğini söyledi.
+- Ödemelerin ana para yerine güncel portföy değeri üzerinden yapıldığı belirtildi.
+- Şahap Kavcıoğlu'nun ifadesinin alınmaması ve soruşturmadaki isimlerin açıklanmaması yayınlarda eleştirildi.
+- Basağ, soruşturmanın yavaşlığını eleştirerek aktarılan paraların hızla geri alınmasını istedi.
+- Basağ, kayıpların hisse yatırımcılarını, şirketlerin üretimini ve çalışanları etkilediğini belirtti.
+- Basında borçluların artan hacizleriyle fon skandalıyla ilişkilendirilen çevrelerin lüksü karşılaştırıldı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Unsal Unlu](https://www.youtube.com/watch?v=uTzKU-WC6aQ&t=1447s) (⏱️ 24:07-25:48)
-- [Cigdem Toker](https://www.youtube.com/watch?v=33U5VHVMotI&t=4s) (⏱️ 00:04-00:13)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=Pc_XjkpzeMA&t=625s) (⏱️ 10:25-33:43)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=hNQ5izpqRac&t=4414s) (⏱️ 73:34-76:01)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=Z6vojoJaP0E&t=825s) (⏱️ 13:45-34:07)
+- [Unsal Unlu](https://www.youtube.com/watch?v=Keq8QbxH-DU&t=855s) (⏱️ 14:15-15:46)
+- [Onlar TV](https://www.youtube.com/watch?v=wfof1xhnPRo&t=2502s) (⏱️ 41:42-47:50)
 
 ---
 
-## 6. Türkiye Sanayisi Maliyet ve Avrupa Baskısında
+## 6. Asgari ücret tartışmasında alım gücü öne çıkıyor
 
-- Ömer Aras, sanayinin maliyet, Çin rekabeti ve korumacılık baskısında olduğunu söyledi.
-- Sanayiciler, düşük kurun ihracatı zorladığını, krediye erişimin giderek güçleştiğini belirtti.
-- Enflasyonla mücadele sürerken ihracatçılara geçici destek ve yeni kaynak istendi.
-- AB’nin “Made in Europe” planı Türkiye, Sırbistan ve Fas’ı dışlayabilir.
-- Avrupa menşei şartı, Türkiye’nin ihracatını ve Avrupa kaynaklı yatırımları zorlaştırabilir.
-- Türkiye’nin Çin’den ithalatı 49,6 milyar, Çin’e ihracatı 3,3 milyar dolar olarak belirtildi.
-- Aras, Çin yatırımlarının yerli tedarik, teknoloji aktarımı ve katma değer sağlamasını istedi.
-- Türkiye’nin plana dahil edilmesi için üst düzey siyasi temaslar önerildi.
-- Türkiye dışlanırsa Toyota’nın üretiminin küçülebileceği, şirketin lobi yaptığı aktarıldı.
-- Türkiye’de otomotiv üretimi ve sanayi istihdamının gerilediği de vurgulandı.
+- Görüşmelerin başladığı, talepleri karşılanmayan Türk-İş'in toplantılara katılmayacağı bilgisi kamuoyuna aktarıldı.
+- Aziz Çelik, komisyon tutanaklarında ücret tekliflerinin yer almadığını belirtti.
+- Asgari ücretin dolar karşılığının alım gücünü tek başına göstermediği vurgulandı.
+- Türkiye'de asgari ücretin birçok çalışan için kalıcı maaşa dönüştüğü belirtildi.
+- Enflasyon ve vergi artışlarının çalışanların alım gücünü düşürdüğü savunuldu.
+- 2027 için Zeyrek 36.050, Bingöl yaklaşık 36.500 lira öngördü.
+- JPMorgan'ın yüzde 30 zam varsayımıyla 36.498 lira tahmini paylaşıldı.
+- Karatepe'nin 37.500 liralık tahminiyle 50.500 liralık asgari ücret talebi aktarıldı.
+- Tahminlerin, konuşmalarda belirtilen 39.508 liralık açlık sınırının altında kaldığı vurgulandı.
+- Asgari ücret ve en düşük emekli aylığına otomatik artış önerildi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Cigdem Toker](https://www.youtube.com/watch?v=33U5VHVMotI&t=210s) (⏱️ 03:30-11:40)
-- [Murat Yetkin](https://www.youtube.com/watch?v=xr8d_ZyUj94&t=719s) (⏱️ 11:59-13:38)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=hNQ5izpqRac&t=3821s) (⏱️ 63:41-70:46)
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=jidpGQg4vNo&t=1790s) (⏱️ 29:50-33:23)
+- [Unsal Unlu](https://www.youtube.com/watch?v=LcYBWNPsLV0&t=1300s) (⏱️ 21:40-23:00)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=4pPJ0bpn05E&t=812s) (⏱️ 13:32-16:18)
+- [Onlar TV](https://www.youtube.com/watch?v=wfof1xhnPRo&t=2975s) (⏱️ 49:35-50:20)
 
 ---
 
-## 7. Fon Soruşturmasında Ödeme Krizi ve İddialar
+## 7. Merkez Bankası politika faizini yüzde 36’da tuttu
 
-- Fon soruşturmasında yatırımcıların paralarını alamadığı, bazı kişilerinse çekebildiği iddia edildi.
-- Avod ortakları Nazım Torbaoğlu ve Burak Kızak'ın adli kontrolle tahliye edildiği bildirildi.
-- Gazeteci Bahadır Özgür, soruşturmada fiyatları etkileme ve kara para aklama şüphelerini aktardı.
-- Açıklamalara göre 401.738 yatırımcıya toplam 199 milyar 550 milyon lira ödendi.
-- Ödemelerin zararları karşılayıp karşılamadığı tartışılırken, dokuz fonda tasfiye süreci sürüyor.
-- İdris Akbıyık'ın Terra fonlarındaki 20 milyon lirasının 50 milyona yükseldiği öne sürüldü.
-- 8 Eylül'deki Fethiye görüntülerinin fon soruşturmasıyla bağlantısının henüz kesinleşmediği belirtildi.
-- Vakıf Katılım'ın GreenTurk'e iki milyar liralık kredi limiti açıp açmadığı soruldu.
-- Dünya Varlık ve Nurol Varlık Yatırım'ın borçlarını ödeyemediği programda belirtildi.
-- Ahmet Şık, fon soruşturmasına ilişkin yeni isimler ve belgeler açıklayabileceklerini ima etti.
+- Merkez Bankası 10 Aralık açıklamasında politika faizini yüzde 36’da tuttu.
+- Fed’in faizi 25 baz puan artırarak yüzde 4,25’e yükselttiği aktarıldı.
+- Fed kararının küresel borçlanma maliyetlerini artırarak Türkiye’nin finansmana erişimini zorlaştırabileceği belirtildi.
+- Özlem Gürses yeni faiz artışları ve enflasyon baskısının beklendiğini söyledi.
+- Ünsal Ünlü faizlerin düşeceği beklentisini hatırlatarak sabit tutma kararını eleştirdi.
+- Deniz Zeyrek faiz indiriminin döviz talebini artırabileceğini belirterek kararı destekledi.
+- Repo ihalelerinin durmasıyla bankaların gecelik borçlanma faizinin yüzde 39 civarına çıktığı belirtildi.
+- Böylece bankaların fiilen ödediği faiz politika faizinin üzerinde kaldı.
+- Sözcü’de Şimşek’in programının enflasyonu üç buçuk yılda yüzde 30’a indiremediği savunuldu.
+- Gürses ekonomide kalıcı dönüşümün gerektiğini, kısa vadeli önlemlerin yetmeyeceğini vurguladı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Onlar TV](https://www.youtube.com/watch?v=DI_V_P8WHAg&t=1114s) (⏱️ 18:34-20:25)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=hNQ5izpqRac&t=4766s) (⏱️ 79:26-81:52)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=oU15bgyIb54&t=1947s) (⏱️ 32:27-33:34)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=6Tue8-0Jau8&t=1097s) (⏱️ 18:17-18:57)
+- [Unsal Unlu](https://www.youtube.com/watch?v=Keq8QbxH-DU&t=1332s) (⏱️ 22:12-22:23)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=Uj_jJDorOxs&t=1291s) (⏱️ 21:31-22:08)
 
 ---
 
-## 8. Galatasaray Üniversitesi’nde Protesto ve Özerklik Tartışması
+## 8. Yüksek Enerji Faturaları Vatandaşın Tepkisini Artırıyor
 
-- Galatasaray Üniversitesi’nde öğrenciler ve dinleyiciler rektörü salonu terk ederek protesto etti.
-- Protestonun üniversitenin Brüksel Özgür Üniversitesi ile ilişkilerine yönelik tutumdan kaynaklandığı aktarıldı.
-- Rektör Abdurrahman Muhammed Uludağ çoğu katılımcı çıktıktan sonra konuşmasına başladı.
-- Hilmi Hacaloğlu’nun yayınında üniversitelerin özerkliği ve bilimsel özgürlük konusu tartışıldı.
-- Akit’in Koç Üniversitesi ve bazı üniversitelerin uluslararası akademik ilişkilerini eleştirdiği aktarıldı.
-- Üniversitelerin siyasi talimatlarla değil bağımsız biçimde hareket etmesi gerektiği savunuldu.
-- Özgür fikirlerin tartışılmasının ve bağımsız bilgi üretiminin üniversitelere değer kattığı belirtildi.
-- Ayrı bir yorumda Ruşen Çakır Okan Buruk’un Atina’daki davranışını eleştirdi.
-- Çakır teknik direktörlerin saha dışındaki duruşlarıyla da kulüplerini temsil ettiğini vurguladı.
-- Beşiktaş teknik direktörünün Galatasaray maçı sonrasındaki açıklamasını olumlu örnek gösterdi.
+- Yüksek enflasyonun ve büyüyen rakamların vatandaşların fiyat algısını bozduğu belirtiliyor.
+- Paradan sıfırlar atılmasına rağmen fiyatlar hâlâ milyonlarla veya milyarlarla anlatılıyor.
+- Aile içindeki bir konuşmada bütçe rakamının domates fiyatı sanıldığı aktarılıyor.
+- Kademeli doğal gaz tarifeleri ve yüksek faturalar vatandaşların şikâyetlerini artırıyor.
+- İzleyicinin elektrik faturasının, azalan tüketime rağmen 2021–2026 döneminde yüzde 251 arttığı bildirildi.
+- Koşuyolu’nda yalnız yaşayan izleyici, kısık ısıtmaya rağmen 9.400 TL fatura bildirdi.
+- Sosyal medyada doğal gazın ısıtma gücü hakkında şikâyetler ve espriler paylaşılıyor.
+- Bir AK Parti yöneticisinin, kış faturaları nedeniyle sonbahar seçimini savunduğu aktarılıyor.
+- Deniz Zeyrek, enerji giderlerinin seçmen davranışını etkileyebileceği değerlendirmesinde bulunuyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Onlar TV](https://www.youtube.com/watch?v=DI_V_P8WHAg&t=3040s) (⏱️ 50:40-51:40)
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=jidpGQg4vNo&t=2542s) (⏱️ 42:22-46:27)
-- [Rusen Cakir](https://www.youtube.com/watch?v=t81PSfgvgtQ&t=906s) (⏱️ 15:06-17:24)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=4pPJ0bpn05E&t=1006s) (⏱️ 16:46-17:46)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=Z6vojoJaP0E&t=4137s) (⏱️ 68:57-69:16)
 
 ---
 
-## 9. Erdoğan-Trump Görüşmesinde S-400 ve F-35 Gündemi
+## 9. Kasım 2027 İçin Erken Seçim İddiaları
 
-- Trump, Erdoğan’a hayranlığını belirterek Miami’deki G20 zirvesinde kendisiyle görüşeceğini açıkladı.
-- Görüşmede S-400’lerin geleceği ve Türkiye’nin F-35 programına dönüşünün ele alınması bekleniyor.
-- Milli Savunma Bakanlığı, F-35 tedarikiyle F-16 modernizasyonu çalışmalarının sürdüğünü açıkladı.
-- Bakanlık, ABD’den somut adımlar beklendiğini ve olumlu yanıtlar alındığını bildirdi.
-- F-35 programına dönüşte Amerikan yaptırımları ve Kongre düzenlemeleri engel oluşturabilir.
-- Trump, S-400’lerin Irak’a verilmesi seçeneğinin ABD tarafından değerlendirildiğini söyledi.
-- Öğütçü’ye göre S-400’lerin satışında Katar ve Pakistan olası alıcılar arasında bulunuyor.
-- Üretim sıraları nedeniyle olası F-35 teslimatlarının 2030’a kadar uzayabileceği belirtiliyor.
-- Kongre’deki olası siyasi değişimler nedeniyle anlaşmanın hızlandırılması önemli görülüyor.
-- Bakanlık, yetkili makamlar dışındaki açıklamalara itibar edilmemesi gerektiğini özellikle vurguladı.
+- Fatih Erbakan, diplomatik raporlarda seçim için 21 Kasım 2027'nin konuşulduğunu söyledi.
+- Erbakan ayrıca büyükelçiliklerin baskın seçim için hazırlık yaptığını iddia etti.
+- Milliyet'in haberine göre, bu seçim tarihi siyasi kulislerde ağırlık kazandı.
+- Meclis veya Yüksek Seçim Kurulu tarafından alınmış resmî karar bulunmuyor.
+- Seçim takviminin 2027 yılında Meclis gündemine gelmesinin beklendiği de aktarılıyor.
+- Türk ve Alağaş'ın görevlerine iadesi ihtimali, Kürt seçmenin desteğiyle ilişkilendiriliyor.
+- Bazı raporların seçim öncesine yetişmemesinin süreci aksatabileceği kaygısı dile getiriliyor.
+- Deniz Zeyrek, erken seçimin Kasım 2027'de yapılabileceği yönündeki görüşünü koruyor.
+- Zeyrek, ekonomik sorunlarla işsizliğin erken seçimde iktidara risk yaratabileceğini söylüyor.
+- Zeyrek, şirketlerin 2027'de küçüldüğünü ve çalışan azaltmanın gündemde olduğunu belirtiyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Bahar Feyzan](https://www.youtube.com/watch?v=Pc_XjkpzeMA&t=3352s) (⏱️ 55:52-56:10)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=hNQ5izpqRac&t=2642s) (⏱️ 44:02-54:45)
-- [Rusen Cakir](https://www.youtube.com/watch?v=-dq9gX4G3GA&t=704s) (⏱️ 11:44-18:40)
+- [Unsal Unlu](https://www.youtube.com/watch?v=Keq8QbxH-DU&t=1251s) (⏱️ 20:51-21:23)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=Uj_jJDorOxs&t=1110s) (⏱️ 18:30-19:28)
 
 ---
 
-## 10. Odin Hisselerinde Manipülasyon ve İhmal İddiaları
+## 10. Geçim Sıkıntısı Emeklileri Sokakta Çalıştırıyor
 
-- Timur Soykan, Odin Teknoloji hisselerinde yapay fiyat artışı iddialarını gündeme taşıdı.
-- Hisselerin 30 liradan 200 liraya yükseldiği, ardından sert düştüğü aktarıldı.
-- Pusula fonlarının hisse alımlarıyla fiyat yükselişinde etkili olduğu iddia edildi.
-- Tutuklanan ortaklar suçlamaları reddederek SPK'yı ve Cevdet Yılmaz'ı uyardıklarını söyledi.
-- Yılmaz'la görüşmenin gerçekleşip gerçekleşmediği ve içeriği konusunda belirsizlik bulunduğu aktarıldı.
-- Bir SPK yetkilisinin hisseleri satmayı önerdiği iddiası henüz doğrulanmadı.
-- Cengiz Avcı'nın hisselerden yaklaşık 15 milyar lira kazandığı öne sürüldü.
-- Yaklaşık 160 bin yatırımcılı fondan 50 milyar lira çıktığı iddia edildi.
-- Fonda kalan küçük yatırımcıların paralarının yaklaşık yüzde 40'ını kaybettiği aktarıldı.
-- Meclis araştırma komisyonu kurulması önerisinin reddedildiği de haberlerde ayrıca belirtildi.
+- Eskişehir’de yaşayan 67 yaşındaki kanser hastası emekli, bir aydır biyopsi bekliyor.
+- Tedavi öncesindeki biyopsi, devlet hastanesindeki cihazın arızalanması nedeniyle yapılamıyor.
+- 23 bin 500 liralık maaşı yetmediğinden geceleri atık kutu topluyor.
+- Kilosu 70 liradan satılan kutulardan, gecelik yaklaşık 140 lira kazanıyor.
+- Sokakta kutu toplayan diğer emeklilerle geceleri rekabet ettiklerini söylüyor.
+- Tanınmaktan ve tedavisinin gecikmesinden çekinen emekli, adının açıklanmasını istemiyor.
+- Deniz Zeyrek, işsizlik ve geçim kaygısını “boş ocak fobisi” olarak tanımlıyor.
+- Ocak geleneğini bereketle ilişkilendiriyor, ekonomik belirsizliğin umudu azalttığını söylüyor.
+- Zeyrek, ayrıca Hayati Yazıcı’nın yaşananlar nedeniyle hayal kırıklığı yaşadığını belirtiyor.
+- Yazıcı’nın haksızlıkları sorgulamanın olası sonuçlarından kaygılanarak sessiz kaldığını savunuyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Onlar TV](https://www.youtube.com/watch?v=DI_V_P8WHAg&t=1647s) (⏱️ 27:27-32:31)
-- [Serdar Akinan](https://www.youtube.com/watch?v=QB-HDw9m6sY&t=579s) (⏱️ 09:39-13:33)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=kze04gWQtlc&t=340s) (⏱️ 05:40-18:53)
+- [Unsal Unlu](https://www.youtube.com/watch?v=LcYBWNPsLV0&t=1630s) (⏱️ 27:10-30:36)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=Uj_jJDorOxs&t=36s) (⏱️ 00:36-04:17)
 
 ---
 
