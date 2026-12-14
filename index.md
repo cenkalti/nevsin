@@ -1,126 +1,215 @@
 # Bugün Ne Oldu?
 
-*13 December 2026 tarihli günlük haber raporu - 6 haber birleştirildi*
+*14 December 2026 tarihli günlük haber raporu - 10 haber birleştirildi*
 
-## 1. Fon Krizinde Ödemeler ve Soruşturma Tartışması
+## 1. Fon Mağdurları Ödeme ve Adalet İstiyor
 
-- Mehmet Şimşek, 31 fonun tasfiyesinde yatırımcılara 200 milyar lira ödendiğini açıkladı.
-- Ödemelere rağmen 46 bin 211 yatırımcının parasını tamamen alamadığı belirtildi.
-- Yaklaşık 20 günde ödemelerin yalnızca 500 milyon lira arttığı aktarıldı.
-- Son açıklamada 95 kişinin yaklaşık 50 milyar lira iade ettiği belirtilmişti.
-- Milletvekillerinin kayıp paralar ve yatırımcı listeleri hakkındaki soruları yanıtsız kaldı.
-- Özel, kriz öncesinde yatırımcılardan dört milyar lira istendiğini ileri sürdü.
-- Özel, Şahap Kavcıoğlu'nun ifadesinin alınmamasını ve soruşturmanın ilerlememesini de eleştirdi.
-- Mecliste, 15 şirkete yönelik işlem kısıtlamalarının neden savcılığa taşınmadığı soruldu.
-- Deniz Yavuzyılmaz, danışman ödemeleri iddiaları sonrasında ailesine baskı gerekçesiyle istifa etti.
-- Yavuzyılmaz'ın üç danışmana ayrılan 345 bin lirayı beş kişiye paylaştırdığı iddia edildi.
+- Fon mağdurları, ana paralarını alamadıklarını belirterek İstanbul Kartal Meydanı’nda toplandı.
+- Şimşek, 123 fonda 444 bin 995 yatırımcıya 200 milyar lira ödendiğini açıkladı.
+- Açıklamaya göre 46 bin 211 yatırımcının ana parası tamamen ödenmedi.
+- Mağdurlar, enflasyon kayıplarının karşılanmasını ve açık bir ödeme takvimi istiyor.
+- Bazı yatırımcılar, banka çalışanlarının yönlendirmesiyle eğitim ve sağlık birikimlerini yatırdıklarını anlattı.
+- Soruşturmada hisse fiyatlarıyla oynama ve kara para aklama iddiaları inceleniyor.
+- Yayınlarda, bazı tahliyeler ve mal varlığı tedbirlerinin kaldırılması eleştirildi.
+- Kavcıoğlu dahil bazı denetleyici kurum yöneticilerinin ifadelerinin alınmadığı öne sürüldü.
+- Savcı Sayan, fon yöneticileriyle olası siyasi ve bürokratik bağlantıların araştırılmasını istedi.
+- Ahmet Şık’a iletilen ihbarda, doğrulanmamış yurt dışına para aktarımı iddiaları bulunuyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=fPnKXbWA7zQ&t=12s) (⏱️ 00:12-03:46)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=ybrsl3yBzhs&t=379s) (⏱️ 06:19-06:53)
-- [Rusen Cakir](https://www.youtube.com/watch?v=qdSyI038bHA&t=31s) (⏱️ 00:31-09:59)
+- [Unsal Unlu](https://www.youtube.com/watch?v=NXRU57eXbDg&t=445s) (⏱️ 07:25-22:05)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=jfJuLiw0gDk&t=56s) (⏱️ 00:56-46:50)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=ebO5CjFRr8I&t=1493s) (⏱️ 24:53-26:40)
+- [Serdar Akinan](https://www.youtube.com/watch?v=dEexBqXt6xE&t=3389s) (⏱️ 56:29-60:15)
+- [Onlar TV](https://www.youtube.com/watch?v=FzpWZUClybw&t=1233s) (⏱️ 20:33-25:50)
+- [Rusen Cakir](https://www.youtube.com/watch?v=zeRLRDeDJw0&t=6s) (⏱️ 00:06-11:18)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=0MJa6SaVVrA) (⏱️ 00:00-05:42)
+- [Cigdem Toker](https://www.youtube.com/watch?v=D3bQqzqIpUA&t=304s) (⏱️ 05:04-07:50)
 
 ---
 
-## 2. Türkiye’nin S-400 ve F-35 Sürecinde Belirsizlik
+## 2. Muş’ta Depoda Binlerce Ton Buğday Eksik
 
-- Türkiye’nin S-400’leri Azerbaycan, Irak veya Endonezya’ya devretme seçeneklerinin görüşüldüğü belirtildi.
-- Irak, S-400’lere talip olduğu iddiasını reddetti; diğer ülkeler doğrulamadı.
-- Sistemin devri için Rusya’nın onayı ve teknik düzenlemeler gerekiyor.
-- Aydın Sezer, sınırlı kapasiteli S-400’lerin Türkiye’nin savunma ihtiyaçlarına uymadığını savundu.
-- F-35’e dönüşte uçak teslimatı, üretime katılım ve tedarikçilik ayrı değerlendiriliyor.
-- ABD’deki yasal süreçlerin uzayabileceği, Kongre’deki siyasi dengelerin önem taşıdığı belirtildi.
-- Miami’deki G20’de beklenen Erdoğan-Trump görüşmesinde F-35’in gündeme gelebileceği ifade edildi.
-- Trump, Türkiye’ye ve Cumhurbaşkanı Erdoğan’a büyük hayranlık duyduğunu söyledi.
-- Sezer, ekonomik sorunlar nedeniyle Erdoğan’ın dış politika başarılarını önemsediğini söyledi.
-- Sezer, Hafter’in Trablus’taki zirveye davetini aceleci bir dış politika adımı olarak yorumladı.
+- Muş’un Bulanık ilçesindeki özel lisanslı depoda buğday eksiği tespit edildi.
+- Toprak Mahsulleri Ofisi, kaybın yaklaşık 13 bin ton olduğunu doğruladı.
+- Eksikliği gizlemek için saman, strafor ve karton kullanıldığı iddia edildi.
+- Depoyu işleten şirketin dört sahibinin soruşturma kapsamında tutuklandığı bildirildi.
+- Olay savcılığa iletilirken, depodaki eksiklikle ilgili adli soruşturma sürüyor.
+- TMO, oluşan maddi zararın tazmin fonundan karşılanacağını açıkladı.
+- Lisanslı depoların denetiminden Ticaret Bakanlığının sorumlu olduğu da vurgulandı.
+- Konya, Mardin ve Gaziantep’te de benzer buğday kayıpları yaşandığı hatırlatıldı.
+- Yayınlarda, bu illerle birlikte toplam kaybın 164 bin tonu aştığı belirtildi.
+- Bu kayıpların toplam zararının yaklaşık 2,5 milyar lira olduğu öne sürüldü.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Hilal Koylu](https://www.youtube.com/watch?v=DsJ9ZNmzmts&t=553s) (⏱️ 09:13-23:42)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=ybrsl3yBzhs&t=2009s) (⏱️ 33:29-35:28)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=GL1zbkg8emk&t=1102s) (⏱️ 18:22-18:38)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=LTtECMnvBSo&t=1994s) (⏱️ 33:14-36:18)
+- [Unsal Unlu](https://www.youtube.com/watch?v=NXRU57eXbDg&t=120s) (⏱️ 02:00-06:23)
+- [Cigdem Toker](https://www.youtube.com/watch?v=D3bQqzqIpUA&t=149s) (⏱️ 02:29-05:04)
+- [Onlar TV](https://www.youtube.com/watch?v=FzpWZUClybw&t=1823s) (⏱️ 30:23-34:15)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=ebO5CjFRr8I&t=589s) (⏱️ 09:49-14:00)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=jfJuLiw0gDk&t=220s) (⏱️ 03:40-04:39)
 
 ---
 
-## 3. Kurtulmuş’un Şam Ziyareti ve Mecliste Tartışmalar
+## 3. Belediye Başkanlarının Göreve İadesi Tartışma Yarattı
 
-- Numan Kurtulmuş başkanlığındaki çok partili TBMM heyeti, Şam’da parlamentoyla görüştü.
-- Aydın Sezer, ziyareti anlamlı bulmadığını belirterek Suriye Parlamentosunun demokratik temsilini sorguladı.
-- Sezer, ziyaretin hükümete destek görüntüsü verdiğini, katılımcıların partilerine zarar verebileceğini savundu.
-- Görüşmeler sırasında Türk bayrağının bulunmaması da ziyarete yönelik eleştirilere neden oldu.
-- Kurtulmuş, terörsüz Türkiye hedefinin bütün ülkenin ortak hedefi olduğunu söyledi.
-- Kurtulmuş, terör tehdidi ortadan kalktığında kayyum atamalarına gerek kalmayacağını belirtti.
-- Yorumlarda kayyumların kaldırılması ve seçilmiş belediye başkanlarının görevlerine dönmesi istendi.
-- Gergerlioğlu, Mecliste İsrail’le ticaretin kesildiği açıklamalarına ilişkin bir belgeyle konuştu.
-- AK Parti Grup Başkanvekili Leyla Şahin Usta, Gergerlioğlu’nun elindeki belgeyi yırttı.
-- Usta sonradan özür diledi; olay, Meclisteki demokrasi ortamı açısından eleştirildi.
+- Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ün görevine iade edildiği açıklandı.
+- Siirt Belediye Başkanı Sofya Alağaş'ın da görevine döndüğü belirtildi.
+- İçişleri Bakanı iadelerin Cumhurbaşkanı'nın talimatı ve onayıyla gerçekleştiğini söyledi.
+- Bakan sekiz DEM Partili ve üç CHP'li belediyede kayyımların kaldığını belirtti.
+- Sürecin ilerlemesine bağlı olarak başka başkanların da dönebileceği açıklandı.
+- Bahçeli Ahmet Türk'ün dönüşünü olumlu bularak Ahmet Özer'in iadesini istedi.
+- MHP Genel Başkan Yardımcısı Feti Yıldız kayyım yönetimindeki 11 belediyeyi açıkladı.
+- Deniz Zeyrek iadeleri desteklerken kararların hukuki dayanaklarının açıklanması gerektiğini vurguladı.
+- Ünsal Ünlü Cumhurbaşkanı talimatının belirleyiciliğini hukuk devleti açısından eleştirdi.
+- Zeyrek AK Parti'nin MHP'nin çağrısına güçlü destek vermediğini savundu.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=fPnKXbWA7zQ&t=1154s) (⏱️ 19:14-20:17)
-- [Hilal Koylu](https://www.youtube.com/watch?v=DsJ9ZNmzmts&t=47s) (⏱️ 00:47-09:12)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=ybrsl3yBzhs&t=2128s) (⏱️ 35:28-37:14)
+- [Unsal Unlu](https://www.youtube.com/watch?v=NXRU57eXbDg&t=1410s) (⏱️ 23:30-24:17)
+- [Onlar TV](https://www.youtube.com/watch?v=FzpWZUClybw&t=2815s) (⏱️ 46:55-47:32)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=ebO5CjFRr8I&t=1382s) (⏱️ 23:02-24:16)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=JR6QKWfyCPA&t=617s) (⏱️ 10:17-10:38)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=LTtECMnvBSo&t=2397s) (⏱️ 39:57-41:14)
 
 ---
 
-## 4. Bahçeli’den Siyasi Dokunulmazlıkların Kaldırılmasına Karşı Çıkış
+## 4. 2027 Bütçesinde Faiz Yükü Öne Çıkıyor
 
-- MHP Genel Başkanı Bahçeli, parti liderlerinin dokunulmazlıklarının kaldırılmasını doğru bulmadı.
-- Özgür Özel, dokunulmazlık tartışmaları üzerine Bahçeli’nin bu yaklaşımına katıldığını söyledi.
-- Gazeteci Deniz Zeyrek, açıklamayı Özel’in tutuklanabileceği iddialarına karşı mesaj olarak yorumladı.
-- Bahçeli’nin açıklamasına Cumhur İttifakı ortağı AK Parti’nin yanıtı merak ediliyor.
-- Bahçeli, Ahmet Özer’in ve kayyum atanan belediyelerdeki seçilmiş başkanların dönmesini istedi.
-- Zeyrek, kayyumların bütün belediyelerden kaldırılmasını ve seçilmiş başkanların göreve dönmesini savundu.
-- Zeyrek, kayyum uygulamasında siyasi veya hukuki çifte standart yapılmamasını istedi.
-- Kılıçdaroğlu, belediye başkanlarını iktidara katılmaya zorlayan bir baskı mekanizması kurulduğunu iddia etti.
-- Kılıçdaroğlu, katılmayanların hapisle tehdit edildiğini öne sürerek teslim olmayacaklarını vurguladı.
-- Zeyrek, medya kontrolünün ve dijital platformlara müdahalelerin kamuoyu gündemini etkilediğini savundu.
+- 2027 bütçesinde giderler 27,3 trilyon, gelirler 23,4 trilyon lira öngörülüyor.
+- Yaklaşık 3,975 trilyon liralık faiz ödemesi, öngörülen bütçe açığını aşıyor.
+- Politika faizi değişmezken, gecelik faizde üç puanlık örtülü artış iddia edildi.
+- Ozan Bingöl, 2027'de kişi başına vergiyi 231 bin 465 lira hesapladı.
+- DİSK-AR araştırmasında Türkiye'nin 621 euroluk brüt asgari ücreti karşılaştırmanın en düşüğü çıktı.
+- Kartal mitingindeki vatandaşlar, ekonomik sıkıntıların günlük yaşamlarını olumsuz etkilediğini anlattı.
+- Mahfi Eğilmez, baskılanmış kurun dolar cinsinden gelirleri yüksek gösterdiğini belirtti.
+- 2026'nın ilk on ayında doğrudan yabancı yatırımlar 9,354 milyar dolara geriledi.
+- Ford Otosan'ın 19 milyar liralık kârına rağmen işten çıkarmalar gündemde.
+- Uzmanlar, faiz yükünü azaltmak için mali disiplin ve tasarruf öneriyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Hilmi Hacaloglu](https://www.youtube.com/watch?v=fPnKXbWA7zQ&t=1219s) (⏱️ 20:19-21:34)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=ybrsl3yBzhs&t=1680s) (⏱️ 28:00-30:44)
+- [Murat Yetkin](https://www.youtube.com/watch?v=2-IJxGMTk1U&t=3s) (⏱️ 00:03-19:01)
+- [Cigdem Toker](https://www.youtube.com/watch?v=D3bQqzqIpUA&t=53s) (⏱️ 00:53-02:29)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=JR6QKWfyCPA&t=363s) (⏱️ 06:03-07:46)
+- [Unsal Unlu](https://www.youtube.com/watch?v=ML0nV_kY_RE&t=1752s) (⏱️ 29:12-29:59)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=LTtECMnvBSo&t=1771s) (⏱️ 29:31-31:13)
 
 ---
 
-## 5. Geçim Sıkıntısı ve Ekonomik Memnuniyetsizlik Artıyor
+## 5. Özgür Özel Dutlulu Krizinin Kapandığını Söyledi
 
-- Sonar’ın kasım anketinde katılımcıların yüzde 75,8’i ekonomi politikalarını onaylamıyor.
-- Parasal durumunun kötüleştiğini söyleyenlerin oranı mayıstan kasıma yüzde 74,9’a yükseldi.
-- Katılımcıların yüzde 78,1’i gelir artışlarının giderlerini karşılamadığını ifade ediyor.
-- Katılımcıların yüzde 75’i Ocak 2027 asgari ücret zammını yetersiz bulacağını söylüyor.
-- Önümüzdeki altı ayda alım gücünün azalacağını düşünenlerin oranı yüzde 65,8.
-- Erken seçim isteyenlerin oranı mayıstan kasıma yüzde 56,3’ten 62,5’e yükseldi.
-- 28 yaşındaki ODTÜ mezunu Ekin Gedik, işsizlik ve güvencesizlikten yakındı.
-- Mitinge katılan bir emekli, on yıldır kendisine kıyafet alamadığını anlattı.
-- İkinci el pazarı yüzde 122 büyüyerek 21,8 milyar liraya ulaştı.
-- Maaşı yetmeyenler eşyalarını satarken, ev eşyası satanların yüzde 41’ini kadınlar oluşturdu.
+- Özgür Özel, Gülşah Durbay’ın ölüm yıl dönümünde Manisa’ya gitti.
+- Özel, ziyaret sırasında Büyükşehir Belediye Başkanı Besim Dutlulu ile görüştü.
+- Özel, Dutlulu ile aralarındaki sorunu çözdüklerini ve konuyu kapattıklarını söyledi.
+- Krize neden olan iddiaların ayrıntıları hakkında ise açıklama yapmadı.
+- Özel, Dutlulu’nun partisinde kalacağını ve istifa etmeyeceğini de söyledi.
+- Deniz Zeyrek, Dutlulu’dan mesaj aldığını, önceki yorumlarının doğru olduğunu söyledi.
+- Bahar Feyzan ise Dutlulu’nun ileride AK Parti’ye geçebileceği yorumunu yaptı.
+- Ümit Özdağ, diploma tartışmasının fon dosyasını gündemden düşürdüğünü savundu.
+- Özdağ, diploması geçerli olsa bile iktidarın İmamoğlu’nun adaylığını istemeyeceğini savundu.
+- Program sunucusu ise fon konusunun yeniden gündeme geldiğini belirtti.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Bahar Feyzan](https://www.youtube.com/watch?v=GL1zbkg8emk) (⏱️ 00:00-18:17)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=ybrsl3yBzhs&t=1536s) (⏱️ 25:36-28:00)
+- [Unsal Unlu](https://www.youtube.com/watch?v=ML0nV_kY_RE&t=1448s) (⏱️ 24:08-25:30)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=jfJuLiw0gDk&t=2816s) (⏱️ 46:56-47:48)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=ebO5CjFRr8I&t=2028s) (⏱️ 33:48-35:10)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=LTtECMnvBSo&t=1880s) (⏱️ 31:20-32:34)
 
 ---
 
-## 6. Ekran ve Sahnede Yeni Projeler
+## 6. Onlar TV Hesaplarına Erişim Engeli Kararı
 
-- Senarist Ece Yörenç, üzerinde çalıştığı iki yeni projeden söz etti.
-- Projelerden biri Türk edebiyatından uyarlama, diğeri Yörenç’in özgün hikâyesi olacak.
-- Yörenç, yeni projelerinin adlarını ve diğer ayrıntılarını henüz kamuoyuyla paylaşmadı.
-- Tiyatro Kare’nin yeni oyunu “Özel Hayatlar” için provalar devam ediyor.
-- Nedim Saban’ın yönettiği oyunda Rojda Demirer ve Kerem Atabeyoğlu oynuyor.
-- Oyunun oyuncu kadrosunda ayrıca Meral Asiltürk ve Barış Aytaç bulunuyor.
-- Oyun, iki ayrı dekor ve dönem kostümleriyle seyirci karşısına çıkacak.
-- “Özel Hayatlar”ın prömiyeri 8 Aralık’ta Baba Sahne’de yapılacak.
-- İstanbul sonrasında İzmir, Ankara, Aydın ve güney illerine turne planlanıyor.
+- Ankara Cumhuriyet Başsavcılığı, Onlar TV içeriklerinin yanlış bilgiler içerdiğini savundu.
+- Başsavcılık, bu bilgilerin kamu düzenini bozabileceğini belirterek erişim engeli istedi.
+- Sulh Ceza Hakimliği, başsavcılığın talebi üzerine hesaplara erişim engeli getirdi.
+- Yayıncılar, “halkı yanıltıcı bilgiyi yayma” suçlamasının hangi habere dayandığını bilmediklerini söyledi.
+- YouTube'un kararı henüz uygulamadığı, alternatif yayın yollarının kullanılabileceği belirtildi.
+- Yayında YouTube'a daha geniş erişim engeli uygulanabileceği olasılığı da değerlendirildi.
+- Ayrı bir yayında Meta platformlarında küresel kesinti yaşandığı belirtildi.
+- WhatsApp, Facebook ve Threads'teki kesinti nedeniyle yayın duyurusunun yapılamadığı aktarıldı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Ozlem Gurses](https://www.youtube.com/watch?v=unwXPhqMrg4&t=1913s) (⏱️ 31:53-37:35)
-- [Fatih Altayli](https://www.youtube.com/watch?v=OJlzT_TK_J0&t=2856s) (⏱️ 47:36-51:20)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=OHehfkvBQBI) (⏱️ 00:00-03:57)
+- [Unsal Unlu](https://www.youtube.com/watch?v=NXRU57eXbDg&t=80s) (⏱️ 01:20-01:49)
+- [Onlar TV](https://www.youtube.com/watch?v=FzpWZUClybw&t=33s) (⏱️ 00:33-01:48)
+
+---
+
+## 7. Oğuz Kaan Salıcı CHP Liderliğine Aday
+
+- Oğuz Kaan Salıcı, ailesiyle CHP Genel Merkezine giderek genel başkanlığa adaylığını açıkladı.
+- Salıcı, parti örgütünün iradesini güçlendirmeyi ve partinin gerilemesini durdurmayı hedeflediğini söyledi.
+- CHP’yi iktidara taşımayı hedefleyen Salıcı, partide kontrollü muhalefet olmayacağını söyledi.
+- Çocuklarını okutmasının kendisine yettiğini söyleyerek İmamoğlu’nun diplomasıyla ilgili tartışmalara gönderme yaptı.
+- CHP’de olağan kurultay beklenirken kurultayın tarihi henüz kamuoyuna açıklanmadı.
+- Bahar Feyzan, adaylığın Kılıçdaroğlu destekçilerini bir araya getirebileceği yorumunu yaptı.
+- Meclis heyetinin Şam ziyaretinde Vahdettin’in mezarına gitmesi kamuoyunda tepki çekti.
+- Heyette bulunan Salıcı, mezar ziyaretine katılmadığını ve fotoğrafta bulunmadığını açıkladı.
+- Salıcı, yaptığı açıklamada cumhuriyetçi olduğunu ve Atatürk’ün izinde bulunduğunu belirtti.
+
+**Bu haberi kapsayan muhabirler:**
+
+- [Cigdem Toker](https://www.youtube.com/watch?v=D3bQqzqIpUA&t=473s) (⏱️ 07:53-09:06)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=jfJuLiw0gDk&t=2873s) (⏱️ 47:53-51:44)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=LTtECMnvBSo&t=2477s) (⏱️ 41:17-43:11)
+
+---
+
+## 8. Endonezya’ya Uçak Hediyesi ve S-400 İddiası
+
+- Çömez, Cumhurbaşkanlığı envanterindeki Airbus A340-500 uçağının Endonezya’ya hediye edildiğini iddia etti.
+- Çömez’e göre uçak, on yıl önce 78 milyon dolara alınmıştı.
+- Endonezya açıklamasında, hediyenin savunma alanındaki bir iş birliği anlaşmasıyla bağlantılı olduğu belirtildi.
+- Çömez, anlaşmanın S-400 hava savunma sistemlerinin Endonezya’ya gönderilmesini içerdiğini öne sürdü.
+- Haberlerde, Endonezyalı yetkililerin söz konusu uçakla G20 toplantısına gittiği de aktarıldı.
+- Yayınlarda uçak devri, Türkiye ile Endonezya arasındaki savunma ilişkileri kapsamında değerlendirildi.
+- Türkiye’nin S-400 alımının ardından F-35 savaş uçağı programından çıkarıldığı hatırlatıldı.
+- Haberlerde, Türkiye’den iddiaları açıklığa kavuşturan resmî bir açıklama yapılmadığı belirtildi.
+
+**Bu haberi kapsayan muhabirler:**
+
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=ebO5CjFRr8I&t=2189s) (⏱️ 36:29-38:22)
+- [Unsal Unlu](https://www.youtube.com/watch?v=ML0nV_kY_RE&t=1539s) (⏱️ 25:39-26:42)
+- [Onlar TV](https://www.youtube.com/watch?v=FzpWZUClybw&t=263s) (⏱️ 04:23-08:46)
+
+---
+
+## 9. Ankara’daki adalet eyleminde gazeteci katılımı tartışıldı
+
+- Ankara Tandoğan Meydanı'nda hafta sonu binlerce kişinin katıldığı buluşma düzenlendi.
+- Eylemde bütçede adalet ve demokratik bir Türkiye talepleri dile getirildi.
+- Buluşmaya çeşitli sendikalar, sivil toplum kuruluşları ve bazı parti liderleri katıldı.
+- Katılımcılar bugünkü yaşamları ve gelecekleri için birlikte seslerini yükseltti.
+- Yayınlarda gazetecilerin Ankara'daki eyleme katılımının çok düşük kaldığı belirtildi.
+- Gazeteci Murat Arel’in yaklaşık iki aydır cezaevinde tutulduğu da aktarıldı.
+- Arel’in cezaevinde gazetecilik faaliyetlerini sürdürdüğü, tutukluluk nedeninin anlaşılamadığı ifade edildi.
+- Yayında Arel’in serbest bırakılması ve yaşanan adaletsizliğin unutulmaması çağrısı yapıldı.
+
+**Bu haberi kapsayan muhabirler:**
+
+- [Onlar TV](https://www.youtube.com/watch?v=FzpWZUClybw&t=190s) (⏱️ 03:10-04:01)
+- [Unsal Unlu](https://www.youtube.com/watch?v=ML0nV_kY_RE&t=149s) (⏱️ 02:29-08:46)
+
+---
+
+## 10. İşsizlik ve Yetersiz Maaşlar Geçimi Zorlaştırıyor
+
+- ODTÜ mezunu 28 yaşındaki Ekin Gedik, işsiz kaldığını anlattı.
+- Gedik, iki lisans ve bir yüksek lisans eğitimi aldığını belirtti.
+- İş başvurularında düşük ücretlerle karşılaştığını ve geçim sıkıntısı çektiğini söyledi.
+- Doğalgaz faturasını zorlanmadan ödeyebileceği bir işe sahip olmak istediğini vurguladı.
+- Bir emekli, geçimini sağlayabilmek için mahallede geri dönüşüm malzemesi topluyor.
+- Emekli, maaşının kiraya ve temel ihtiyaçlara yetmediğini, başka geliri olmadığını söyledi.
+- Bulduğu kıyafetleri temizleyip giydiğini ve devletten düzenli destek görmediğini belirtti.
+
+**Bu haberi kapsayan muhabirler:**
+
+- [Onlar TV](https://www.youtube.com/watch?v=FzpWZUClybw&t=529s) (⏱️ 08:49-10:20)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=jfJuLiw0gDk&t=3110s) (⏱️ 51:50-53:11)
 
 ---
 
