@@ -1,226 +1,219 @@
 # Bugün Ne Oldu?
 
-*17 December 2026 tarihli günlük haber raporu - 10 haber birleştirildi*
+*18 December 2026 tarihli günlük haber raporu - 10 haber birleştirildi*
 
-## 1. Fon Soruşturmasında Şeffaflık ve Kavcıoğlu Tartışması
+## 1. Fon Krizinde Şeffaflık ve Hesap Çağrısı
 
-- Gürlek’in açıklamalarına göre fon soruşturmasında 679 şüpheli, 140 tutuklu bulunuyor.
-- Özgür Özel, Şahap Kavcıoğlu’nun fon soruşturmasında korunduğunu savunarak Gürlek’i eleştirdi.
-- Kavcıoğlu’nun henüz ifade vermediği, soruşturma iznine itirazının Danıştay’da sonuçlanmasının beklendiği aktarılıyor.
-- Kavcıoğlu, Pusula için 20 milyar lira talep ettiği iddiasını reddetti.
-- Gürlek, para iadesinin veya tahliyenin dava açılmasını engellemeyeceğini ayrıca belirtti.
-- Zeyrek, fonlardaki 600 milyar lirayı aşan paranın akıbetinin açıklanmadığını söyledi.
-- Merkez Bankası verilerine göre, 4.500 şirketin 116,2 milyarı tasfiyedeki fonlarda kaldı.
-- Cevdet Yılmaz, 44.995 yatırımcıya yaklaşık 200 milyar lira ödendiğini açıkladı.
-- Bazı yatırımcılar, erken satış talimatlarına rağmen ödemelerini alamadıklarını belirterek eşitsizlikten yakınıyor.
-- Muhalefet ve gazeteciler, şüpheli listesinin ve siyasi bağlantıların açıklanmasını istiyor.
+- Fon mağdurları, Kartal Meydanı’nda anaparalarının enflasyon farkıyla iadesini talep etti.
+- Bazı yatırımcılar ödeme alamadıklarını, kayıpların ailelerini ve esnafı etkilediğini anlattı.
+- Adalet Bakanı’nın açıklamasına göre soruşturmada 679 şüpheli ve 140 tutuklu bulunuyor.
+- Özgür Özel, Şahap Kavcıoğlu’nun korunduğunu savunarak siyasi bağlantıların araştırılmasını istedi.
+- Hidayet Türkoğlu’nun, TLY fonundan 23 milyon 710 bin lira çektiği iddia edildi.
+- Nihat Zeybekci’nin ve Mehmet Yarka ailesinin fon yatırımları gündeme getirildi.
+- Haberlere göre Erişah Arıcan’ın oğlunun şirketi, Halkbank’ın 152 şubesine şarj istasyonları kurdu.
+- Halkbank anlaşmasının koşulları ve olası çıkar çatışmaları hakkında açıklama istendi.
+- TBMM’nin eski SMS sağlayıcısının fon soruşturmasıyla bağlantılı olduğu iddia edildi.
+- Mustafa Balcı’nın fon haberleri nedeniyle işten çıkarıldığı, gazetecilerin baskıyla karşılaştığı aktarıldı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=v87bdNfcqwI&t=833s) (⏱️ 13:53-17:46)
-- [Unsal Unlu](https://www.youtube.com/watch?v=uaBpr0B8u-Q&t=1993s) (⏱️ 33:13-33:28)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=vsVGewwgSU8&t=20s) (⏱️ 00:20-09:59)
-- [Serdar Akinan](https://www.youtube.com/watch?v=X5c_jqHS8I4&t=25s) (⏱️ 00:25-03:40)
-- [Murat Yetkin](https://www.youtube.com/watch?v=04PaqQCg5uc&t=17s) (⏱️ 00:17-02:33)
-- [Inan Demirel](https://www.youtube.com/watch?v=uvdg8bTgADc&t=1132s) (⏱️ 18:52-24:15)
-- [Onlar TV](https://www.youtube.com/watch?v=Z3iwpXQp3DY&t=551s) (⏱️ 09:11-24:40)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=_6xDRsbqPQI) (⏱️ 00:00-24:58)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=4rZ943wwdJM&t=1500s) (⏱️ 25:00-26:22)
+- [Unsal Unlu](https://www.youtube.com/watch?v=9PjMm246ZC0&t=647s) (⏱️ 10:47-12:14)
+- [Cigdem Toker](https://www.youtube.com/watch?v=v0SKWpMBkP4&t=12s) (⏱️ 00:12-12:09)
+- [Murat Yetkin](https://www.youtube.com/watch?v=Gd4z8RaEkXI&t=3s) (⏱️ 00:03-12:37)
+- [Onlar TV](https://www.youtube.com/watch?v=1OWkzR2ip_Y&t=81s) (⏱️ 01:21-08:53)
+- [Hilal Koylu](https://www.youtube.com/watch?v=BaLx9rIVOjU&t=36s) (⏱️ 00:36-02:39)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=qO_ErYaRNLs&t=1179s) (⏱️ 19:39-20:42)
 
 ---
 
-## 2. S-400 Devriyle F-35’e Dönüş Arayışı
+## 2. Avrupa’nın Sanayi Düzenlemesi Türkiye’nin İhracatını Zorlayabilir
 
-- Erdoğan, S-400’lerin Endonezya’ya olası devri için görüşmelerin sürdüğünü açıkladı.
-- Devir için Rusya’nın izni ve Endonezya’nın kabulü gerektiği belirtiliyor.
-- Endonezya, daha önce S-400 satın alma planı bulunmadığını açıklamıştı.
-- Trump, S-400’lerden vazgeçilmesi halinde Türkiye’nin F-35 programına dönebileceğini söyledi.
-- Erdoğan, Trump’ın yaklaşımını umut verici bulduğunu ve sürecin başladığını belirtti.
-- Milli Savunma Bakanlığı, devir ve F-35 sürecinin henüz tamamlanmadığını belirtti.
-- F-35 teslimatları için ABD yaptırımlarının kaldırılması ve Kongre onayı gerekiyor.
-- Özgür Özel, Erdoğan’ı S-400 konusunda önceki sözlerinden dönmekle suçladı.
-- Cevdet Yılmaz, değişen savunma ihtiyaçlarını Çelik Kubbe sistemiyle ilişkilendirdi.
-- Erdoğan, F-35’ten ayrı yürütülen yerli savaş uçağı KAAN’ın geliştirilmesinde ısrarcı.
+- Avrupa Parlamentosu, Türkiye’yi dışarıda bırakabilecek düzenleme için müzakere yetkisini onayladı.
+- Henüz kesinleşmeyen düzenleme, kamu alımlarında ve teşviklerde Avrupa üretimini destekliyor.
+- Türkiye’nin otomotiv ihracatı, mevcut metindeki kapsam sınırlaması nedeniyle risk taşıyor.
+- Çelik, alüminyum, çimento, tekstil, beyaz eşya ve temiz enerji etkilenebilir.
+- Üretimin başka ülkelere kaymasının yatırımları ve istihdamı azaltabileceği belirtiliyor.
+- Olası kayıp tahminleri, kaynaklara göre 12–13 veya 20 milyar dolar.
+- Erdoğan’ın, Avrupalı liderlerle görüşmelerinde Gümrük Birliği ortaklığını hatırlattığı aktarılıyor.
+- TOBB Başkanı Hisarcıklıoğlu, iş dünyasının aylardır konuyla ilgili çalıştığını belirtti.
+- Yorumcular, hukuk güvenliği sorunlarıyla yetersiz diplomatik girişimlerin etkili olabileceğini savunuyor.
+- AB’nin Hindistan’la imzaladığı ticaret anlaşmasının Türkiye’ye rekabet baskısını artırabileceği değerlendiriliyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Unsal Unlu](https://www.youtube.com/watch?v=uaBpr0B8u-Q&t=295s) (⏱️ 04:55-10:37)
-- [Onlar TV](https://www.youtube.com/watch?v=Z3iwpXQp3DY&t=298s) (⏱️ 04:58-09:10)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=v87bdNfcqwI&t=3050s) (⏱️ 50:50-52:58)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=vsVGewwgSU8&t=1010s) (⏱️ 16:50-20:30)
-- [Murat Yetkin](https://www.youtube.com/watch?v=04PaqQCg5uc&t=154s) (⏱️ 02:34-14:15)
-- [Inan Demirel](https://www.youtube.com/watch?v=uvdg8bTgADc&t=61s) (⏱️ 01:01-07:30)
+- [Unsal Unlu](https://www.youtube.com/watch?v=azEkg3ibV_Y&t=1351s) (⏱️ 22:31-26:14)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=4rZ943wwdJM) (⏱️ 00:00-03:08)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=qO_ErYaRNLs&t=1460s) (⏱️ 24:20-33:39)
+- [Serdar Akinan](https://www.youtube.com/watch?v=NQodtPVRNsE&t=623s) (⏱️ 10:23-13:11)
+- [Onlar TV](https://www.youtube.com/watch?v=1OWkzR2ip_Y&t=552s) (⏱️ 09:12-18:49)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=oFnYSgdMnZk&t=203s) (⏱️ 03:23-09:27)
 
 ---
 
-## 3. CHP’de Kürt Meselesi ve Liderlik Tartışmaları
+## 3. 2027 Bütçesinde Faiz ve Vergi Tartışması
 
-- İmamoğlu, Yeni Yaşam röportajında barışın demokrasiden ayrı düşünülemeyeceğini vurguladı.
-- İmamoğlu, Özel’in izleme komisyonuna üye vermeme kararını doğru bulduğunu söyledi.
-- Ahmet Türk, Özel’in Mardin ziyaretinde komisyon kararının kırgınlık yarattığını söyledi.
-- İmamoğlu, Kılıçdaroğlu’nun 2019’da Mızraklı’ya destek ziyaretini engellemeye çalıştığını öne sürdü.
-- Kılıçdaroğlu’nun pazar günü Diyarbakır’daki “Özgürlük, Adalet, Vicdan Buluşması”na katılması bekleniyor.
-- DEM Partililer, medyada gündeme getirilen CHP’yle ittifak planları bulunduğu iddialarını reddetti.
-- Selvi, olası CHP kurultayı tartışmalarında Engin Altay’ın öne sürülebileceğini yazdı.
-- Deniz Yavuz Yılmaz’ın istifasında Özel’le görüşmesinin etkili olduğu iddiası doğrulanmadı.
-- Kuşoğlu, Kılıçdaroğlu’nun “güvenli liman” sözünü Türkiye’nin gelecekteki uluslararası konumuyla ilişkilendirdi.
-- Bütçe görüşmeleri sonrasında kapsamlı kabine değişikliği yapılabileceği iddiaları henüz doğrulanmadı.
+- 2027 bütçesinde faiz giderleri 3,975 trilyon, açık 3,868 trilyon lira öngörülüyor.
+- Cumhurbaşkanlığı bütçesi yaklaşık yüzde 29 artırılarak TBMM Genel Kurulu'nda kabul edildi.
+- Günlük yaklaşık 75 milyon liralık Cumhurbaşkanlığı ödeneği ve örtülü harcamalar eleştirildi.
+- Köprü ve otoyol garantileri için 2029'da 167,9 milyar liralık ödeme öngörüldüğü aktarıldı.
+- Vergi borçları kaynaklarda 2,275 trilyon ve 2,5 trilyonun üzerinde aktarılıyor.
+- Vergi kaçıranlarla ekonomik sıkıntı nedeniyle borcunu ödeyemeyenlerin farklı değerlendirilmesi istendi.
+- Şirketlerin döviz borçlarıyla varlıkları arasındaki açığın 210,2 milyar dolara ulaştığı belirtildi.
+- Emekli zammı, refah payı ve kök maaş düzenlemesindeki belirsizliğin sürdüğü belirtildi.
+- 2027 asgari ücret tahminlerinin 36.060–36.500 lirayla açlık sınırının altında kalabileceği belirtildi.
+- Şirketlerin 2027 hazırlıklarında personel giderlerini azaltmaya yöneldiği, işten çıkarmaların arttığı aktarıldı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Rusen Cakir](https://www.youtube.com/watch?v=BxqcMSUZZN0&t=3s) (⏱️ 00:03-12:09)
-- [Unsal Unlu](https://www.youtube.com/watch?v=uaBpr0B8u-Q&t=657s) (⏱️ 10:57-13:40)
-- [Inan Demirel](https://www.youtube.com/watch?v=uvdg8bTgADc&t=2130s) (⏱️ 35:30-38:59)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=X92PwH3lrfE&t=3675s) (⏱️ 61:15-62:50)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=vsVGewwgSU8&t=1803s) (⏱️ 30:03-31:18)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=qO_ErYaRNLs&t=2486s) (⏱️ 41:26-44:38)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=4rZ943wwdJM&t=964s) (⏱️ 16:04-17:12)
+- [Onlar TV](https://www.youtube.com/watch?v=1OWkzR2ip_Y&t=2953s) (⏱️ 49:13-52:33)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=oFnYSgdMnZk&t=960s) (⏱️ 16:00-17:57)
 
 ---
 
-## 4. Yargı Kararları ve İfade Özgürlüğü Tartışmaları
+## 4. Cevdet Yılmaz’ın Açıklamaları ve Fotoğrafları Tartışılıyor
 
-- Gazeteci Murat Ağırel’in SEGBİS üzerinden yapılan incelemede tutukluluğunun devamı kararlaştırıldı.
-- Avukatı, dosyadaki ifadelerin, kayıtların ve yazışmaların gazetecilik faaliyetini kanıtladığını savundu.
-- Bahadır Özgür’e, Emrullah Turanlı’nın şikâyetiyle açılan davada 20 ay hapis verildi.
-- Kararda kişisel verileri hukuka aykırı ele geçirmek ve yaymak gerekçe gösterildi.
-- Emekli öğretmen Fevziye Şenoğlu’nun, Erdoğan’a ve Fidan’a hakaret suçlamasıyla tutuklandığı aktarıldı.
-- Milletvekili Mustafa Yeneroğlu, Şenoğlu’nun kullandığı ifadenin tek başına hakaret oluşturmadığını savundu.
-- New York Times, Deniz Göktaş’ı yılın öne çıkan komedi performansları arasında gösterdi.
-- Gazete, Göktaş’ın gösterisi nedeniyle Erdoğan’a hakaret suçlamasıyla 88 gün hapsedildiğini aktardı.
-- Diyarbakır 5. Ağır Ceza Mahkemesi, Abdullah Zeydan’ın yasaklanmış haklarını iade etti.
-- Kayyum atanan Van’da Zeydan’ın göreve dönüp dönmediğine ilişkin kaynaklar farklılaştı.
+- Yılmaz, Meclis’te tartışılan fotoğraflar için siyasetçilerin birçok kişiyle görüntülendiğini söyledi.
+- Ünsal Ünlü, suç iddialarıyla anılan kişilerle fotoğraflara yaklaşımda çifte standardı eleştirdi.
+- Yılmaz, Türk lirasının enflasyondan arındırılmış hesaplamada yabancı paralar karşısında değerlendiğini söyledi.
+- Bahar Feyzan’ın programında, kurun baskılanmasının ekonomik göstergeleri farklı yansıttığı savunuldu.
+- Programdaki varsayımsal hesaplamada doların 64,95 liraya, kişi başına gelirin 14.800 dolara gelebileceği belirtildi.
+- Yılmaz, iktidarın başarısına kanıt olarak halkın 25. bütçeye yetki vermesini gösterdi.
+- Deniz Zeyrek’in programında, ücretlerin ve emekli maaşlarının geçim ihtiyaçlarını karşılamadığı savunuldu.
+- Bütçedeki faiz ödeneğinin sosyal güvenlik ve yatırım harcamalarını aşması eleştirildi.
+- Haydar Ali Yıldız’ın Vahdettin’in sınır dışı edildiği yönündeki açıklaması tartışıldı.
+- Ünsal Ünlü, Vahdettin’in 1922’de gönüllü ayrıldığını, 1924’te vatandaşlıktan çıkarıldığını belirtti.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Onlar TV](https://www.youtube.com/watch?v=Z3iwpXQp3DY&t=2593s) (⏱️ 43:13-44:28)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=vsVGewwgSU8&t=1884s) (⏱️ 31:24-31:56)
-- [Inan Demirel](https://www.youtube.com/watch?v=uvdg8bTgADc&t=1935s) (⏱️ 32:15-35:29)
-- [Unsal Unlu](https://www.youtube.com/watch?v=uaBpr0B8u-Q&t=1924s) (⏱️ 32:04-32:38)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=v87bdNfcqwI&t=2933s) (⏱️ 48:53-49:39)
+- [Unsal Unlu](https://www.youtube.com/watch?v=9PjMm246ZC0&t=734s) (⏱️ 12:14-14:39)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=oFnYSgdMnZk&t=1401s) (⏱️ 23:21-27:10)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=qO_ErYaRNLs&t=2678s) (⏱️ 44:38-49:08)
 
 ---
 
-## 5. Bütçe Görüşmelerinde Ekonomi ve Geçim Tartışması
+## 5. Seçim Tartışmaları ve Siyasi Kulisler Yoğunlaşıyor
 
-- Meclis'te kabul edilen 2027 Cumhurbaşkanlığı bütçesi, 27 milyar 547 milyon liraya ulaştı.
-- Cevdet Yılmaz, hükümetin 25'inci bütçesini sunmasını halk desteğiyle ilişkilendirdi.
-- Yılmaz, bütçeyi refah bütçesi olarak niteleyerek liranın reel değerlendiğini savundu.
-- Onlar TV, 200 liranın azalan alım gücüyle Yılmaz'ın açıklamasını eleştirdi.
-- Deniz Zeyrek, baskılanan döviz kurunun ihracatçıları ve sanayicileri zorladığını belirtti.
-- Zeyrek, kur baskılanırken Merkez Bankası rezervlerinin kullanıldığını ve zayıfladığını savundu.
-- Emeklilerin ve asgari ücretlilerin temel ihtiyaçlarını karşılamakta zorlandığını da vurguladı.
-- Vedat Işıkhan, Erdoğan'ın talimatıyla emeklilere ve asgari ücretlilere iyileştirme çalışıldığını açıkladı.
-- Birol Aydın, ekonomi ve yönetim krizlerine karşı değişim çağrısı yaptı.
-- Aydın ve Zeyrek, iktidar milletvekillerinin bütçe görüşmelerine düşük katılımını eleştirdi.
+- Bütçe sonrasında yıl sonunda kapsamlı kabine değişikliği yapılacağı iddiası resmen doğrulanmadı.
+- AKP’li Mustafa Elitaş, Türkiye’nin seçim atmosferine girdiğini söyleyerek gündemi değerlendirdi.
+- Yargıtay Cumhuriyet Başsavcılığı’nın İmamoğlu hakkındaki cezanın onanmasını istediği aktarılıyor.
+- Siyasi yasağın kesinleşmesinin İBB başkanlığı için yeni seçim doğurabileceği belirtiliyor.
+- İçişleri Bakanı, kayyımlı belediyelerde başkanların dönüşüne hukuki engel bulunmadığını söyledi.
+- Mardin ve Siirt’te kayyımın kalktığı, Van’da ise sürdüğü aktarıldı.
+- Özel’in Ahmet Türk ve Selçuk Mızraklı ziyaretleri, ittifak tartışmalarıyla ilişkilendirildi.
+- DEM Parti çevrelerinde CHP’ye kırgınlık bulunduğu iddialarının ölçülü değerlendirilmesi istendi.
+- Ali Babacan’ın fon iddialarında isim açıklamadığı, Anadolu’da çalışmalarını sürdürdüğü belirtildi.
+- Mansur Yavaş’ın temkinli tutumu, İmamoğlu’nun adaylığına ilişkin belirsizliklerle birlikte değerlendirildi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=v87bdNfcqwI&t=1374s) (⏱️ 22:54-25:03)
-- [Onlar TV](https://www.youtube.com/watch?v=Z3iwpXQp3DY&t=2677s) (⏱️ 44:37-44:55)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=X92PwH3lrfE&t=3214s) (⏱️ 53:34-60:19)
-- [Unsal Unlu](https://www.youtube.com/watch?v=2zJQ_3cfsG8&t=282s) (⏱️ 04:42-05:27)
+- [Onlar TV](https://www.youtube.com/watch?v=1OWkzR2ip_Y&t=2870s) (⏱️ 47:50-49:11)
+- [Hilal Koylu](https://www.youtube.com/watch?v=BaLx9rIVOjU&t=2127s) (⏱️ 35:27-36:13)
+- [Rusen Cakir](https://www.youtube.com/watch?v=Ug8cEzBXn3E&t=13s) (⏱️ 00:13-17:00)
 
 ---
 
-## 6. Hrant Dink Cinayetinde İkinci Tetikçi İddiası
+## 6. A101'de Milyon Liralık Hermès Çanta Gündemi
 
-- Hrant Dink, 19 Ocak 2007’de Agos Gazetesi önünde öldürülmüştü.
-- Ailesi ve avukatları, iki bağımsız uzman raporunu savcılığa sundu.
-- Uluslararası uzmanlar, cinayet günündeki ATM görüntüleriyle ses kayıtlarını eşleştirdi.
-- Rapora göre Samast’ın kameradan geçişinden yaklaşık 2,6 saniye sonra silah sesi duyuluyor.
-- Uzmanlar, Samast’ın ateş edip belirtilen noktaya zamanında ulaşmasını mümkün görmedi.
-- Raporlar, Samast dışında başka bir kişinin ateş etmiş olabileceğini belirtiyor.
-- Yeni analizlerin Emniyet’in 2016 tarihli incelemesindeki hataları gösterdiği ileri sürüldü.
-- Aile, yeni soruşturma açılmasını ve ateş edenlerin belirlenmesini istedi.
-- Cinayet öncesindeki uyarılara rağmen Dink’in korunmadığı ve bağlantıların araştırılmadığı savunuldu.
-- Çocuk mahkemesinde yargılanarak ceza indirimi alan Samast’ın sonradan tahliye edildiği hatırlatıldı.
+- A101, Hermès Birkin çantayı 1.249.000 lira fiyatla satışa sundu.
+- Altı taksitle sunulan çantanın kısa sürede tükendiği de belirtildi.
+- Avrupa fiyatı kaynaklarda 9.600 avro veya 292.550 lira olarak aktarıldı.
+- Türkiye fiyatının gümrük ve vergiler nedeniyle yükseldiği ifade edildi.
+- Sosyal medyada konuşulan satış, olası viral reklam çalışması olarak değerlendirildi.
+- Satışın marketin algısını değiştirmeyi ve sitesine müşteri çekmeyi hedefleyebileceği konuşuldu.
+- Gökhan Korkmaz'ın çantayı alan 25 kişiye ulaştığı, ürünlerin orijinalliğinin incelendiği aktarıldı.
+- Marketin yetkili satıcılığı ve çantaları hangi kanaldan edindiği netleşmedi.
+- Satışın Hermès'in lüks ve ayrıcalık algısını etkileyebileceği de tartışıldı.
+- Yüksek fiyatlı satış, market çalışanlarının hakları çerçevesinde de değerlendirildi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Ozlem Gurses](https://www.youtube.com/watch?v=E6hIZawD4UI) (⏱️ 00:00-18:26)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=v87bdNfcqwI&t=2979s) (⏱️ 49:39-50:50)
-- [Onlar TV](https://www.youtube.com/watch?v=Z3iwpXQp3DY&t=1632s) (⏱️ 27:12-43:00)
-- [Unsal Unlu](https://www.youtube.com/watch?v=2zJQ_3cfsG8&t=772s) (⏱️ 12:52-14:47)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=4rZ943wwdJM&t=1033s) (⏱️ 17:13-20:32)
+- [Unsal Unlu](https://www.youtube.com/watch?v=azEkg3ibV_Y&t=1700s) (⏱️ 28:20-31:38)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=qO_ErYaRNLs&t=118s) (⏱️ 01:58-09:52)
 
 ---
 
-## 7. Muş ve Van'da Depolarda Buğday Açığı
+## 7. Türkiye’deki Süreç ve Bölgesel Güç Dengeleri
 
-- TMO'nun Muş ve Van'da kiraladığı depolarda buğday eksikliği tespit edildi.
-- Muş'un Bulanık ilçesindeki depoda 13 bin tondan fazla buğday eksikti.
-- Van'daki depoda 5.300 tonluk açıkla toplam eksiklik 18.365 tona ulaştı.
-- Eksik buğdayın toplam değerinin yaklaşık 340-350 milyon lira olduğu tahmin ediliyor.
-- Depoların sahibi Şevgin kardeşlerin buğdayı fabrikalarında işleyip sattığı iddia ediliyor.
-- Buğdayın silolara girmeden taşındığı, eksikliğin straforla gizlendiği öne sürülüyor.
-- İddiaya göre kardeşler, kredi bulunca eksik buğdayı yerine koymayı planlıyordu.
-- Ticaret Bakanlığı, Van'daki açığın yaklaşık 80 milyon lirasının teminatla karşılandığını açıkladı.
-- Bakanlık kamu zararı oluşmadığını, kalan tutarın şirket ortaklarından alınacağını belirtti.
-- Bakanlıkla TMO'nun açıkladığı eksik buğday miktarları arasında 35 ton fark bulunuyor.
+- Mehmet Uçum, PKK’nın tamamen tasfiye edilmemesi halinde kalanların etkisizleştirileceğini söyledi.
+- Silah teslimindeki belirsizliklerin ve örgüt yöneticilerinin çelişkili mesajlarının sürdüğü aktarıldı.
+- Türkiye’deki sürecin öncelikle çatışmayı bitirmeyi ve bölgesel gelişmelere hazırlanmayı amaçladığı belirtildi.
+- Bağdat’ın Kürdistan Bölgesi üzerindeki baskısının Türkiye’deki süreci karmaşıklaştırabileceği uyarısı yapıldı.
+- ABD’nin merkezi Irak yönetimini güçlendirirken Kürdistan Bölgesi’nin statüsünü korumak istediği belirtildi.
+- Irak’ta merkezi yönetimin güçlenmesinin İran’ın nüfuzunu artırabileceği yönündeki kaygılar dile getirildi.
+- KDP ve KYB arasındaki ayrılıklara rağmen dış ilişkilerde ortaklaşabildikleri belirtildi.
+- İsrail’in Kürtlerle ilişkilerinin Türkiye’yle yaşadığı gerilimden ayrı değerlendirilmesi gerektiği savunuldu.
+- Netanyahu sonrasında İsrail’in bölge politikasında büyük bir değişiklik beklenmediği belirtildi.
+- Türkiye’deki sürecin ilerlediği ancak hedeflerinin topluma daha açık anlatılması gerektiği savunuldu.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Serdar Akinan](https://www.youtube.com/watch?v=X5c_jqHS8I4&t=221s) (⏱️ 03:41-05:19)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=X92PwH3lrfE&t=235s) (⏱️ 03:55-06:49)
-- [Inan Demirel](https://www.youtube.com/watch?v=uvdg8bTgADc&t=1583s) (⏱️ 26:23-32:14)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=v87bdNfcqwI&t=2633s) (⏱️ 43:53-47:22)
+- [Serdar Akinan](https://www.youtube.com/watch?v=NQodtPVRNsE) (⏱️ 00:00-09:06)
+- [Rusen Cakir](https://www.youtube.com/watch?v=UCIFq9KKOv0&t=31s) (⏱️ 00:31-05:10)
 
 ---
 
-## 8. Siyasi Partilerin Güncel Gündemi
+## 8. Buğday ve Pancarda Usulsüzlük İddiaları
 
-- Rota Araştırma, 29 ilde toplam 3.985 kişiyle anket gerçekleştirdi.
-- Ankette Yeni Parti yüzde 30,2, AKP yüzde 25,2 olarak açıklandı.
-- DEVA yüzde 8,9, İYİ Parti yüzde 7,7, kararsızlar yüzde 9,2 çıktı.
-- Meclis İzleme Komisyonu’nun gelecek hafta yeniden toplantı yapması bekleniyor.
-- Meclis Başkanlığı, komisyona katılmayan Yeni Parti’ye yeniden üye verme çağrısı yapacak.
-- İYİ Parti, izleme komisyonuna milletvekili düzeyinde katılım sağlamayacağını açıkladı.
-- Saadet Partisi, 21 Kasım’da başlayan kampanyada yedi milyonu aşkın imza topladığını açıkladı.
-- Parti, Türkiye genelinde yoksulluk ve yolsuzluk konularında mitingler düzenlemeyi planlıyor.
-- Kampanyanın 23 Aralık’ta tamamlanması ve ilk mitingin duyurulması bekleniyor.
-- Zeyrek, yolsuzlukla mücadele talebinin farklı siyasi görüşleri buluşturabileceğini ifade ediyor.
+- Toprak Mahsulleri Ofisine ait 18 bin ton buğdayın lisanslı depolardan kaybolduğu belirtildi.
+- Mardin’deki bir fabrikaya 500 tırla 13 bin ton buğday götürüldüğü öne sürüldü.
+- Bu buğdayın çalındığı, fabrikada öğütülüp un yapılarak piyasaya satıldığı iddia edildi.
+- Satış gelirinin fabrikanın kredi borçlarını kapatmak için kullanıldığı öne sürüldü.
+- Nefes gazetesi, şeker pancarının üretim bölgesinin usulsüz değiştirildiği iddiasını aktardı.
+- Çorum’a kaçak taşındığı öne sürülen pancarın miktarı kaynaklarda farklı aktarıldı.
+- Pancar miktarı bir haberde 200, diğerinde 200 bin tondu.
+- Bölgesel üretim düzenlemelerinin, pancar üreticilerinin haklarını korumayı amaçladığı ifade edildi.
+- Bölgeler arası usulsüz pancar sevkiyatının üreticilerin haklarını zedelediği ifade edildi.
+- Yorumcu, sevkiyatın üretim açığını veya başka usulsüzlükleri gizleyebileceğini öne sürdü.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Onlar TV](https://www.youtube.com/watch?v=Z3iwpXQp3DY&t=2732s) (⏱️ 45:32-46:36)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=vsVGewwgSU8&t=1677s) (⏱️ 27:57-28:50)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=v87bdNfcqwI&t=2842s) (⏱️ 47:22-48:53)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=4rZ943wwdJM&t=792s) (⏱️ 13:12-14:35)
+- [Unsal Unlu](https://www.youtube.com/watch?v=9PjMm246ZC0&t=256s) (⏱️ 04:16-05:30)
 
 ---
 
-## 9. Türkiye’de Ekonomik ve Toplumsal Dönüşüm
+## 9. Yeni Zamlar Hane Bütçelerini Zorluyor
 
-- Kadir Can Tan, İslamcı hareketin dönüşümünü Fromm’un kavramlarıyla inceliyor.
-- Yazıya göre hareket, 1990’lardan itibaren toplumsal ideallerden güç arayışına yöneldi.
-- Siyasi ve ekonomik güçlenmenin, bağımsız değişim projesini zayıflattığı savunuluyor.
-- Ümraniye’de yardımlarla geçinen 35 kişiyle yapılan araştırma, yoksulluğun kuşaklararası aktarımını gösteriyor.
-- Araştırmaya göre yoksullaşan ebeveynler, çocuklarına yeterli ekonomik destek sağlayamıyor.
-- Şiddet, bağımlılık, kumar ve zayıflayan aile bağları yoksulluğu kalıcılaştırıyor.
-- Kasımda 130 bin konut satıldı; yıllık düşüş yüzde 11,5 oldu.
-- Ocak-kasım satışları yaklaşık yüzde 10, enflasyondan arındırılmış fiyatlar yıllık yüzde 8 geriledi.
-- Azalan alım gücü ve yüksek faiz, konut alımlarını erteletiyor.
-- Uzman, piyasada düzeltme yaşandığını belirtiyor ve kiralarda esneklik öneriyor.
+- Naylon poşet ücreti 1 Ocak 2027’den itibaren 1,30 TL olacak.
+- Önceden 25 kuruş olan poşet, 2025’te 50 kuruşa, 2026’da 1 TL’ye yükseldi.
+- Elektriğin temel fiyatı değişmese de dağıtım zammının faturaları yükselteceği belirtiliyor.
+- Benzin ve motorinden alınan özel tüketim vergisi tutarları da artırıldı.
+- Eşel mobilin sona ermesi, akaryakıt zamlarını doğrudan pompaya yansıtabilir.
+- Bu uygulama, zamların bir bölümünü vergiden karşılayarak tüketiciyi koruyordu.
+- Akaryakıt zamları, taşımacılık ve üretim maliyetleriyle gıda fiyatlarını artırabilir.
+- Fiyatlar yükseldikçe, yüzde üzerinden hesaplanan KDV gelirleri de artıyor.
+- Ticari teknelerde vergisiz yakıt sürerken, özel yatların yararlanması engellenmeye çalışılıyor.
+- Artışlar, hanelerin yaşadığı geçim sıkıntısı çerçevesinde de değerlendiriliyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Serdar Akinan](https://www.youtube.com/watch?v=X5c_jqHS8I4&t=406s) (⏱️ 06:46-17:28)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=X92PwH3lrfE&t=1282s) (⏱️ 21:22-26:07)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=4rZ943wwdJM&t=751s) (⏱️ 12:31-15:12)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=qO_ErYaRNLs&t=3246s) (⏱️ 54:06-57:47)
 
 ---
 
-## 10. Doğalgaz Faturaları ve Destek Haberlerine Tepki
+## 10. Deniz Göktaş New York Times Seçkisinde
 
-- Bir vatandaş, kendisine 6 bin 28 liralık doğalgaz faturası geldiğini söyledi.
-- Tüketiminin bir bölümüne uygulanan yüksek tarifenin toplam faturayı artırdığını belirtti.
-- Geçen yıl benzer dönemde kendisine doğalgaz faturası gelmediğini ifade etti.
-- Bir gazete, 44 liralık doğalgazın tüketiciye 10 liradan satıldığını iddia etti.
-- Haberde, küresel enerji krizine karşı vatandaşlara sağlanan devlet desteğinin artırıldığı belirtildi.
-- Ünsal Ünlü, gazetenin enerji desteğini hükümeti öven dille sunmasını eleştirdi.
-- Ayrı bir haberde, usulsüz ameliyat iddialarıyla 40 kişinin gözaltına alındığı aktarıldı.
-- Şebekenin, cinsiyet uyum ameliyatlarında mahkeme kararlarını sahte raporlarla aştığı öne sürüldü.
-- İstanbul'da en az 78 hastanede bu tür ameliyatların yapıldığı iddia edildi.
-- Ünlü, operasyon haberinde LGBT bireylere yönelik önyargılı bir dil kullanıldığını belirtti.
+- New York Times, 2026’nın öne çıkan komedi performansları seçkisini yayımladı.
+- Deniz Göktaş’ın “Ölü Deniz” gösterisi gazetenin komedi seçkisinde yer aldı.
+- Gazete, gösteriyi “otoriterliğe en iyi yanıt” kategorisinde değerlendirerek öne çıkardı.
+- Göktaş, gösterisindeki ifadeler nedeniyle tutuklandı ve 88 gün cezaevinde kaldı.
+- Gazete, artan sanatsal ifade baskıları karşısında Göktaş’ın tutumuna dikkat çekti.
+- Mahkemede geri adım atmaması ve tahliye sonrası açıklamaları övgüyle aktarıldı.
+- Gazetecilerin de soruşturma, işsizlik ve can güvenliği riskleriyle karşılaştığı aktarıldı.
+- Taş Yapı’nın şikâyetiyle Bahadır Özgür’e bir yıl sekiz ay hapis verildi.
+- Aynı şirketin şikâyeti üzerine Sözcü TV çalışanı Selçuk Özbek ifade verdi.
+- Muhabir Meral Danyıldız hakkında da aynı şirketin şikâyetiyle dava açıldı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Bahar Feyzan](https://www.youtube.com/watch?v=X92PwH3lrfE&t=1203s) (⏱️ 20:03-21:22)
-- [Unsal Unlu](https://www.youtube.com/watch?v=uaBpr0B8u-Q&t=2389s) (⏱️ 39:49-40:15)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=qO_ErYaRNLs&t=3668s) (⏱️ 61:08-63:14)
+- [Unsal Unlu](https://www.youtube.com/watch?v=azEkg3ibV_Y&t=1239s) (⏱️ 20:39-22:19)
 
 ---
 
