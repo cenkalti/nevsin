@@ -1,233 +1,234 @@
 # Bugün Ne Oldu?
 
-*22 December 2026 tarihli günlük haber raporu - 10 haber birleştirildi*
+*23 December 2026 tarihli günlük haber raporu - 10 haber birleştirildi*
 
-## 1. İBB Davasında İmamoğlu İçin Hapis Talebi
+## 1. Yeni Asgari Ücret Açlık Sınırının Altında
 
-- İBB davasında sunulan 1234 sayfalık savcılık görüşü, mahkeme kararı niteliği taşımıyor.
-- Savcılık, Ekrem İmamoğlu için 377 yıl 9 aya kadar hapis istedi.
-- Davada toplam 436 sanık yargılanıyor; 30’dan fazla sanığın tutuklu olduğu aktarılıyor.
-- Savcılık, bazı eylemlerde beraat isterken örgüt kurma ve yönetme suçlamasını sürdürdü.
-- Dört gazetecinin faaliyetleri basın ve ifade özgürlüğü kapsamında değerlendirilerek beraatleri istendi.
-- İmamoğlu ailesiyle bazı sanıkların mal varlıklarına devletçe el konulması istendi.
-- İmamoğlu, iddianamedeki 21 gizli tanıktan dinlenmeyen 19’unun nerede olduğunu sordu.
-- İmamoğlu süreci siyasi olarak nitelendirdi; yorumcular delillerin yeterliliğine eleştiriler yöneltti.
-- İmamoğlu’nun casusluk davasının 23 Aralık’ta, diploma davasının 25 Aralık’ta görülmesi bekleniyor.
-- Sanıkların savcılık görüşüne karşı savunmalarına 4 Ocak 2027’de başlanması planlanıyor.
-
-**Bu haberi kapsayan muhabirler:**
-
-- [Ozlem Gurses](https://www.youtube.com/watch?v=HZ0j9xJIW-g&t=1312s) (⏱️ 21:52-26:03)
-- [Unsal Unlu](https://www.youtube.com/watch?v=_DI2iMu3XJU&t=1724s) (⏱️ 28:44-31:22)
-- [Rusen Cakir](https://www.youtube.com/watch?v=9ynq9-AykAU&t=719s) (⏱️ 11:59-14:04)
-- [Murat Yetkin](https://www.youtube.com/watch?v=Dluv04OPwtA&t=24s) (⏱️ 00:24-04:56)
-- [Onlar TV](https://www.youtube.com/watch?v=EHxHCXq6S2Y&t=76s) (⏱️ 01:16-19:03)
-- [Inan Demirel](https://www.youtube.com/watch?v=hMpKC_F4t50&t=1915s) (⏱️ 31:55-37:17)
-- [Hilal Koylu](https://www.youtube.com/watch?v=O87qOm7d38Y&t=275s) (⏱️ 04:35-11:22)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=XxzqeZrxr4c&t=151s) (⏱️ 02:31-08:40)
-
----
-
-## 2. Fon Soruşturmasında Denetim ve Siyasi Bağlantı İddiaları
-
-- Yayınlarda, 131 fonun tasfiyesiyle 455.758 yatırımcının zarar gördüğü aktarıldı.
-- SPK'nın krizden önceki raporunda, Tera Yatırım'ın teminatlarının yetersiz kalabileceği belirtilmişti.
-- Aktaş, bürokratların işbirliği yaptığını, bazı siyasetçilerin denetimi engellediğini öne sürdü.
-- Muhammed Yarız, Pasifik ortaklarının yaklaşık 10 milyar liralık manipülasyon yaptığını öne sürdü.
-- Savcılığın Pasifik hakkındaki rapor talebine SPK'nın yanıt verip vermediği bilinmiyor.
-- TBMM'ye SMS hizmeti veren Jet SMS'in Ballı bağlantısı olduğu iddia edildi.
-- Hayati Yazıcı, oğlunun Adil Katılım'da ortak olmadığını, parasının fonda kaldığını söyledi.
-- Aktaş'ın aktardığı araştırmaya göre, kriz AK Parti'ye üç puan kaybettirdi.
-- Yeni Parti, tutuklularla görüşmelerden hazırlanan raporunu 28 Aralık'ta açıklayacağını duyurdu.
-- Yaklaşık 95 gündür bekleyen mağdurlar, hukuki mücadele için bağımsız örgütlenmek istiyor.
+- Yeni asgari ücretin yaklaşık yüzde 30 artışla 36.521 liraya yükseldiği açıklandı.
+- Yeni ücret, açıklanan 39.507 liralık açlık sınırının yaklaşık 3.000 lira altında kaldı.
+- Yoksulluk sınırı 128.690, bekâr çalışanın yaşam maliyeti 50.998 lira olarak aktarıldı.
+- Gıda ve barınma zamlarının ücret artışını aşarak alım gücünü düşürdüğü savunuldu.
+- Türk-İş'in katılmadığı komisyonun kararı, işçi temsilinin bulunmaması nedeniyle eleştiri konusu oldu.
+- Ücretin yıl boyunca uygulanacağı belirtilirken, seçim ihtimaline bağlı ara zam öngörüleri paylaşıldı.
+- İşverenlere çalışan başına verilen aylık destek, 1.270 liradan 2.270 liraya yükseltildi.
+- Asgari ücretin işverene maliyeti, prim indirimi olmadan 53.177 lira olarak aktarıldı.
+- Sanayiciler, yükselen üretim maliyetlerinin ihracatta fiyat rekabetini giderek zorlaştırdığını ifade etti.
+- Ali Babacan, enflasyon ve büyümeye dayanarak 46 bin lira önerdi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Serdar Akinan](https://www.youtube.com/watch?v=LQNXBq5rpr0) (⏱️ 00:00-03:05)
-- [Inan Demirel](https://www.youtube.com/watch?v=hMpKC_F4t50&t=635s) (⏱️ 10:35-17:13)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=HZ0j9xJIW-g&t=1830s) (⏱️ 30:30-34:47)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=D6ujJG8iMcg&t=30s) (⏱️ 00:30-01:55)
-- [Hilal Koylu](https://www.youtube.com/watch?v=O87qOm7d38Y&t=2390s) (⏱️ 39:50-44:38)
-- [Onlar TV](https://www.youtube.com/watch?v=wk-xFPh8hVs&t=1605s) (⏱️ 26:45-43:35)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=5K7XrqcKv_E&t=960s) (⏱️ 16:00-21:12)
+- [Onlar TV](https://www.youtube.com/watch?v=6VL7SG31HDM&t=29s) (⏱️ 00:29-05:38)
+- [Serdar Akinan](https://www.youtube.com/watch?v=Nr7f2y7pl-A&t=925s) (⏱️ 15:25-19:23)
+- [Inan Demirel](https://www.youtube.com/watch?v=96GMy2TAhKI&t=1160s) (⏱️ 19:20-20:32)
+- [Hilal Koylu](https://www.youtube.com/watch?v=zHgLIDItJkk&t=69s) (⏱️ 01:09-16:09)
+- [Cigdem Toker](https://www.youtube.com/watch?v=oUZbcngVjfI&t=4s) (⏱️ 00:04-03:36)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=A0cYfOv44M8&t=1030s) (⏱️ 17:10-18:07)
+- [Unsal Unlu](https://www.youtube.com/watch?v=VHbMcJJSIvE&t=504s) (⏱️ 08:24-09:26)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=Cz3lnGTZDNc&t=59s) (⏱️ 00:59-09:04)
+- [Murat Yetkin](https://www.youtube.com/watch?v=hf-gNHsGAq4&t=70s) (⏱️ 01:10-02:15)
 
 ---
 
-## 3. Kılıçdaroğlu’nun Bölge Ziyaretleri Kürt Siyasetinde Tartışma Yarattı
+## 2. Trump’ın Erdoğan Sözleri Tartışma Yarattı
 
-- Özel ve Kılıçdaroğlu’nun Diyarbakır ile Mardin ziyaretleri tartışma yarattı.
-- Ahmet Türk’ün Kılıçdaroğlu’nu sıcak karşılaması, bazı DEM Partililerin tepkisini çekti.
-- Eleştirilerde Kılıçdaroğlu’nun dokunulmazlıkların kaldırılmasına desteği ve Özdağ’la yaptığı protokol hatırlatıldı.
-- Kılıçdaroğlu’nun Demirtaş’ın tutukluluğuna ilişkin açıklamaları, geçmişteki tutumuyla karşılaştırılarak çelişkili bulundu.
-- Serra Bucak, Kılıçdaroğlu’nu ağırlamalarını diyalog kurma ve yapıcı olma yaklaşımıyla açıkladı.
-- Ahmet Türk, Özel’in izleme komisyonuna üye vermemesinin kırgınlık yarattığını söyledi.
-- Yorumcular, CHP ile DEM Parti arasında seçim ittifakını düşük olasılıklı değerlendirdi.
-- Mardin ve Siirt’te başkanların göreve iadesinin temkinli iyimserlik yarattığı belirtildi.
-- Seçmenler kayyumların sona ermesini, siyasi tutukluların tahliyesini ve somut adımlar bekliyor.
-- Değerlendirmelerde, barış sürecinin yasal güvenceler ve demokratikleşme adımlarıyla desteklenmesi istendi.
+- Trump, Erdoğan’ın kendi tarafında, dolayısıyla İsrail’in de tarafında olduğunu savundu.
+- Trump, Erdoğan’ı güçlü lider, Türkiye’yi güçlü ülke olarak nitelendirdi.
+- Erdoğan’a saygı duyduğunu belirten Trump, Türkiye’nin Suriye’deki etkisini de vurguladı.
+- Açıklamalar, Erdoğan’ın İsrail eleştirileri ve Filistin politikası açısından tartışma yarattı.
+- Özgür Özel, açıklamayı doğru tespit sayarak Erdoğan’ın sessiz kalmasını eleştirdi.
+- Abdurrahman Dilipak, sözlerin iktidar çevrelerinde büyük sarsıntı yaratabileceğini öne sürdü.
+- İnan Demirel, Anadolu Ajansının tartışmalı ifadeyi öne çıkarmamasını sansür olarak değerlendirdi.
+- İsrail’in yeni başbakanının Türkiye’yle karşı karşıya gelmek istemediği de aktarıldı.
+- Uzmanlar, İsrail’in Suriye’de artan Türk askeri etkisinden kaygılandığını belirtti.
+- Uzmanlara göre Trump’ın sözleri, somut bir yakınlaşma planı anlamına gelmiyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Hilal Koylu](https://www.youtube.com/watch?v=O87qOm7d38Y&t=1369s) (⏱️ 22:49-26:32)
-- [Inan Demirel](https://www.youtube.com/watch?v=hMpKC_F4t50&t=75s) (⏱️ 01:15-02:47)
-- [Unsal Unlu](https://www.youtube.com/watch?v=_DI2iMu3XJU&t=1261s) (⏱️ 21:01-27:50)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=D6ujJG8iMcg&t=2316s) (⏱️ 38:36-43:11)
-- [Murat Yetkin](https://www.youtube.com/watch?v=Dluv04OPwtA&t=297s) (⏱️ 04:57-07:02)
-- [Rusen Cakir](https://www.youtube.com/watch?v=8z-d6g-61p0&t=10s) (⏱️ 00:10-05:58)
+- [Serdar Akinan](https://www.youtube.com/watch?v=Nr7f2y7pl-A&t=3443s) (⏱️ 57:23-58:17)
+- [Murat Yetkin](https://www.youtube.com/watch?v=hf-gNHsGAq4&t=137s) (⏱️ 02:17-05:15)
+- [Hilal Koylu](https://www.youtube.com/watch?v=zHgLIDItJkk&t=1660s) (⏱️ 27:40-40:10)
+- [Rusen Cakir](https://www.youtube.com/watch?v=yVQFZMZXD4M&t=9s) (⏱️ 00:09-15:45)
+- [Unsal Unlu](https://www.youtube.com/watch?v=VHbMcJJSIvE&t=2072s) (⏱️ 34:32-36:01)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=5K7XrqcKv_E&t=108s) (⏱️ 01:48-05:14)
+- [Inan Demirel](https://www.youtube.com/watch?v=96GMy2TAhKI&t=70s) (⏱️ 01:10-05:09)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=Cz3lnGTZDNc&t=3051s) (⏱️ 50:51-56:33)
 
 ---
 
-## 4. Yeni Anayasa Çağrısı ve Uygulama Tartışması
+## 3. İmamoğlu Davalarında Ceza ve Tahliye Talepleri
 
-- Erdoğan ve Kurtulmuş, parlamentonun 150. yılı programında yeni anayasa istedi.
-- Kurtulmuş, değişikliklere rağmen 1982 Anayasası'nın darbe ruhunu koruduğunu savundu.
-- Erdoğan, halkın belirleyeceği anayasa için tartışmaları ve çalıştayları önemsediğini belirtti.
-- Erdoğan, yeni anayasayı “Terörsüz Türkiye” sürecinin koşulu olarak görmediğini söyledi.
-- Yayınlarda, mevcut anayasanın uygulanmadığı savunularak AYM'nin Atalay ve Kahraman kararları örneklendirildi.
-- Eleştirilerde temel hak kısıtlamaları, kayyum atamaları ve tutuklu belediye başkanları vurgulandı.
-- Emrah Gülsunar, anayasa talebinin Erdoğan'ın yeniden seçilmesini amaçladığını öne sürdü.
-- Yayınlarda, önerilen anayasal değişikliklerin içeriğinin henüz açıklanmadığı da belirtildi.
-- Hukukçu İzzet Özgenç, Erdoğan'a mevcut anayasal görevlerini yerine getirme çağrısı yaptı.
-- Salih Uzun, görev süresi tartışmasında Türkeş'in açıklamasını yeniden adaylık beklentisiyle ilişkilendirdi.
+- İBB davasında savcılık, 436 sanık hakkında 1.234 sayfalık mütalaa sundu.
+- İmamoğlu için istenen azami hapis cezası 377 yıl dokuz aya düştü.
+- Savcılık, toplam 159 sanığın 71 eylem yönünden beraatini talep etti.
+- Ruşen Çakır, Yavuz Oğhan, Şaban Sevinç ve Soner Yalçın’a beraat istendi.
+- İmamoğlu, gizli tanıkların akıbetini sorgulayarak yargılamanın siyasi olduğunu savundu.
+- Sanıkların esas hakkındaki savunmalarının 4 Ocak’ta mahkemede başlaması bekleniyor.
+- Ayrı casusluk davasında İmamoğlu, Özkan, Yanardağ ve Gün Silivri’de yargılanıyor.
+- Savcılık, casusluk davasında Merdan Yanardağ’ın ev hapsiyle tahliyesini talep etti.
+- İmamoğlu, Necati Özkan ve Hüseyin Gün’ün tutukluluklarının sürdürülmesi istendi.
+- Özkan, MİT ve uzman raporlarının casusluk suçlamasını desteklemediğini savundu.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=D6ujJG8iMcg&t=2260s) (⏱️ 37:40-38:36)
-- [Onlar TV](https://www.youtube.com/watch?v=EHxHCXq6S2Y&t=1414s) (⏱️ 23:34-35:04)
-- [Unsal Unlu](https://www.youtube.com/watch?v=_DI2iMu3XJU&t=242s) (⏱️ 04:02-11:44)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=HZ0j9xJIW-g&t=258s) (⏱️ 04:18-06:48)
-- [Hilal Koylu](https://www.youtube.com/watch?v=O87qOm7d38Y&t=1221s) (⏱️ 20:21-22:47)
+- [Onlar TV](https://www.youtube.com/watch?v=6VL7SG31HDM&t=935s) (⏱️ 15:35-21:25)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=A0cYfOv44M8&t=2099s) (⏱️ 34:59-37:41)
+- [Rusen Cakir](https://www.youtube.com/watch?v=ek8dbiRvs7M&t=3s) (⏱️ 00:03-10:54)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=YYIH_vI9KDU&t=1484s) (⏱️ 24:44-25:26)
+- [Unsal Unlu](https://www.youtube.com/watch?v=VHbMcJJSIvE&t=673s) (⏱️ 11:13-16:40)
+- [Inan Demirel](https://www.youtube.com/watch?v=96GMy2TAhKI&t=1695s) (⏱️ 28:15-52:57)
+- [Murat Yetkin](https://www.youtube.com/watch?v=hf-gNHsGAq4&t=826s) (⏱️ 13:46-16:56)
 
 ---
 
-## 5. 2027 Bütçesinde Faiz ve Vergi Tartışması
+## 4. Barış Sürecinde Beklentiler ve Siyasi Tartışmalar
 
-- Meclis’te kabul edilen 2027 bütçesi, vergi yükü ve eşitsizlik eleştirileriyle karşılaştı.
-- Bütçedeki yaklaşık dört trilyon liralık faiz gideri, yatırım ödeneklerini aşıyor.
-- Yayınlarda, 2027’deki vergi gelirlerinin yüzde 60’ının dolaylı vergilerden beklendiği belirtildi.
-- Merkez Bankası rezervlerinin 18 Aralık haftasında 143,1 milyar dolara gerilediği öngörülüyor.
-- Merkezi yönetim borcunun kasım sonunda 16,651 trilyon liraya ulaştığı aktarıldı.
-- TÜİK’e göre en yüksek gelirli yüzde 20, gelirin yüzde 47,6’sını alıyor.
-- Şimşek, altındaki düşüşün vatandaşların elindeki altın varlıklarının toplam değerini azalttığını söyledi.
-- S&P’nin 2027 büyüme tahminini düşürdüğü, Fitch’in ise enflasyon beklentisini yükselttiği aktarıldı.
-- Şimşek, büyük şok yaşanmazsa 2027’nin daha iyi olacağını belirterek programı savundu.
-- ASAL araştırmasında ekonomi, yüzde 61,4 ile ülkenin en önemli sorunu gösterildi.
+- Erdoğan, “terörsüz Türkiye” sürecindeki kararlılığını vurgularken muhalefet yönetimine eleştiriler yöneltti.
+- Uçum’un PKK’nın tasfiyesine ilişkin açıklamaları, DEM Parti ve PKK’dan tepki gördü.
+- PKK’nın silah bırakmasını tescilleyecek Milli Güvenlik Kurulu kararının ertelendiği aktarıldı.
+- Batman’da kayyumların kaldırılması, başkanların göreve dönmesi ve tutukluların bırakılması istendi.
+- Diyarbakır’da barış beklentisinin yanında ekonomik sıkıntılar ve yoksulluk öne çıktı.
+- Özel ve Kılıçdaroğlu’nun bölge ziyaretleri, Kürt seçmenlerdeki güven tartışmalarını canlandırdı.
+- CHP’nin komisyona katılmaması eleştirilirken demokratikleşme için somut adımlar beklendiği belirtildi.
+- DEM Parti, barış kurulu kurulmasını ve Meclis komisyonunun çalışmasını önerdi.
+- İmralı heyeti, Meclis Başkanı ve AK Parti temsilcileriyle görüşmeler gerçekleştirdi.
+- Erdoğan’ın “organik muhalefet” sözleri, Kılıçdaroğlu’na destek verip vermediği tartışmasını doğurdu.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=D6ujJG8iMcg&t=554s) (⏱️ 09:14-12:17)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=XxzqeZrxr4c&t=1533s) (⏱️ 25:33-29:38)
-- [Serdar Akinan](https://www.youtube.com/watch?v=LQNXBq5rpr0&t=185s) (⏱️ 03:05-06:26)
-- [Unsal Unlu](https://www.youtube.com/watch?v=l7Zd-uDtSx0&t=1837s) (⏱️ 30:37-31:01)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=HZ0j9xJIW-g&t=1685s) (⏱️ 28:05-30:30)
+- [Cigdem Toker](https://www.youtube.com/watch?v=oUZbcngVjfI&t=936s) (⏱️ 15:36-17:30)
+- [Unsal Unlu](https://www.youtube.com/watch?v=VHbMcJJSIvE&t=1185s) (⏱️ 19:45-20:14)
+- [Onlar TV](https://www.youtube.com/watch?v=Bhirqy1kUxA&t=1230s) (⏱️ 20:30-26:55)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=Cz3lnGTZDNc&t=978s) (⏱️ 16:18-18:44)
+- [Rusen Cakir](https://www.youtube.com/watch?v=KKsNg4SyxjE&t=915s) (⏱️ 15:15-18:13)
+- [Murat Yetkin](https://www.youtube.com/watch?v=hf-gNHsGAq4&t=320s) (⏱️ 05:20-13:45)
+- [Hilal Koylu](https://www.youtube.com/watch?v=zHgLIDItJkk&t=2721s) (⏱️ 45:21-46:06)
 
 ---
 
-## 6. Tayfun Kahraman İçin AYM Kararlarına Uyulması Çağrısı
+## 5. Seçim Anketlerinde Farklı Sonuçlar Açıklandı
 
-- Anayasa Mahkemesi, Tayfun Kahraman hakkında iki kez hak ihlali kararı verdi.
-- İstanbul 13. Ağır Ceza Mahkemesinin kararlara uymadığı ve Kahraman’ı tahliye etmediği belirtildi.
-- MS hastası Kahraman cezaevinden “Beni öldürmelerine izin vermeyin” çağrısında bulundu.
-- İstanbul Tabip Odası Başkanı Talat Kılıç sağlık risklerini vurgulayarak tahliye istedi.
-- TMMOB önünde toplanan yüzlerce kişi kararların uygulanmasını ve tahliye istedi.
-- İYİ Parti Sözcüsü Salih Uzun kararların uygulanmamasını anayasal düzen açısından eleştirdi.
-- AYM Başkanı Muhterem İnce hakların korunmasını ve kararların gözetilmesini vurguladı.
-- Yayınlarda Adalet Bakanlığı ve Hâkimler ve Savcılar Kuruluna müdahale çağrısı yapıldı.
-- Kararları uygulamayanlar hakkında suç duyurusunda bulunulması da yayınlarda önerildi.
-- Yayınlarda kararların uygulanmamasının hukuk devletini ve demokratikleşme vaatlerinin inandırıcılığını zedelediği savunuldu.
+- Zeyrek’in aktardığı Gündemar anketi, 60 ilde toplam 2.345 kişiyle yapıldı.
+- Onlar TV, kararsızlarla protesto oylarının toplamda yüzde 20’yi aştığını aktardı.
+- Aynı aktarımda Yeni Parti yüzde 33, AKP yüzde 26,9 gösterildi.
+- Deniz Zeyrek’in aktarımında ise yüzde 33’le İYİ Parti önde gösterildi.
+- Zeyrek, yüzde 10’u aşan kararsızların anket sonuçlarını etkileyebileceğini ifade etti.
+- Angora araştırmasında AK Parti’nin eylülden itibaren yaklaşık altı puan gerilediği belirtildi.
+- Ancak Angora, AK Parti’yi yüzde 25-30 bandında birinci parti gösterdi.
+- Angora, kararsızları doğrudan oransal dağıtmayıp değerlendirmede farklı göstergeleri kullandığını açıkladı.
+- Kılıçdaroğlu’nun CHP için açıkladığı yüzde 7,1’lik oran Saros araştırmasına dayandırıldı.
+- Ünsal Ünlü, Saros’un Kılıçdaroğlu’nun yardımcısı Burhan Eptemli’ye ait olduğunu aktardı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Hilal Koylu](https://www.youtube.com/watch?v=O87qOm7d38Y&t=1036s) (⏱️ 17:16-20:20)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=D6ujJG8iMcg&t=2127s) (⏱️ 35:27-37:40)
-- [Unsal Unlu](https://www.youtube.com/watch?v=_DI2iMu3XJU&t=152s) (⏱️ 02:32-04:00)
-- [Onlar TV](https://www.youtube.com/watch?v=EHxHCXq6S2Y&t=2105s) (⏱️ 35:05-40:02)
+- [Onlar TV](https://www.youtube.com/watch?v=6VL7SG31HDM&t=3014s) (⏱️ 50:14-55:30)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=A0cYfOv44M8&t=2021s) (⏱️ 33:41-34:58)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=Cz3lnGTZDNc&t=581s) (⏱️ 09:41-13:11)
+- [Unsal Unlu](https://www.youtube.com/watch?v=VHbMcJJSIvE&t=1004s) (⏱️ 16:44-17:48)
 
 ---
 
-## 7. Asgari Ücret Görüşmelerinde Geçim Sıkıntısı Gündemde
+## 6. Gazeteciler ve Hak Savunucularının Yargı Süreçleri
 
-- Türk-İş’in 46 bin liralık asgari ücret talebi yayınlarda aktarıldı.
-- Bazı siyasi partilerin taleplerinin yaklaşık 50 bin lira olduğu belirtildi.
-- Bakan Vedat Işıkhan, komisyonun yapısı için Şubat 2027’de çalıştay duyurdu.
-- Türk-İş Başkanı Atalay, görüşmeler hakkında “Bu sene geçti artık” dedi.
-- Yayında yoksulluk sınırı 128.690, açlık sınırı 39.508 lira olarak aktarıldı.
-- Asgari ücret 28.075, emekli aylığı ise 23.552 lira olarak paylaşıldı.
-- Gıdada üreticiyle market arasındaki fiyat farkının maliyetleri aştığı savunuldu.
-- Tarım alanlarının yapılaşmasının taşıma mesafelerini uzatarak maliyetleri artırdığı belirtildi.
-- Özlem Zengin, market fiyatlarından rahatsızlık duyulduğunu belirterek gelirlerin artırılmasını savundu.
-- Özgür Özel’in aktardığı 20 liralık tavuk derisi, geçim sıkıntısıyla ilişkilendirildi.
-
-**Bu haberi kapsayan muhabirler:**
-
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=D6ujJG8iMcg&t=1173s) (⏱️ 19:33-20:52)
-- [Unsal Unlu](https://www.youtube.com/watch?v=_DI2iMu3XJU&t=1146s) (⏱️ 19:06-20:32)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=XxzqeZrxr4c&t=1154s) (⏱️ 19:14-24:11)
-- [Inan Demirel](https://www.youtube.com/watch?v=hMpKC_F4t50&t=1433s) (⏱️ 23:53-26:30)
-
----
-
-## 8. Sanayide Ekonomik Baskılar Giderek Artıyor
-
-- Yeni Şafak, “Üreten batıyor, faizci gasp ediyor” manşetiyle ekonomi yönetimini eleştirdi.
-- Gazete, şirketlerin kur farkından vergilendirilmesini, bireylerin ise vergilendirilmemesini eleştirdi.
-- Hakan Kara, yüksek finansman maliyetlerinin ve zayıflayan talebin üreticileri zorladığını söyledi.
-- Çin ve Hindistan rekabetinin baskıyı artırdığı, ödeme sorunlarının büyüyebileceği belirtildi.
-- Hakan Güldağ, 2.500 fabrikanın satılık veya kiralık olduğunun konuşulduğunu aktardı.
-- Bilge Yılmaz, liranın enflasyonun altında değer kaybetmesinin rekabeti zayıflattığını söyledi.
-- Büyük giyim markalarına üretim yapan Bursa Knitted Fabric’in iflası aktarıldı.
-- Murat Önay, işçi bulamadıklarını, Pakistan’dan işçi getirmek üzere anlaştığını söyledi.
-- Tüpraş haberinde işçilerin vergi oranı yüzde 35, şirketinki yüzde 2,6 gösterildi.
-- Kurumlar vergisi indirimleri ve teşvikler, vergi adaletsizliği eleştirilerini beraberinde getirdi.
-
-**Bu haberi kapsayan muhabirler:**
-
-- [Unsal Unlu](https://www.youtube.com/watch?v=l7Zd-uDtSx0&t=2064s) (⏱️ 34:24-35:06)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=D6ujJG8iMcg&t=356s) (⏱️ 05:56-09:14)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=HZ0j9xJIW-g&t=2087s) (⏱️ 34:47-38:31)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=XxzqeZrxr4c&t=959s) (⏱️ 15:59-16:57)
-
----
-
-## 9. Gazetecilerin Yargı Süreçleri ve Tahliye Kararları
-
+- Kayyum atanan Tele1'in kurucusu Merdan Yanardağ, ev hapsi şartıyla tahliye edildi.
+- Yanardağ, gazetecilere yönelik baskılar karşısındaki sessizliği eleştirerek topluma dayanışma çağrısı yaptı.
 - Cem Küçük ve Tahir Sarıkaya, yaklaşık dört buçuk ay sonra tahliye edildi.
-- Yanıltıcı bilgi yayma davasında, ilk duruşma sonrası yargılama 15 Şubat’a ertelendi.
-- Küçük, TELE1’de okuduğu haberlerin Sabah ve Yeni Şafak’tan alındığını söyledi.
-- Murat Arel, kendisine iftira atıldığını savunarak Türkiye’de ve Almanya’da şikâyetçi oldu.
-- Arel, tutukluluk incelemesinin avukatsız yapıldığını ve cezaevindeki sebze fiyatlarının arttığını belirtti.
-- Şişli Belediye Başkanı Şahan, suçlamaların kanıtlanamadığını ve kişisel zenginleşme bulunmadığını savundu.
-- Emrullah Turanlı’nın gazetecilere yönelik ağır ifadeleri, yayınlarda eleştirilere neden oldu.
-- Merdan Yanardağ’ın casusluk davasında yaklaşan duruşması öncesinde tahliye beklentileri arttı.
-- MİT raporunda somut bir casusluk tespiti bulunmadığı, haberlerde ileri sürüldü.
-- Danıştay, TELE1’e Vahdettin hakkındaki sözler nedeniyle verilen RTÜK cezasını bozdu.
+- Derya Okatan, devlet güvenliğine ilişkin bilgileri temin suçlamasıyla 2 Ekim'de tutuklandı.
+- Avukat Eren Keskin, Okatan'ın cezaevinde gardiyanlarca darbedilerek hücreye konulduğunu aktardı.
+- Okatan, 14 Ocak'ta yapılacak ilk duruşmasında tahliye edilmeyi beklediğini belirtti.
+- Kaos GL davasında 17 hak savunucusu, 101 gün sonra hâkim karşısına çıkacak.
+- Avukatlar, Tuğba Tekerek'in de yargılandığı davadaki tutuklamaların siyasi olduğunu savundu.
+- Tayfun Kahraman'ın dört yıl sekiz aylık tutukluluğunda Anayasa Mahkemesi kararlarının uygulanmaması eleştirildi.
+- Bakan Akın Gürlek, Tayfun Kahraman'ın tutukluluğunun mahkemenin takdirinde olduğunu söyledi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Onlar TV](https://www.youtube.com/watch?v=EHxHCXq6S2Y&t=2649s) (⏱️ 44:09-46:17)
-- [Inan Demirel](https://www.youtube.com/watch?v=hMpKC_F4t50&t=2452s) (⏱️ 40:52-42:35)
-- [Hilal Koylu](https://www.youtube.com/watch?v=O87qOm7d38Y&t=68s) (⏱️ 01:08-04:32)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=XxzqeZrxr4c&t=2022s) (⏱️ 33:42-34:33)
+- [Inan Demirel](https://www.youtube.com/watch?v=96GMy2TAhKI&t=3177s) (⏱️ 52:57-57:47)
+- [Cigdem Toker](https://www.youtube.com/watch?v=oUZbcngVjfI&t=887s) (⏱️ 14:47-15:35)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=YYIH_vI9KDU&t=1577s) (⏱️ 26:17-27:08)
+- [Unsal Unlu](https://www.youtube.com/watch?v=VHbMcJJSIvE&t=1542s) (⏱️ 25:42-26:31)
 
 ---
 
-## 10. “Made in Europe” Düzenlemesinde Türkiye’nin Dışlanma Endişesi
+## 7. Konya’da Bina Çökmesi Can Aldı
 
-- AB’nin “Made in Europe” düzenlemesi görüşmeleri 13 Ocak 2027’ye ertelendi.
-- Üye ülkeler yerli üretim oranında ve ülkelere tanınacak istisnalarda anlaşamadı.
-- Türkiye’nin dışlanmasının sanayiye, ihracata ve uzun vadeli yatırımlara zarar verebileceği belirtiliyor.
-- Ali Koç, düzenlemenin yalnızca otomotivi değil, tüm sanayiyi ilgilendirdiğini vurguladı.
-- Erdoğan, olası dışlanmayı siyasi karar sayarak yeni rota çizilebileceğini söyledi.
-- Gümrük Birliği’nin Türkiye ile Avrupa’nın üretim ve lojistik altyapılarını bütünleştirdiği vurgulandı.
-- Erdoğan, Gümrük Birliği haklarının korunacağını belirtirken Avrupa’yla diplomatik temaslar sürüyor.
-- Erdoğan, Türkiye’nin dışlanmasının Avrupa’nın sorunlarını çözmeyeceğini, aksine yeni sorunlar yaratacağını savundu.
-- ABD Kongresi’nin Doğu Akdeniz tasarısı Yunanistan, Güney Kıbrıs, İsrail’i, Mısır’ı kapsıyor.
-- Kongreden geçen tasarıda Türkiye, Suriye, Libya ve Lübnan yer almıyor.
+- Konya’nın Karatay ilçesinde güçlendirme çalışması yapılan altı katlı binanın bir bölümü çöktü.
+- Enkazdan 11 kişi canlı çıkarılırken, can kaybına ilişkin farklı bilgiler aktarıldı.
+- İki kaynak iki, diğer kaynak ise üç kişinin öldüğünü bildirdi.
+- Hayatını kaybeden Selver Nur’un ailesi, 6 Şubat depremlerinden sonra Kahramanmaraş’tan Konya’ya taşınmıştı.
+- Binadaki bir dairenin, çökmeden altı gün önce satışa çıkarıldığı belirtildi.
+- Satış ilanında daire için 4 milyon 150 bin lira istendiği aktarıldı.
+- Satış ilanının, yapı güvenliği ve denetimler konusunda soru işaretleri doğurduğu belirtildi.
+- Depremde Ezgi Apartmanı’nda yakınlarını kaybeden Nurgül Göksu, yapı güvenliği konusunda tepkisini dile getirdi.
+- Göksu, kolon ve kiriş kesilmesinden sorumlu bulunanların kısa süre cezaevinde kaldığını savundu.
+- Göksu, verilen cezaların yapı güvenliği ihlallerini önlemekte caydırıcı olmadığını savundu.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Ozlem Gurses](https://www.youtube.com/watch?v=HZ0j9xJIW-g&t=79s) (⏱️ 01:19-04:18)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=D6ujJG8iMcg&t=1252s) (⏱️ 20:52-24:25)
-- [Murat Yetkin](https://www.youtube.com/watch?v=Dluv04OPwtA&t=425s) (⏱️ 07:05-15:56)
+- [Onlar TV](https://www.youtube.com/watch?v=6VL7SG31HDM&t=3330s) (⏱️ 55:30-57:01)
+- [Unsal Unlu](https://www.youtube.com/watch?v=VHbMcJJSIvE&t=1130s) (⏱️ 18:50-19:38)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=Cz3lnGTZDNc&t=2067s) (⏱️ 34:27-35:25)
+
+---
+
+## 8. Hacıosmanoğlu’ndan TFF Yönetimine İstifa Baskısı İddiası
+
+- TFF, yasa dışı bahis ve şike soruşturmasının ardından olağanüstü toplandı.
+- Federasyon yönetimindeki bazı isimlerin tutuklandığı, gözaltına alındığı veya istifa ettiği belirtildi.
+- Başkan İbrahim Hacıosmanoğlu, toplantı sonrasında görevinden istifa etmediğini kamuoyuna açıkladı.
+- Hacıosmanoğlu, yeniden adaylık konusunu ise ilerleyen dönemde değerlendireceğini ifade etti.
+- Başkan, gözaltındaki yöneticinin serbest bırakılması karşılığında istifa istendiğini öne sürdü.
+- Hacıosmanoğlu, avukat üzerinden iletilen baskının federasyon yönetimini etkilemeyi amaçladığını savundu.
+- Bu girişimi hukuken kabul edilemez bulduğunu ve reddettiklerini söyledi.
+- İddianın doğruluğuna ilişkin yetkililerden herhangi bir açıklama yapılmadığı yayında vurgulandı.
+- Hacıosmanoğlu’nun kendisini kurtla özdeşleştirip eleştirmenlerini çakallara benzetmesi ayrıca tepki çekti.
+- Gazeteci Fatih Altaylı, Hacıosmanoğlu’nun bu sözlerine sert bir yanıt verdi.
+
+**Bu haberi kapsayan muhabirler:**
+
+- [Onlar TV](https://www.youtube.com/watch?v=6VL7SG31HDM&t=567s) (⏱️ 09:27-15:35)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=YYIH_vI9KDU&t=868s) (⏱️ 14:28-16:52)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=Cz3lnGTZDNc&t=2714s) (⏱️ 45:14-50:50)
+
+---
+
+## 9. Türkiye Sanayisinde Üretim ve İhracat Kaygısı
+
+- Murat Önay, sanayide işçi açığı bulunduğunu, mühendisliğe başvuruların yoğunlaştığını belirtiyor.
+- Önay, Eskişehir'de 20 çalışan aradığını, sektörde yurtdışından işçi getirildiğini söylüyor.
+- Adnan Dalgakıran, uzayan enflasyonla mücadele politikalarının sanayiye zarar verebileceğini belirtiyor.
+- Memiş Kütükçü, finansmana erişim güçlüğünün ve kur baskısının üretimi etkilediğini belirtiyor.
+- Çin'le rekabet yatırımları zorlaştırırken, fabrika kapanışları ve konkordato haberleri artıyor.
+- Avrupa'nın ihale ve teşviklerde yerli üretimi öncelemesi, Türkiye'nin ihracatını etkileyebilir.
+- Henüz kesinleşmeyen süreçte Türkiye ve Fas'ın müzakere dışında kaldığı aktarılıyor.
+- Türkiye'nin otomotiv ihracatının yüzde 72,5'i Avrupa'ya giderken, istihdam kaybından endişeleniliyor.
+- Kapsam dışında kalınmasının otomotiv üretimini başka ülkelere taşıyabileceği ifade ediliyor.
+- Deniz Zeyrek, fiyatları artırabilecek karşı önlemler yerine diplomatik çözümü savunuyor.
+
+**Bu haberi kapsayan muhabirler:**
+
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=A0cYfOv44M8&t=1342s) (⏱️ 22:22-24:21)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=hCutvHcdFGI&t=104s) (⏱️ 01:44-06:44)
+
+---
+
+## 10. Dijital Platformların Toplumsal Etkileri Tartışılıyor
+
+- Sunucular, çok izlenen videolarının Google aramalarından çıkarıldığını öne sürdü.
+- Toplu bot şikâyetleri nedeniyle görünürlüğün ve izlenmelerin azaldığını savundular.
+- Videonun kanalda kaldığını belirten yayıncılar, yorum, beğeni ve paylaşım istedi.
+- Fazıl Say’ın yapay zekânın sanata etkilerine ilişkin uyarıları tartışıldı.
+- Yapay zekâ müziklerinin tekdüzeliği ve sanatçıların tarzlarını taklit etmesi eleştirildi.
+- Deniz Zeyrek, engellenemeyeceğini düşündüğü teknolojinin farklı sanat dallarına zarar verebileceğini savundu.
+- Bakan Göktaş, çoğu platformun çocukları koruyacak düzenlemeye hazır olduğunu söyledi.
+- YouTube’un direndiğini söyleyen Göktaş, çocukların algoritmalara terk edilmeyeceğini vurguladı.
+- İkinci çocuk için aylık yardımın 1.500 liradan 2.000 liraya yükseltileceğini açıkladı.
+- Çocuklu ailelerin dışlanmasına ve çocukların düğünlere kabul edilmemesine tepki gösterdi.
+
+**Bu haberi kapsayan muhabirler:**
+
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=A0cYfOv44M8&t=39s) (⏱️ 00:39-03:04)
+- [Unsal Unlu](https://www.youtube.com/watch?v=VHbMcJJSIvE&t=1751s) (⏱️ 29:11-29:57)
 
 ---
 
