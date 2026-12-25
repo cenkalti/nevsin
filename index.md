@@ -1,220 +1,213 @@
 # Bugün Ne Oldu?
 
-*24 December 2026 tarihli günlük haber raporu - 10 haber birleştirildi*
+*25 December 2026 tarihli günlük haber raporu - 10 haber birleştirildi*
 
-## 1. Merdan Yanardağ ev hapsi şartıyla tahliye edildi
+## 1. Erdoğan’ın Muhalefet Yaklaşımı Siyasi Tartışma Yarattı
 
-- Tele1’in kurucusu gazeteci Merdan Yanardağ, 14 aylık tutukluluğun ardından tahliye edildi.
-- Mahkeme, casusluk davasında yargılanan Yanardağ’ın ev hapsinde tutulmasına karar verdi.
-- Ekrem İmamoğlu, Necati Özkan ve Hüseyin Gün’ün tutukluluklarının devamı kararlaştırıldı.
-- Yayınlarda, casusluk suçlamasını destekleyen somut delillerin ortaya konmadığı ileri sürüldü.
-- İmamoğlu, casusluk suçlamalarını reddederek davanın siyasi hesaplaşma olduğunu öne sürdü.
-- Hüseyin Gün, devlet aleyhine çalışmadığını, faaliyetlerini devlet için yürüttüğünü savundu.
-- Yanardağ, tahliyesine sevindiğini ancak cezaevinde kalanları düşünmeye devam ettiğini söyledi.
-- Cezaevinden çıkan Yanardağ, gazetecilik mesleğinin ve medya dayanışmasının önemini vurguladı.
-- Yayınlarda, Tele1’e kayyum atanması ve kanalın yayın yapamaması da gündeme getirildi.
-- Kaynaklar, Mart 2027’deki sonraki duruşma için birbirinden farklı günler bildirdi.
+- Erdoğan, 2026 değerlendirmesinde “organik muhalefet” ve “mutabakat içinde rekabet” vurguladı.
+- Güvenlik, dış politika ve savunma sanayisinde partiler arasında uzlaşı istedi.
+- Yorumcular, yaklaşımın muhalefeti iktidarın belirlediği siyasi sınırlar içinde tutacağını savundu.
+- Burak Bilge Özpek, yaklaşımı geçmişteki MGK denetimindeki siyasi rekabete benzetti.
+- Özgür Özel, Erdoğan’ın kendi politikalarını destekleyen bir muhalefet istediğini savundu.
+- İmamoğlu, duruşmada söylemi eleştirerek iktidarın yargıyı ve siyaseti şekillendirdiğini savundu.
+- İmamoğlu’nun tutukluluğu ve CHP’deki kayyum tartışmaları, baskı örnekleri olarak gösterildi.
+- DEM Parti’nin farklı aktörlerle ilişkileri, müzakere seçeneklerini artırma çabasıyla açıklandı.
+- Yorumcular, özgür ve eşit tartışma olmadan demokratik uzlaşı kurulamayacağını vurguladı.
+- Tuğrul Türkeş’in cumhurbaşkanlığı dönem sınırını kaldırma önerisine İYİ Parti’den tepki geldi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Ozlem Gurses](https://www.youtube.com/watch?v=7pZzFfZklqg&t=15s) (⏱️ 00:15-02:53)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=kSQfG4KUKzs&t=1488s) (⏱️ 24:48-26:47)
-- [Unsal Unlu](https://www.youtube.com/watch?v=ztXAw3shBwo&t=77s) (⏱️ 01:17-02:28)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=jWoiiqK2CEs&t=1070s) (⏱️ 17:50-21:37)
-- [Inan Demirel](https://www.youtube.com/watch?v=t44q01hn1hY&t=311s) (⏱️ 05:11-05:21)
-- [Onlar TV](https://www.youtube.com/watch?v=XJEciUisn8o&t=1572s) (⏱️ 26:12-40:37)
-- [Rusen Cakir](https://www.youtube.com/watch?v=_8lM8s3NO1k&t=5s) (⏱️ 00:05-11:57)
+- [Onlar TV](https://www.youtube.com/watch?v=Z3S2mgXTtdk&t=1931s) (⏱️ 32:11-38:00)
+- [Unsal Unlu](https://www.youtube.com/watch?v=Dy7m07CXyus&t=2164s) (⏱️ 36:04-41:58)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=-urjyfJ53EU) (⏱️ 00:00-05:45)
+- [Inan Demirel](https://www.youtube.com/watch?v=iRi58Tqk3f4&t=330s) (⏱️ 05:30-08:14)
+- [Rusen Cakir](https://www.youtube.com/watch?v=kFMTJ3azEAI&t=2s) (⏱️ 00:02-12:37)
 
 ---
 
-## 2. Erdoğan’ın Muhalefet Mesajları ve Trump Tartışması
+## 2. Fon Soruşturmasında Gecikme ve Denetim Tartışması
 
-- Cumhurbaşkanı Erdoğan, partisinin grup toplantısında “organik muhalefet” ihtiyacını vurguladı.
-- Siyasette “yeni yazılım” ve “mutabakat içinde rekabet” çağrısında bulundu.
-- Ana muhalefeti “proje” olarak niteleyen Erdoğan, İmamoğlu’na “çapsız” dedi.
-- İmamoğlu’nun diplomasını, yolsuzluk iddialarını ve deprem konutları çalışmalarını gündeme taşıdı.
-- Erdoğan, “Terörsüz Türkiye” sürecinden geri dönülmeyeceğini grup toplantısında söyledi.
-- Yayınlarda, Erdoğan’ın açıklamaları muhalefeti iktidarın çizdiği sınırlar içinde şekillendirme arayışı olarak yorumlandı.
-- Özgür Özel, Erdoğan’ın sözlerini “işine göre muhalefet” arayışı olarak değerlendirdi.
-- Kılıçdaroğlu’nun çağırdığı belediye başkanları toplantısına Nuri Aslan’ın katılmadığı aktarıldı.
-- Trump, Erdoğan’ın kendisinin ve dolayısıyla İsrail’in yanında olduğunu söyledi.
-- Özel, Dervişoğlu ve gazeteci Deniz Zeyrek, Erdoğan’dan Trump’a yanıt istedi.
+- Şahap Kavcıoğlu ve Eriş Arıcan’ın ifadelerinin henüz alınmadığı öne sürüldü.
+- Kavcıoğlu’nun ifade sürecindeki gecikme, Danıştay itirazı ve dosya eksiklikleriyle ilişkilendirildi.
+- Ramazan Başak, iki BDDK yöneticisinin tahliye edildiği iddiasını kamuoyuyla paylaştı.
+- Sayan Kaya çiftinin başka fondan 315 milyon lira çektiği öne sürüldü.
+- SPK’nın Özata Denizcilik hisselerindeki şüpheli işlemlere zamanında müdahale etmediği iddia edildi.
+- TERA uyarı raporunu hazırlayan Aşkın Alıcı’nın görevden alındığı da aktarıldı.
+- Pazartesi düzenlenecek toplantıda fon skandalına ilişkin yeni belgelerin açıklanacağı duyuruldu.
+- Özgür Özel, mağdurlara ana paralarının enflasyon farkıyla ödeneceğini vaat etti.
+- Mehmet Şimşek’in yatırım riski açıklaması, ödeme yapılmayabileceği şeklinde yorumlandı.
+- Yeni düzenlemeyle ihbarcıların ödüllendirilmesi, kimliklerinin gizlenmesi ve manipülasyon cezalarının ağırlaştırılması planlanıyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Inan Demirel](https://www.youtube.com/watch?v=t44q01hn1hY&t=100s) (⏱️ 01:40-04:51)
-- [Onlar TV](https://www.youtube.com/watch?v=XJEciUisn8o&t=570s) (⏱️ 09:30-26:11)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=jWoiiqK2CEs&t=257s) (⏱️ 04:17-17:30)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=kSQfG4KUKzs&t=2329s) (⏱️ 38:49-41:22)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=7pZzFfZklqg&t=727s) (⏱️ 12:07-14:25)
-- [Unsal Unlu](https://www.youtube.com/watch?v=EH98r72mDyA&t=69s) (⏱️ 01:09-01:45)
+- [Unsal Unlu](https://www.youtube.com/watch?v=Dy7m07CXyus&t=120s) (⏱️ 02:00-03:41)
+- [Inan Demirel](https://www.youtube.com/watch?v=iRi58Tqk3f4&t=2057s) (⏱️ 34:17-39:00)
+- [Onlar TV](https://www.youtube.com/watch?v=Z3S2mgXTtdk&t=115s) (⏱️ 01:55-18:10)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=b1MFSbOGQSc&t=423s) (⏱️ 07:03-07:53)
 
 ---
 
-## 3. Fon Soruşturmasında Denetim ve Ödeme Tartışması
+## 3. Bilal Erdoğan’ın Putin Görüşmesi Tartışma Yarattı
 
-- SPK’nın Terra fonlarındaki riskleri aylar öncesinden raporladığı, müdahalenin geciktiği öne sürüldü.
-- Birikimlerinin yalnızca yüzde 10’unu alabildiğini belirten yatırımcılar SPK’dan şikâyetçi oldu.
-- Adalet Bakanı’nın 679 şüpheliden, 440 kişi hakkındaki soruşturmalardan bahsettiği aktarıldı.
-- Fonlardan 401 milyar lira çekildiği, 187 milyar kazanıldığı ileri sürüldü.
-- Muhammed Yarız’ın ifadesinde Pasifik bağlantılı yaklaşık 10 milyarlık yatırımdan bahsedildiği aktarıldı.
-- Pasifik’e yönelik tedbirlerin kaldırıldığı, Erdoğan’ın şirketin kafesine ziyaretinin tartışıldığı aktarıldı.
-- Şahap Kavcıoğlu’nun oğullarının şirketindeki sermaye artışına ilişkin iddialar gündeme geldi.
-- Mağdurlar ödeme beklerken TMSF’deki gönüllü hesabın güncel tutarının bilinmediği belirtildi.
-- Bloomberg’e göre Hazine ve Maliye Bakanlığı ihbarcılara ödül verilmesini değerlendiriyor.
-- Piyasa manipülasyonu cezalarının artırılması ve etkin pişmanlık koşullarının zorlaştırılması değerlendiriliyor.
+- Anadolu Ajansı, Bilal Erdoğan’ın 24 Aralık’ta Moskova’da Putin’le görüştüğünü bildirdi.
+- Erdoğan, etnospor kuruluşunun başkanı sıfatıyla Rus yetkililerle de temaslarda bulundu.
+- Temaslarda, 2027’de Rusya’da planlanan Etnospor Kültür Festivali için anlaşmalar yapıldığı aktarıldı.
+- Putin görüşmesinin içeriğine ilişkin resmî bir açıklama yapılmadığı da belirtildi.
+- Yorumcular, görüşmeyi Bilal Erdoğan’ın artan siyasi görünürlüğü açısından önemli buldu.
+- Fotoğrafın, Erdoğan sonrası döneme ilişkin sembolik mesaj olabileceği öne sürüldü.
+- Ancak görüşmenin, Rusya’nın halef tercihinin kanıtı sayılamayacağı da özellikle vurgulandı.
+- Eski Esenyurt Belediye Başkanı Necmi Kadıoğlu, Bilal Erdoğan’ın cumhurbaşkanlığına hazırlanmasını destekledi.
+- Bilal Erdoğan’ın AKP genel başkanlığına getirilmesi ihtimalinin parti içinde ayrışma yaratabileceği konuşuluyor.
+- Ocak ayında önemli bakanların değiştirilebileceği ve kabinenin yenilenebileceği iddia ediliyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Ozlem Gurses](https://www.youtube.com/watch?v=7pZzFfZklqg&t=1174s) (⏱️ 19:34-29:50)
-- [Onlar TV](https://www.youtube.com/watch?v=XJEciUisn8o&t=2437s) (⏱️ 40:37-49:53)
-- [Unsal Unlu](https://www.youtube.com/watch?v=EH98r72mDyA&t=1567s) (⏱️ 26:07-28:54)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=kSQfG4KUKzs&t=795s) (⏱️ 13:15-18:09)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=jWoiiqK2CEs&t=2234s) (⏱️ 37:14-47:24)
+- [Onlar TV](https://www.youtube.com/watch?v=Z3S2mgXTtdk&t=2328s) (⏱️ 38:48-47:33)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=Zjn5TgfY8r8&t=1455s) (⏱️ 24:15-28:37)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=zEsxSFvLEeY&t=1890s) (⏱️ 31:30-37:40)
+- [Inan Demirel](https://www.youtube.com/watch?v=iRi58Tqk3f4&t=825s) (⏱️ 13:45-21:15)
 
 ---
 
-## 4. Asgari Ücret Artışı ve Geçim Kaygısı
+## 4. S-400’lerin Endonezya’ya Olası Devri Belirsiz
 
-- Haberlerde, 2027 asgari ücretinin yüzde 30 artışla 36.521 liraya yükseldiği belirtildi.
-- Açlık sınırı 39.508 lira, yoksulluk sınırı ise 128.690 lira olarak aktarıldı.
-- 2027’de ortalama açlık sınırının 47.500 liraya ulaşabileceği tahmini de paylaşıldı.
-- Asgari ücretlinin satın alma gücünün 2026’da yaklaşık yüzde 23 gerilediği belirtildi.
-- İşveren desteğinin yüzde 78 artarak 2.270 liraya yükseltildiği ifade edildi.
-- Bir çalışanın işverene toplam maliyetinin 51.022–53.170 lira arasında olduğu aktarıldı.
-- Ücret artışıyla işsizlik maaşı, sigorta primleri ve borçlanma ödemeleri yükselecek.
-- Vergi gelirleri tartışılırken, benzin ve motorin zamlarının bütçelere etkisi vurgulandı.
-- 17,2 milyon emekliye enflasyon farkına ek, üç aşamalı refah payı planlandığı aktarıldı.
-- Koşulları sağlayanlara 7.215 liraya varan ek ödeme sağlayabilecek planın Meclis’e sunulacağı belirtildi.
+- Reuters’a dayandırılan haberlerde Türkiye’nin S-400 sistemlerini Endonezya’ya gönderebileceği ileri sürüldü.
+- Bazı aktarımlarda naklin başladığı belirtilse de süreç resmen doğrulanmadı.
+- Sistemlerin mevcut konumu ve Rusya’nın olası nakle onayı bilinmiyor.
+- Devrin satış mı yoksa geçici düzenleme mi olduğu belirsizliğini koruyor.
+- Aktarımlarda 2,5 milyar dolarlık sistemler için 1,25 milyarlık satış konuşuluyor.
+- S-400 alımının CAATSA yaptırımlarına ve F-35 programından çıkarılmaya yol açtığı hatırlatıldı.
+- Yaptırımların KAAN savaş uçağına ABD’den motor tedarikini belirsizleştirdiği ifade ediliyor.
+- Olası devir, Türkiye’ye F-35 teslimatının yapılacağını tek başına garanti etmiyor.
+- ABD yönetimiyle Kongre onayı ve Rusya’dan alım yapmama güvencesi gerekebilir.
+- Türkiye’nin ABD ve Avrupa’yla savunma alanında ortak üretim hedeflediği belirtiliyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Unsal Unlu](https://www.youtube.com/watch?v=EH98r72mDyA&t=110s) (⏱️ 01:50-03:58)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=kSQfG4KUKzs&t=388s) (⏱️ 06:28-10:08)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=7pZzFfZklqg&t=1155s) (⏱️ 19:15-19:34)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=6dGT-gbexc4&t=542s) (⏱️ 09:02-10:08)
+- [Unsal Unlu](https://www.youtube.com/watch?v=Dy7m07CXyus&t=2184s) (⏱️ 36:24-36:45)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=Zjn5TgfY8r8&t=1366s) (⏱️ 22:46-24:14)
+- [Murat Yetkin](https://www.youtube.com/watch?v=Ml7tV8mcg_Y&t=398s) (⏱️ 06:38-14:17)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=zEsxSFvLEeY&t=1368s) (⏱️ 22:48-29:13)
 
 ---
 
-## 5. Tayfun Kahraman Kararı Üzerinden Yargı Tartışması
+## 5. Ücret ve Emekli Zamlarında Geçim Kaygısı
 
-- 13. Ağır Ceza Mahkemesi, Tayfun Kahraman’ın yeniden yargılanması talebini reddetti.
-- Ret kararı, Anayasa Mahkemesi’nin ikinci hak ihlali kararına rağmen verildi.
-- Adalet Bakanı Akın Gürlek, mahkemenin tutumunu savundu, yargıya müdahale edemeyeceklerini söyledi.
-- Hukukçular, Anayasa’nın 153. maddesini hatırlatarak kararların tüm devlet organlarını bağladığını belirtti.
-- Hukukçular, Gürlek’in HSK açıklamalarını eleştirerek kurulun konuyu inceleyebileceğini ifade etti.
-- Yayındaki avukat, yeniden yargılamanın beraat anlamına gelmediğini özellikle vurguladı.
-- Kararın yeniden AYM’ye taşınabileceği, olası tazminatın kamu kaynaklarından ödeneceği belirtildi.
-- Can Atalay ve Osman Kavala kararları da hukuk devleti tartışmasında anıldı.
-- Areyar’ın anketinde, Kaya’nın ev hapsiyle tahliyesini yanlış bulanların oranı yüzde 82,4’tü.
-- Erdoğan’ın yolsuzlukla mücadelede parti ayrımı yapılmayacağı açıklaması, tahliye tartışmasıyla birlikte değerlendirildi.
+- 2027 asgari ücretinin yüzde 30 artışla 36.521 liraya çıkarıldığı aktarılıyor.
+- Yeni ücret, açıklanan 39.508 liralık açlık sınırının altında kalıyor.
+- İşverene maliyetin 54 bin liraya yaklaşması, küçük işletmelerde kaygı yaratıyor.
+- SSK ve Bağ-Kur emeklilerinde yüzde 10,5 enflasyon farkı öngörülüyor.
+- Memur ve memur emeklilerinde beklenen enflasyon farkı yüzde 8,5 seviyesinde.
+- Refah payı senaryolarında en düşük aylık 27.292–31.190 lira arasında öngörülüyor.
+- Henüz açıklanmayan ek iyileştirmenin prim gününe ve yaşa göre farklılaştırılabileceği belirtiliyor.
+- En düşük aylığın artırılması Meclis kararı gerektirdiğinden şubata kalabilir.
+- DİSK-AR'a göre 65 yaşını aşan emeklilerin yüzde 70'i asgari ücretin altında alıyor.
+- Temmuzda ara zam ihtimali konuşulurken vergi dilimlerinin güncellenmesi isteniyor.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Inan Demirel](https://www.youtube.com/watch?v=t44q01hn1hY&t=1736s) (⏱️ 28:56-36:28)
-- [Unsal Unlu](https://www.youtube.com/watch?v=EH98r72mDyA&t=954s) (⏱️ 15:54-16:18)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=kSQfG4KUKzs&t=1292s) (⏱️ 21:32-24:47)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=b1MFSbOGQSc&t=23s) (⏱️ 00:23-01:33)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=zEsxSFvLEeY&t=673s) (⏱️ 11:13-22:23)
+- [Cigdem Toker](https://www.youtube.com/watch?v=ulvbEdeu2Js&t=152s) (⏱️ 02:32-03:14)
 
 ---
 
-## 6. S-400 Devrinde Süreç Başladı, Belirsizlikler Sürüyor
+## 6. Gazetecilerin Tahliyesi ve Basın Özgürlüğü Tartışmaları
 
-- Milli Savunma Bakanlığı, S-400’lerin devri için işlemlerin başladığını açıkladı.
-- Rusya’ya iade veya başka ülkeye gönderme seçenekleri aktarılırken, adres açıklanmadı.
-- Erdoğan, S-400’lerin gönderilme takvimini soran gazetecileri Bakan Yaşar Güler’e yönlendirdi.
-- Yaptırımların kaldırılması ve F-35 programına dönüşün Kongre süreçlerine bağlılığı vurgulandı.
-- Türkiye’nin bedelini ödediği altı F-35 uçağının teslim edilip edilmeyeceği belirsizliğini koruyor.
-- ABD’nin CAATSA yaptırımlarının KAAN motorlarını ve F-16 süreçlerini etkilediği belirtildi.
-- İsrail’in F-35 satışına karşı çıktığı, Trump’ın çatışmayı önlemeye çalıştığı aktarıldı.
-- Doğu Akdeniz gerilimleri ve Filistin meselesinin Türkiye-İsrail ilişkilerini etkilediği belirtildi.
-- Ayrı bir gelişmede, Karlov suikastı davasının gerekçeli kararının açıklandığı bildirildi.
-- Kararda, MİT’e sızan FETÖ üyelerinin Karlov bilgilerini örgüte aktardığı belirtildi.
+- Gazeteci Tuğba Tekerek ve beraberindekilerin 101 gün sonra tahliye edildiği aktarıldı.
+- Kaos GL davasında tutuklu dört sanığın serbest bırakıldığı belirtildi.
+- TELE1 Genel Yayın Yönetmeni Merdan Yanardağ’ın da cezaevinden çıktığı bildirildi.
+- Yanardağ, tahliyesinin ardından TELE1’i yeniden kurmak için mücadele edeceklerini söyledi.
+- Türkiye Gazeteciler Sendikası, Taşyapı’nın Şişli’deki projesi önünde dayanışma açıklaması yaptı.
+- Taşyapı sahibi Emrullah Turanlı’nın televizyonda gazetecileri tehdit ettiği iddia edildi.
+- Projenin deprem toplanma alanında yapıldığı ve gazetecilere baskı uygulandığı savunuldu.
+- Şişli Belediye Başkanı Resul Emrah Şahan’ın projeyi mühürlediği, sonrasında tutuklandığı aktarıldı.
+- Gazeteciler, yapı projelerini sorgulamanın görevleri olduğunu, davalarla engellenmemeleri gerektiğini vurguladı.
+- TELE1, Sözcü TV ve Halk TV’nin susturulduğu, T24’ün engellendiği belirtildi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Ozlem Gurses](https://www.youtube.com/watch?v=7pZzFfZklqg&t=962s) (⏱️ 16:02-18:53)
-- [Murat Yetkin](https://www.youtube.com/watch?v=9acOgjQhA1A&t=3s) (⏱️ 00:03-11:31)
-- [Unsal Unlu](https://www.youtube.com/watch?v=EH98r72mDyA&t=2411s) (⏱️ 40:11-41:05)
+- [Cigdem Toker](https://www.youtube.com/watch?v=ulvbEdeu2Js&t=451s) (⏱️ 07:31-11:50)
+- [Unsal Unlu](https://www.youtube.com/watch?v=Dy7m07CXyus&t=4888s) (⏱️ 81:28-82:04)
+- [Onlar TV](https://www.youtube.com/watch?v=Z3S2mgXTtdk&t=2896s) (⏱️ 48:16-54:27)
 
 ---
 
-## 7. Ekonomide Yüksek Faiz ve Belirsizlik
+## 7. CHP’de parti içi ilişkiler gündemde
 
-- CNBC’nin hesaplamasında 2026’da 100 bin lira mevduatta 143 bine ulaştı.
-- Aynı tutar dolarda yaklaşık 120 bin lirada kalırken diğer yatırımlar ayrıştı.
-- Yayında, 2027 bütçesinde faiz ödemelerine yaklaşık dört trilyon lira ayrılacağı belirtildi.
-- Şimşek, vatandaşların altın stokunun değerinin 1,45 trilyondan 520 milyar dolara düştüğünü söyledi.
-- Bazı borsa ve fon kayıpları yayında servet transferi olarak yorumlandı.
-- İstanbul’da Sarıyer ve Beykoz’da konut satışları düşerken Ankara’da Kızılcahamam öne çıktı.
-- Belirsizlik nedeniyle yatırımcıların konut alımını erteleyip mevduata yönelebileceği ifade edildi.
-- Hakan Kara’ya göre üreticiler rekabet, yüksek faiz ve zayıf taleple zorlanıyor.
-- Şimşek, dış sorunlar yaşanmazsa 2027’de iyileşme beklerken dezenflasyonun sürdürüleceğini belirtti.
-- Deniz Zeyrek, ekonomik koşullar nedeniyle Mayıs 2027’de baskın seçim beklemiyor.
+- İsmet İnönü’nün vefatının 53. yılında Anıtkabir’de anma töreni düzenlendi.
+- Törene katılan Özgür Özel’in Kemal Kılıçdaroğlu’yla tokalaşmadan geçtiği aktarıldı.
+- Yorumcular, bu tavrı parti içindeki ayrışmanın bir işareti olarak değerlendirdi.
+- CHP Genel Merkezi’nde 79 belediye başkanının katılımıyla yerel yönetimler çalıştayı düzenleniyor.
+- Ahmet Akın ve Zeydan Karalar’ın katıldığı toplantıya Kılıçdaroğlu’nun da geldiği belirtildi.
+- Nuri Aslan’ın başka bir program nedeniyle çalıştaya katılmayacağı bildirildi.
+- Mansur Yavaş, altı belediye başkanıyla birlikte Özgür Özel’i ziyaret etti.
+- Yavaş, görüşmenin bir nezaket ve “hayırlı olsun” ziyareti olduğunu söyledi.
+- Ziyaret, Özel’in genel başkan seçilmesinden yaklaşık 40-45 gün sonra gerçekleşti.
+- Yavaş, bazı başkanların sağlık ve ailevi nedenlerle katılamadığını açıkladı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Bahar Feyzan](https://www.youtube.com/watch?v=6dGT-gbexc4&t=89s) (⏱️ 01:29-02:49)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=kSQfG4KUKzs&t=1831s) (⏱️ 30:31-31:04)
+- [Murat Yetkin](https://www.youtube.com/watch?v=Ml7tV8mcg_Y&t=308s) (⏱️ 05:08-06:37)
+- [Inan Demirel](https://www.youtube.com/watch?v=iRi58Tqk3f4&t=1s) (⏱️ 00:01-02:11)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=-urjyfJ53EU&t=549s) (⏱️ 09:09-10:59)
 
 ---
 
-## 8. Türkiye’de Fiyatlar ve Rekabet Tartışılıyor
+## 8. Fon İşlemleri ve Kayıplar Gündemde
 
-- Gıdada üreticiyle market arasındaki fiyat farkının maliyetleri aştığı ileri sürülüyor.
-- Tarımsal üretimdeki iyileşmenin tüketici fiyatlarına yeterince yansımadığı da ifade ediliyor.
-- Bilge Yılmaz, enflasyonun gerisindeki kur artışının Türkiye’nin rekabetini zayıflattığını söylüyor.
-- İzmit’te üretilen klimanın Türkiye’de 71, Yunanistan’da 43 bin liraya satıldığı aktarılıyor.
-- Nihat Özdemir, Avrupa’dan ucuz olduğunu belirttiği elektriğe taban fiyat istiyor.
-- Deniz Zeyrek, taban fiyat uygulamasının tüketicilerin elektrik faturalarını artırabileceğini savunuyor.
-- AB’nin “Made in Europe” yaklaşımının Türkiye’nin otomotiv ihracatını riske atabileceği belirtiliyor.
-- İhracatının yüzde 72’sini Avrupa’ya yapan sektör için diplomasi çalışmaları öneriliyor.
-- TOBB ziyaretlerinin toplam maliyetinin 100-300 milyon liraya ulaşabileceği öne sürülüyor.
-- TOBB seçimlerinin 23 Ocak’a alındığı ve ziyaretleri odaların finanse ettiği aktarılıyor.
+- Fatma Betül Sayan Kaya ve İlyas Kaya'nın TMV'de payı olduğu iddia edildi.
+- Çiftin 315 milyon liralık payını satmadan Tera Yatırım'a aktardığı iddia edildi.
+- İşlemin 16 Eylül 2026'da, fonun ödeme güçlüğünden beş gün önce gerçekleştiği belirtildi.
+- Paranın geri alınıp alınmadığı konusunda herhangi bir açıklama yapılmadığı aktarıldı.
+- Zeybekçi, şirketlerinin TP2 fonunda 260 milyon lira kaybettiğini daha önce açıklamıştı.
+- Zeybekçi, dört milyonun ödendiğini, kalanını hukuki yollarla almaya çalışacaklarını söyledi.
+- Yapımcı Onur Güvenatam'ın fon soruşturmasında mal varlığına tedbir konulduğu belirtildi.
+- Tedbirin kaldırılması için TMSF'ye 22 milyon 107 bin lira yatırdığı aktarıldı.
+- TRT'nin Taşacak Bu Deniz dizisindeki madencilik sahnesinin Karadeniz'de tepki çektiği aktarıldı.
+- Madenciliği kalkınma aracı gösteren sahneyi Güvenatam'ın senaryoya eklettiği iddia edildi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Bahar Feyzan](https://www.youtube.com/watch?v=6dGT-gbexc4&t=312s) (⏱️ 05:12-09:01)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=kSQfG4KUKzs&t=2483s) (⏱️ 41:23-44:29)
+- [Onlar TV](https://www.youtube.com/watch?v=Z3S2mgXTtdk&t=1090s) (⏱️ 18:10-20:12)
+- [Inan Demirel](https://www.youtube.com/watch?v=iRi58Tqk3f4&t=1512s) (⏱️ 25:12-29:00)
+- [Cigdem Toker](https://www.youtube.com/watch?v=ulvbEdeu2Js&t=207s) (⏱️ 03:27-05:08)
 
 ---
 
-## 9. Anketlerde Ekonomi ve Fon Krizi Öne Çıkıyor
+## 9. İmamoğlu’nun Davaları ve Diploma Tartışması
 
-- ASAL araştırmasında ekonomi, yüzde 61,4 ile Türkiye’nin en önemli sorunu.
-- Adalet, hukuk ve işsizlik de ülkenin önemli sorunları arasında gösteriliyor.
-- Ekonomik sorunlarda fon krizi, yüzde 26,5’le araştırmada ilk sırada gösteriliyor.
-- Enflasyon yüzde 22,2, gıda fiyatlarındaki artış yüzde 13 düzeyinde belirtiliyor.
-- Kira ve konut fiyatları yüzde 6,8, faturalar yüzde 5,5 oranında belirtiliyor.
-- Aralık 2026 anketinde AK Parti yüzde 27,4, Yeni Parti yüzde 23,2.
-- Kararsızlar dağıtıldığında İYİ Parti yüzde 8’lerde; sonuçlar seçim döneminde değişebilir.
-- Yeni Parti, fon krizine karşı acil eylem planı hazırlıyor.
-- Planın 25 Aralık’ta İstanbul’da açıklanması, ekonomik daralmayı önlemesi hedefleniyor.
-- Özcan, karşılıksız çeklerde yaklaşık yüzde 40 artış, şirket kapanmalarında rekor bildiriyor.
+- Tutuklu İBB Başkanı Ekrem İmamoğlu’nun Silivri’de aynı gün iki duruşmaya katıldığı aktarıldı.
+- Diploması iptal edilen İmamoğlu’nun resmî belgede sahtecilik iddiasıyla yargılanması sürüyor.
+- Bedelli askerlik gündeme gelince İmamoğlu’nun askerlik işlemlerinin iptalini önerdiği aktarıldı.
+- Brüksel’deki üniversiteden aldığı diplomanın geçersiz sayılması için girişimler bulunduğu belirtildi.
+- Savcılığın Belçika’dan alınan diplomaya ilişkin sorular gönderdiği de aktarıldı.
+- İmamoğlu hakkında 377 yıl 6 aya kadar hapis cezası istendiği belirtildi.
+- İmamoğlu’nun siyasi yasak davaları da diğer yargılamalarıyla birlikte sürüyor.
+- Adalet Bakanı Akın Gürlek Denizli’de diploma tartışmasını “terane” olarak niteledi.
+- İmamoğlu’nun duruşmada Gürlek’in kendisine yönelik açıklamalarına yanıt verdiği aktarıldı.
+- Yetkin, Erdoğan ve Gürlek’in İmamoğlu’na Avrupa desteği iddialarını gündeme getirdiğini aktardı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Bahar Feyzan](https://www.youtube.com/watch?v=6dGT-gbexc4) (⏱️ 00:00-00:43)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=kSQfG4KUKzs&t=1137s) (⏱️ 18:57-20:10)
+- [Murat Yetkin](https://www.youtube.com/watch?v=Ml7tV8mcg_Y&t=1s) (⏱️ 00:01-05:07)
+- [Cigdem Toker](https://www.youtube.com/watch?v=ulvbEdeu2Js&t=719s) (⏱️ 11:59-12:30)
 
 ---
 
-## 10. Barış ve Basın Özgürlüğü Tartışmaları
+## 10. KAAN’ın Uçuşu Ortak Gurur Olarak Değerlendirildi
 
-- Süreci izleme komisyonuna üye verilmemesi tartışılırken barış ve demokratikleşme vurgulandı.
-- Ayşegül Doğan, barış ile demokrasinin birbirinden ayrılamayacağını ifade etti.
-- KCK yöneticisi Bese Hozat, mevcut iktidar tavrıyla sürecin ilerlemeyeceğini savundu.
-- Kemal Kılıçdaroğlu’nun Diyarbakır ziyaretinin bazı haberlerde coşkuyla karşılandığı belirtildi.
-- Canlı yayında konuşan bir taksici ise Kılıçdaroğlu’nun Diyarbakır ziyaretini eleştirdi.
-- Gazeteciler, Taş Yapı sahibi Emrullah Turanlı’nın sözlerini Şişli’de protesto etti.
-- Gazetecilere yönelik baskıların sürdüğü belirtilirken televizyon yayınlarına engellemeler gündeme getirildi.
-- Halk TV, Sözcü TV ve Tele1’in yayınlarının engellenmesi veya kapatılması tartışıldı.
-- Medya kuruluşlarının kapanmasının bilgiye erişimi sınırladığı ve çalışanları işsiz bıraktığı savunuldu.
-- Koza TV ve bağımsız gazetecilerin haberlerin ulaştırılmasındaki önemine dikkat çekildi.
+- KAAN’ın havalanması, Türkiye’nin savunma sanayisi açısından önemli başarı olarak değerlendirildi.
+- Başarının farklı siyasi görüşlerden insanlar için ortak gurur oluşturabileceği vurgulandı.
+- Bu gelişmenin siyasi tartışmalara çekilmesi, sunucu Ünsal Ünlü tarafından eleştirildi.
+- KAAN görüntülerinin ve TUSAŞ mühendislerinin kutlamalarının siyasi tartışmalarda kullanıldığı belirtildi.
+- CAATSA yaptırımlarının uçağın motor tedarikini etkilediği de yayında hatırlatıldı.
+- Ortak gururun yanında gündelik ekonomik sorunların da tartışılması gerektiği vurgulandı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Unsal Unlu](https://www.youtube.com/watch?v=EH98r72mDyA&t=1113s) (⏱️ 18:33-18:46)
-- [Inan Demirel](https://www.youtube.com/watch?v=t44q01hn1hY&t=321s) (⏱️ 05:21-05:35)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=Zjn5TgfY8r8&t=558s) (⏱️ 09:18-22:45)
+- [Unsal Unlu](https://www.youtube.com/watch?v=Dy7m07CXyus&t=980s) (⏱️ 16:20-16:43)
 
 ---
 
