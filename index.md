@@ -1,130 +1,67 @@
 # Bugün Ne Oldu?
 
-*26 December 2026 tarihli günlük haber raporu - 6 haber birleştirildi*
+*27 December 2026 tarihli günlük haber raporu - 3 haber birleştirildi*
 
-## 1. Fon Soruşturmasında Tahliyeler ve Ayrıcalık İddiaları
+## 1. Fon Soruşturmasındaki Tahliyeler Tartışma Yarattı
 
-- Fon soruşturmasında eski kamu görevlileri ve finans yöneticileri adli kontrolle tahliye edildi.
-- Furkan Kamacı'nın tasfiye sırasında 8 milyon 58 bin lira çektiği iddia edildi.
-- Elif İnci Ünsalan, fonlardan kazanç sağladığı iddialarını reddederek zararını açıkladı.
-- Borsadaki olağandışı yükseliş iddiaları, denetleyici kurumların müdahalelerini yeniden tartışmaya açtı.
-- Erdemir Vakfı'nın fonları değer kaybetti; okul birliklerinin yatırımları olduğu öne sürüldü.
-- Bus Portföy'ün borcunu ödeyememesi, derecelendirme ilişkileri hakkındaki çıkar çatışması tartışmalarını artırdı.
-- Merdan Yanardağ ve Tuğba Tekerek'in tahliyesiyle medya üzerindeki baskılar tartışıldı.
-- Tayfun Kahraman hakkındaki hak ihlali kararının uygulanması gerektiği savunuldu.
-- Hacıosmanoğlu, gözaltındaki yöneticinin serbest bırakılmasının istifaya bağlandığı iddiasına tepki gösterdi.
-- Paribu, cüzdanlarından çıkarılan 13,6 milyon dolarlık varlığın kullanıcılara yansıtılmayacağını açıkladı.
+- Fon soruşturmasında Ertan Aydın, Yunus Arıncı ve Mustafa Aksu tahliye edildi.
+- Aydın ve Arıncı için ev hapsi uygulanacağı bilgisi paylaşıldı.
+- Tera Portföy Genel Müdürü Alper Öztürk de adli kontrolle salıverildi.
+- Şüpheliler hakkındaki suçlamalar arasında manipülasyon, dolandırıcılık ve rüşvet bulunuyor.
+- Yorumcular, tahliyelerin hukuki gerekçelerini sorgulayarak yargıda çifte standart eleştirileri yöneltti.
+- Erdoğan’ın soruşturmanın yıl sonuna kadar tamamlanmasını istediği haberlerde öne sürüldü.
+- Sezin Öney, tahliyelerin soruşturmanın kapsamının daralacağına işaret ettiğini savundu.
+- Ümit Özlale, Kaya çiftinin 315 milyon liralık fon aktarımı yaptığını iddia etti.
+- Fon mağdurlarının İzmir’de Erdoğan’a ulaşma çabalarının engellerle karşılaştığı da aktarıldı.
+- Zeyrek, kayıplar ve soruşturma nedeniyle 458 binden fazla yatırımcının çekildiğini belirtti.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Hilal Koylu](https://www.youtube.com/watch?v=EI9T28KvkaM&t=200s) (⏱️ 03:20-10:45)
-- [Serdar Akinan](https://www.youtube.com/watch?v=Y1Xauknv7D4&t=3s) (⏱️ 00:03-15:18)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=TBQondtJdFM&t=8s) (⏱️ 00:08-07:40)
-- [Inan Demirel](https://www.youtube.com/watch?v=6cwr2EbS1uI&t=266s) (⏱️ 04:26-06:59)
-- [Rusen Cakir](https://www.youtube.com/watch?v=IPfAluVN9TI&t=1824s) (⏱️ 30:24-30:53)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=sBB9EbHU8KA) (⏱️ 00:00-03:53)
+- [Hilal Koylu](https://www.youtube.com/watch?v=AxtSM7x5Shg&t=341s) (⏱️ 05:41-10:25)
+- [Rusen Cakir](https://www.youtube.com/watch?v=bbi5MkXz2Iw&t=4s) (⏱️ 00:04-12:12)
+- [Murat Yetkin](https://www.youtube.com/watch?v=jPTCmyMAreU&t=3s) (⏱️ 00:03-13:23)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=VCSo54E_Hb4&t=455s) (⏱️ 07:35-08:47)
+- [Serdar Akinan](https://www.youtube.com/watch?v=AbqBTWoM-0Y) (⏱️ 00:00-02:35)
 
 ---
 
-## 2. Siyasette Mutabakat Arayışı ve Muhalefetin Konumu
+## 2. Siyasette Liderlik ve Seçim Dengeleri Tartışılıyor
 
-- Erdoğan, muhalefetle ilişkilerde “mutabakat içinde rekabet” yaklaşımının benimsenmesi gerektiğini söyledi.
-- Siyaset bilimci Seren Servin Korkmaz, yaklaşımın muhalefeti iktidarın sınırlarına hapsettiğini savundu.
-- Yorumcular, yeni anayasa ve olası ittifakları siyasi yeniden yapılanmayla ilişkilendirdi.
-- Terörsüz Türkiye sürecinde beklenen hukuki ve siyasi adımların geciktiği belirtildi.
-- İmamoğlu ve Baluken, barış sürecinin topluma anlatılmasının önemini ayrıca vurguladı.
-- Muhalefette adaylık anlaşmazlıkları sürerken, tartışılan ittifakların kesinleşmiş anlaşmalar olmadığı vurgulandı.
-- Mansur Yavaş'ın parti değiştirme iddialarını reddederek bağımsız kalacağını söylediği aktarıldı.
-- Cemil Tugay'ın AK Parti'ye geçtiği aktarıldı; Özgür Özel'in tepkisi paylaşıldı.
-- Yeni Parti, fon krizinin ekonomik maliyetinin 270 milyar doları aştığını savundu.
-- Aktarılan ankette AK Parti'nin gerilerken çekirdek seçmen desteğini koruduğu belirtildi.
+- Kılıçdaroğlu, CHP'nin toparlandığını savunurken Öney, liderlik değişimini zor gördüğünü belirtti.
+- Programda, İmamoğlu'na yüzlerce yıl hapis istendiği, siyasi etkisinin sürdüğü belirtildi.
+- Öney, DEM Parti'de liderliğin İmralı'da toplandığını, Demirtaş'ın imkânlarının sınırlandığını söyledi.
+- Ankara'da olası mutabakat hükümeti tartışılırken Öney, kontrollü muhalefetin yaygınlaştığını savundu.
+- Erdoğan, İzmir'deki yatırımları anlattı; Zeyrek, hizmetlerin siyasi hesaplarla geciktirildiğini savundu.
+- Erdoğan'ın İzmir mitingine ilişkin açıkladığı katılım sayısına Özel'den itiraz geldi.
+- Zeyrek, milli savaş uçağı KAAN'ın siyasi propaganda amacıyla kullanılmasını eleştirdi.
+- Yavaş, parti değiştirmeyeceğini söyledi; Zeyrek, cumhurbaşkanı adayı olacağını öngördü.
+- Bahçeli, 2027'nin Türk Barış Yılı olmasını ve Kudüs Paktı kurulmasını önerdi.
+- Erdoğan, 2027'de enflasyonun düşüşünün hızlanacağını söyledi; Zeyrek, ekonomik dayanıklılık değerlendirmesine katılmadı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Rusen Cakir](https://www.youtube.com/watch?v=Dk2Zl0EKDB4) (⏱️ 00:00-28:24)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=QtaDDAvwvvo&t=703s) (⏱️ 11:43-16:24)
-- [Hilal Koylu](https://www.youtube.com/watch?v=EI9T28KvkaM&t=1376s) (⏱️ 22:56-27:20)
+- [Hilal Koylu](https://www.youtube.com/watch?v=AxtSM7x5Shg&t=651s) (⏱️ 10:51-15:41)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=VCSo54E_Hb4&t=952s) (⏱️ 15:52-19:57)
 
 ---
 
-## 3. Ekonomik Sıkıntılar ve Yaşam Koşulları Tartışılıyor
+## 3. Küba’ya Yönelik ABD Baskısı Tartışılıyor
 
-- Cezaevlerinde yaklaşık 200 bin kişilik kapasiteye karşılık 436 bin kişi bulunduğu belirtiliyor.
-- Cezaevlerinde haşere görüldüğü, Silivri'de bazı mahkûmların yerde uyuduğu aktarılıyor.
-- Enflasyonun 28.075 liralık asgari ücrette yıllık iki maaşlık kayıp yarattığı hesaplanıyor.
-- İşsizlerin 12,8 milyona, sosyal yardım alan hanelerin dört milyona ulaştığı belirtiliyor.
-- Borçların 7,1 trilyon liraya, icra ve iflas dosyalarının 26,4 milyona ulaştığı aktarılıyor.
-- Bir bankanın tahsil edilemeyen alacaklarını devretme teklifinin reddedildiği öne sürülüyor.
-- Türkşeker'de Sayıştay raporuna dayandırılan 605 tonluk şeker kaybı iddiası gündeme getiriliyor.
-- Şeker fabrikalarının özelleştirilmesi, üreticilerin satış sorunları ve kota değişiklikleri tartışılıyor.
-- Kılıçdaroğlu, Adana'daki çalıştayda çocuk yoksulluğuna ve öğrencilerin beslenme sorunlarına değindi.
-- Çocukların aç kalmamasını isteyen Kılıçdaroğlu'nun beslenmeye ilişkin sözleri yayında eleştirildi.
-
-**Bu haberi kapsayan muhabirler:**
-
-- [Inan Demirel](https://www.youtube.com/watch?v=6cwr2EbS1uI) (⏱️ 00:00-04:23)
-- [Serdar Akinan](https://www.youtube.com/watch?v=Y1Xauknv7D4&t=1513s) (⏱️ 25:13-34:12)
-- [Hilal Koylu](https://www.youtube.com/watch?v=EI9T28KvkaM&t=1656s) (⏱️ 27:36-29:50)
-
----
-
-## 4. Yapay Zekânın Risklerine Karşı Hazırlık Çağrısı
-
-- Avrupa Merkez Bankası, yapay zekâ destekli saldırıların temel hizmetleri aksatabileceğini belirtti.
-- Yetkililer, vatandaşlara üç günlük temel ihtiyaç malzemeleri ve nakit bulundurmalarını önerdi.
-- Olası kesintilerde internet, enerji, kart ödemeleri ve para transferleri aksayabilir.
-- Uzmanlar, bankaların kendi sistemlerini ve hizmet aldıkları şirketleri korumasını istedi.
-- Yapay zekâyla üretilen sahte görüntüler, sosyal medyada aşk dolandırıcılığında kullanılıyor.
-- Evlilik vaadiyle kandırılan 68 yaşındaki erkek, yaklaşık 500 bin lira gönderdi.
-- İzleyicilere çevrimiçi tanışmalardaki para taleplerine karşı dikkatli olmaları çağrısı yapıldı.
-- Sahte görüntüleri ayırt etmekte dijital okuryazarlık ve platform uyarıları önem taşıyor.
-- Teknoloji sahipliği tartışılırken yapay zekânın çalışma, eğitim ve sanata etkileri değerlendirildi.
-- Toprak ve gıdanın önemi vurgulanarak toplumun teknolojik dönüşüme hazırlanması gerektiği belirtildi.
+- Küba açıklarında ABD savaş gemisinin görüntülendiği iddiası haberde gündeme getirildi.
+- Küba üzerindeki hava trafiği de olası müdahale tartışmaları kapsamında aktarıldı.
+- ABD’nin petrol ablukası ve ekonomik yaptırımlarının Küba’daki krizi ağırlaştırdığı belirtildi.
+- Küba Devlet Başkanı Miguel Díaz-Canel, olası saldırıya karşı hazırlıklı olduklarını söyledi.
+- ABD’nin askeri müdahalesi ve Küba liderliğinin Türkiye’ye gönderilmesi iddiaları tartışıldı.
+- Sezin Öney, ABD’nin Venezuela benzeri bir senaryoyu Küba’da isteyebileceğini değerlendirdi.
+- Öney, askeri risklerin ABD’yi daha temkinli davranmaya yöneltebileceğini de söyledi.
+- Olası müdahalenin Trump’a güç gösterisi, Rubio’ya siyasi kazanım sağlayabileceği değerlendirildi.
+- Ayrı haberde, Birleşik Arap Emirlikleri’nde gerçekleştirilen bir tatbikatın görüntüleri paylaşıldı.
+- Tatbikatta koruma ekiplerinin önemli bir kişiyi helikopterle tahliye etmesi canlandırıldı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=a4jfJJqRhMU&t=2649s) (⏱️ 44:09-46:41)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=TBQondtJdFM&t=461s) (⏱️ 07:41-16:02)
-
----
-
-## 5. Bilal Erdoğan’ın Moskova Ziyareti Tartışılıyor
-
-- Bilal Erdoğan, Moskova’da Rusya Devlet Başkanı Vladimir Putin’le görüştü.
-- Görüşmeye ilişkin resmi açıklama yapılmazken Anadolu Ajansı geleneksel sporların görüşüldüğünü bildirdi.
-- Erdoğan’ın Rusya Spor Bakanı ve Olimpiyat Komitesi Başkanıyla görüştüğü aktarıldı.
-- Ziyaretin, 2027’de Rusya’da düzenlenmesi planlanan Etnospor Kültür Festivali’yle bağlantılı olduğu belirtildi.
-- Bilal Erdoğan’ın 2026 boyunca 19 ülkeyi ziyaret ettiği ifade edildi.
-- Ziyaretin dış politika ve AK Parti’deki güç dengelerine etkileri tartışılıyor.
-- Endonezya Savunma Bakanlığı, Türkiye’den S-400 alınacağı yönündeki haberleri yalanladı.
-- Görüşmenin S-400’lerle bağlantılı olabileceği yorumları, doğrulanmış bir bilgi olarak sunulmadı.
-- Konuşmacılar, KAAN’ın tamamlanmadığını, motor ve fırlatma koltuğunda dışa bağımlılığın sürdüğünü belirtti.
-- Konuşmacılar, 2028 teslimat hedefini gerçekçi bulmazken Endonezya satışında imza bulunmadığını söyledi.
-
-**Bu haberi kapsayan muhabirler:**
-
-- [Serdar Akinan](https://www.youtube.com/watch?v=Y1Xauknv7D4&t=2824s) (⏱️ 47:04-49:29)
-- [Hilal Koylu](https://www.youtube.com/watch?v=s_gYFa47spQ) (⏱️ 00:00-06:38)
-
----
-
-## 6. Dijital Mecralarda Güvenlik ve Manipülasyon Kaygıları
-
-- Bir konuşmacı, Ekrem Bey hakkındaki televizyon kesitine gelen yorumları anlattı.
-- Yaklaşık 20 farklı hesabın benzer ifadelerle hakaret ettiğini öne sürdü.
-- Yorumların koordineli kampanya olabileceği iddiası, aktarılan konuşmada bağımsız biçimde doğrulanmadı.
-- Ayrı bir olayda, İBB'nin bazı dijital ekranlarında izinsiz mesajlar yayımlandı.
-- Ekranları yöneten reklam yazılımına uzaktan yetkisiz erişim sağlandığı belirtildi.
-- Saldırganların ekranlara fiziksel müdahalede bulunmadığı, erişimin uzaktan gerçekleştiği ifade edildi.
-- Olay, yönetici hesaplarının güvenliği ve erişim yetkilerine ilişkin kaygıları artırdı.
-- Uzaktan bağlantılar ve yazılımdaki olası güvenlik açıkları da gündeme geldi.
-- Trafik ışıkları, toplu taşıma ekranları ve kameraların bağlantılı çalıştığı hatırlatıldı.
-- Akıllı şehir altyapılarının güvenliğinin kamu güvenliği açısından da önemi vurgulandı.
-
-**Bu haberi kapsayan muhabirler:**
-
-- [Inan Demirel](https://www.youtube.com/watch?v=6cwr2EbS1uI&t=650s) (⏱️ 10:50-11:50)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=TBQondtJdFM&t=977s) (⏱️ 16:17-20:10)
+- [Hilal Koylu](https://www.youtube.com/watch?v=AxtSM7x5Shg&t=2106s) (⏱️ 35:06-38:48)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=VCSo54E_Hb4&t=2168s) (⏱️ 36:08-37:38)
 
 ---
 
