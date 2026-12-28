@@ -30,6 +30,9 @@ var FetchSubtitlesCmd = &cobra.Command{
 			log.Fatalf("Failed to create subtitles directory: %v", err)
 		}
 		var wg sync.WaitGroup
+		// Each yt-dlp is a ~100 MB Python process; one per video at once ran
+		// arch (16 GB) out of memory and hung it on 2026-12-28.
+		sem := make(chan struct{}, 4)
 		for _, file := range files {
 			if file.IsDir() || !strings.HasSuffix(file.Name(), ".json") {
 				continue
@@ -37,6 +40,8 @@ var FetchSubtitlesCmd = &cobra.Command{
 			wg.Add(1)
 			go func(filename string) {
 				defer wg.Done()
+				sem <- struct{}{}
+				defer func() { <-sem }()
 				data, err := os.ReadFile(filepath.Join("videos", filename))
 				if err != nil {
 					log.Printf("Failed to read %s: %v", filename, err)
