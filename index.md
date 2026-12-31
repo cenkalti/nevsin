@@ -1,225 +1,172 @@
 # Bugün Ne Oldu?
 
-*30 December 2026 tarihli günlük haber raporu - 10 haber birleştirildi*
+*31 December 2026 tarihli günlük haber raporu - 8 haber birleştirildi*
 
-## 1. Fon Soruşturmasında İzin Kararı ve Tahliyeler
+## 1. Fon Krizinde Tahliyeler ve Ödeme Belirsizliği
 
-- Danıştay, Kavcıoğlu ve dört BDDK yöneticisinin soruşturma iznine itirazını reddetti.
-- Karar tutuklama anlamına gelmiyor; Kavcıoğlu’nun ifade verip vermediği henüz açıklanmadı.
-- Mustafa Alper Taş dahil dört kişi daha tahliye edildi.
-- İsmail Saymaz’a göre tahliyeler 15’i aştı; henüz iddianame hazırlanmadığı bildirildi.
-- İfadelerde fonlara kaynak aktarılması ve şirket satışlarında baskı iddiaları bulunuyor.
-- Kavcıoğlu iddiaları reddetti; Savcı Sayan ifade gecikmesini ve tahliyeleri sorguladı.
-- Heyet, kriz öncesi fon çıkışlarının 401 milyar liraya ulaştığını belirtti.
-- Yeni Parti raporunda ödenmeyen anaparanın 540 milyar lira olduğu belirtildi.
-- Fon haberlerine erişim engelleri bildirilirken, denetimlerin gecikmesi de eleştirildi.
-- Optimar anketinde, katılımcıların yüzde 67’si sorumluların cezalandırılacağına inanmadığını belirtti.
+- Fon krizi ve borsa manipülasyonu iddiaları finans sistemine güveni sarstı.
+- Ünsal Ünlü, olaydan etkilenen kişi sayısının 455 bin olduğunu aktardı.
+- Ünlü, Bakanlığın Meclis'te 679 kişi ve 140 tutuklu açıkladığını belirtti.
+- Son dört tahliyeyle soruşturma kapsamında serbest bırakılanların sayısının 15'e yükseldiği aktarıldı.
+- Zeyrek, toplam ödemenin yaklaşık 199,5 milyar liraya ulaştığının bildirildiğini aktardı.
+- Bir mağdur, parasını alamadığı için 35 çalışanını işten çıkardığını söyledi.
+- Özdağ, esnafın giderlerini karşılayamadığını ve ekonomik daralmanın ağırlaştığını ileri sürdü.
+- Denetim eksikliği iddiaları ve tahliyeler, soruşturmanın şeffaflığına yönelik eleştirileri artırdı.
+- Dervişoğlu, yaklaşık 20 milyar doların iktidara yakın kişilere dağıtıldığını iddia etti.
+- Değerlendirmelerde siyasi sonuçların sınırlı kaldığı, krizin seçimleri etkileyebileceği ifade edildi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Bahar Feyzan](https://www.youtube.com/watch?v=9BgzN2OQ8S8) (⏱️ 00:00-21:09)
-- [Serdar Akinan](https://www.youtube.com/watch?v=Kkz3a39GTaE&t=87s) (⏱️ 01:27-23:48)
-- [Rusen Cakir](https://www.youtube.com/watch?v=ofzvQx5c9Po&t=48s) (⏱️ 00:48-01:32)
-- [Murat Yetkin](https://www.youtube.com/watch?v=n4k-U9_EDtk&t=219s) (⏱️ 03:39-05:03)
-- [Inan Demirel](https://www.youtube.com/watch?v=uWExwGhUz9g&t=2475s) (⏱️ 41:15-45:08)
-- [Cigdem Toker](https://www.youtube.com/watch?v=vEmxNeHag9M&t=326s) (⏱️ 05:26-08:57)
-- [Ozlem Gurses](https://www.youtube.com/watch?v=FlwAX-gkPXA&t=315s) (⏱️ 05:15-05:49)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=fcZPsSx-oCM&t=789s) (⏱️ 13:09-14:54)
-- [Unsal Unlu](https://www.youtube.com/watch?v=qKm8MLh9UWs&t=1439s) (⏱️ 23:59-24:35)
+- [Rusen Cakir](https://www.youtube.com/watch?v=DzyGErJfuIo&t=34s) (⏱️ 00:34-09:28)
+- [Serdar Akinan](https://www.youtube.com/watch?v=uZM1n6QsWbA&t=2197s) (⏱️ 36:37-42:33)
+- [Unsal Unlu](https://www.youtube.com/watch?v=GrQEMNjzyTI&t=1040s) (⏱️ 17:20-21:20)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=arSmJRvsQmk) (⏱️ 00:00-08:54)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=WrVYQVtdwa8&t=313s) (⏱️ 05:13-06:15)
+- [Murat Yetkin](https://www.youtube.com/watch?v=6f5qk8Vp1pE&t=176s) (⏱️ 02:56-04:50)
 
 ---
 
-## 2. Siyasette Yargı Süreçleri ve Kayyım Tartışmaları
+## 2. 2026'nın Gündemi ve 2027'ye Dair Beklentiler
 
-- Yayınlarda, muhalefete yönelik yargı süreçleri ve medya baskısı eleştirildi.
-- Fethi Yıldız, kayyımın görev süresi uzatılan Ahmet Özer’in iadesini istedi.
-- Gürlek, şirket yönetimini sahibinde bırakan denetim kayyımı modelini gündeme getirdi.
-- Gürlek, İmamoğlu’nun Belçika’daki üniversitesine başka bir tutuklunun başvurduğunu da açıkladı.
-- Özgür Özel, kapsamını açıklamadan uzlaşmaya dayalı bir af düzenlemesi önerdi.
-- Özel, tahliye edilen Tunç Soyer’i ziyaret ederek suçlamaların çürütüleceğini savundu.
-- Deniz Zeyrek, İmamoğlu aday olamazsa Mansur Yavaş’ın adaylığının gündeme gelebileceğini değerlendirdi.
-- Soykan, Tekin’in hisselerden 7,8 milyon lira kazandığını belirten raporu aktardı.
-- Gürlek, fon dolandırıcılığına karşı cezaların artırılacağını, erken uyarı sistemi kurulacağını açıkladı.
-- Gürlek, sosyal medya hesaplarında kimlik numarasıyla doğrulama üzerinde çalışıldığını söyledi.
+- Zeyrek, 2026 gündeminde enflasyon, ücretler ve fon krizini öne çıkardı.
+- CHP’de butlan tartışması, belediye davaları ve uygulanmayan yargı kararları konuşuldu.
+- Yetkin, okul saldırıları ve çocukların çetelere katılmasının yarattığı kaygıları vurguladı.
+- Feyzan, 2027’de dış ticaret ve bütçe açıklarıyla işsizliğin artabileceğini belirtti.
+- Altaylı’nın programındaki 2027 öngörüleri, bilimsel dayanağı olmayan astrolojik yorumlara dayanıyordu.
+- Konuklar, ilkbaharda sınırlı ekonomik rahatlama ve sonbaharda erken seçim öngördü.
+- Gıda fiyatları ve tahıl tedarikinde aksama ihtimali de tahminler arasındaydı.
+- Deprem, salgın ve dijital sistem krizleri de astrolojik tahminlerde anıldı.
+- Yapay zekânın istihdam, telif hakları ve hukuki sorumluluğa etkileri tartışıldı.
+- Zeyrek, İran savaşının enerjiye etkilerini ve Gazze’deki insani krizi değerlendirdi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Serdar Akinan](https://www.youtube.com/watch?v=Kkz3a39GTaE&t=1434s) (⏱️ 23:54-34:38)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=dBrpH4yNbzE&t=1198s) (⏱️ 19:58-35:18)
-- [Rusen Cakir](https://www.youtube.com/watch?v=ofzvQx5c9Po&t=94s) (⏱️ 01:34-03:43)
-- [Onlar TV](https://www.youtube.com/watch?v=cl2E1qSb3uw&t=2617s) (⏱️ 43:37-47:35)
-- [Inan Demirel](https://www.youtube.com/watch?v=uWExwGhUz9g&t=4s) (⏱️ 00:04-05:38)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=fcZPsSx-oCM&t=661s) (⏱️ 11:01-12:06)
-- [Murat Yetkin](https://www.youtube.com/watch?v=n4k-U9_EDtk&t=157s) (⏱️ 02:37-03:38)
-- [Cigdem Toker](https://www.youtube.com/watch?v=vEmxNeHag9M&t=592s) (⏱️ 09:52-13:06)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=WrVYQVtdwa8&t=2036s) (⏱️ 33:56-36:25)
+- [Bahar Feyzan](https://www.youtube.com/watch?v=arSmJRvsQmk&t=365s) (⏱️ 06:05-06:37)
+- [Fatih Altayli](https://www.youtube.com/watch?v=zauxGZZEWwk&t=299s) (⏱️ 04:59-06:43)
+- [Murat Yetkin](https://www.youtube.com/watch?v=6f5qk8Vp1pE&t=93s) (⏱️ 01:33-02:55)
 
 ---
 
-## 3. ABD’nin Küba’ya Saldırısına Tepkiler ve Tartışmalar
+## 3. CHP’de Yargı Tartışmaları ve Seçim Gündemi
 
-- Haberlerde, ABD’nin Küba’ya saldırısı ve Trump’ın özgürlük söylemi aktarılıyor.
-- New York Times, saldırıyı Kongre onayından yoksun ve hukuksuz buluyor.
-- Çin ve Rusya’nın desteği aktarılırken, BM’nin olağanüstü toplanacağı belirtiliyor.
-- Yorumcular, müdahalenin Tayvan ve Ukrayna üzerinde olası etkilerini tartışıyor.
-- Ambargonun etkilediği Küba’da elektrik kesintileri ve sağlık hizmetlerindeki gerileme vurgulanıyor.
-- Yorumcular, ekonomik kriz nedeniyle işgalsiz yönetim değişikliğini olası görüyor.
-- Türkiye’nin açıklaması, geç kalması ve yeterince açık olmamasıyla eleştiriliyor.
-- Büyükelçiliğin, enerji gemilerindeki Türk çalışanlarla temasını sürdürdüğü, ciddi risk görmediği aktarılıyor.
-- Paris, Milano ve Sevilla’da saldırıya karşı protestolar düzenlendiği bildiriliyor.
-- Programlarda, Küba’nın bağımsızlığı ve halkın direnişi için dayanışma çağrıları yapılıyor.
+- CHP’nin 2023 kurultayına ilişkin iptal kararı, “mutlak butlan” tartışmalarıyla aktarıldı.
+- Partiye yönelik polis müdahaleleri, yorumcular tarafından demokrasi açısından kaygı verici bulundu.
+- CHP’nin Diyarbakır, Mardin ve Adana ziyaretleriyle siyasi görünürlüğünü artırmayı hedeflediği değerlendirildi.
+- Salıcı kurultay adaylığını açıklarken, Kılıçdaroğlu adaylığını delegelerin talebine bağladığını söyledi.
+- Aksakal, olası cumhurbaşkanlığı seçiminde Kılıçdaroğlu’nun Erdoğan’ı destekleyebileceğini kişisel izlenimlerine dayanarak savundu.
+- Ahmet Özer’in görevine döndürülmemesi, hükmün kesinleşmediği gerekçesiyle MHP’den de eleştirildi.
+- Özel’in cezaevindeki Tunç Soyer’i ziyareti, parti içi ilişkilerde yumuşama olarak değerlendirildi.
+- Özel, cezaevlerindeki yoğunluk nedeniyle toplumsal uzlaşıyla kapsamlı af hazırlanmasını istedi.
+- Özel, cezaevlerindeki tutuklu ve hükümlü sayısının 465 bine ulaştığını söyledi.
+- Özel, mevcut iktidardan af beklemediklerini belirterek 2027’de seçim yapılmasını istedi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Ozlem Gurses](https://www.youtube.com/watch?v=2cMqYV3cqvA&t=65s) (⏱️ 01:05-27:35)
-- [Onlar TV](https://www.youtube.com/watch?v=cl2E1qSb3uw&t=174s) (⏱️ 02:54-06:23)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=fcZPsSx-oCM&t=1656s) (⏱️ 27:36-30:31)
-- [Murat Yetkin](https://www.youtube.com/watch?v=n4k-U9_EDtk&t=113s) (⏱️ 01:53-02:36)
-- [Cigdem Toker](https://www.youtube.com/watch?v=vEmxNeHag9M&t=914s) (⏱️ 15:14-18:18)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=WrVYQVtdwa8&t=2349s) (⏱️ 39:09-40:16)
+- [Rusen Cakir](https://www.youtube.com/watch?v=DzyGErJfuIo&t=1048s) (⏱️ 17:28-22:32)
+- [Unsal Unlu](https://www.youtube.com/watch?v=GrQEMNjzyTI&t=344s) (⏱️ 05:44-08:00)
+- [Murat Yetkin](https://www.youtube.com/watch?v=6f5qk8Vp1pE&t=291s) (⏱️ 04:51-06:09)
 
 ---
 
-## 4. İhale ve kafe sektöründe tartışmalar
+## 4. Şirketlerin Ekonomik Sorunları ve Düzenlemeler
 
-- Yayında, Emre Tezmen'in tutuklu yargılanırken belediyelerden ihale aldığı iddia edildi.
-- ABB, 300 bin su sayacının alım ve montaj ihalesini açıkladı.
-- Yaklaşık maliyeti 636 milyonluk ihaleyi, 523,2 milyon lirayla Manas Enerji kazandı.
-- Bilal Erdoğan'ın ortaklığı bulunan şirketlerin kahve zinciri hazırlığında olduğu aktarıldı.
-- Fav Cafe'nin tescillendiği, Çay Saati'nin yerini Envaç markasının aldığı belirtildi.
-- Şirketlerin sermayesinin bir milyon liradan 50 milyon liraya çıkarıldığı söylendi.
-- Espresso Lab'in halka açılma ve finansman sürecinde sorunlar yaşadığı aktarıldı.
-- Konuşmacılar, siyasi bağlantılı şirketlerin büyümesinin küçük işletmelerin rekabetini zorlaştırdığını savundu.
-- Yeni Şafak, müşterilerin 300 liralık kahveye ayrıca 450 lira vale ödediğini aktardı.
-- Kafe önündeki park alanının ücretlendirildiği, müşterilerin AVM otoparkına yönlendirildiği iddia edildi.
+- Sözcü kuruluşlarındaki kayyumların şirketlerin değerini ve faaliyetlerini olumsuz etkilediği öne sürüldü.
+- Kayyum döneminde vergi, prim ve çalışan tazminatlarının ödenemediği iddia edildi.
+- Gürlek, mevcut yöneticilerin kalacağı denetim kayyumluğu sistemine geçmeyi düşündüklerini söyledi.
+- Ekonomist Başak, öneriyi olumlu bulurken TMSF'nin şirketleri yönetmekte zorlandığını savundu.
+- Reeder çalışanlarından işten çıkarılma, maaş ve tazminat ödenmemesi mesajları geldi.
+- Kızılay'da 88 kişinin işten çıkarıldığı, çalışanlara e-postayla bilgi verildiği belirtildi.
+- Şimşek, sanayicilerin sorunlarını antibiyotiğin yan etkilerine benzeterek sorumluluğun kendilerinde olduğunu söyledi.
+- Deniz Zeyrek, uygulanan ekonomi politikalarının sanayicilerin yükünü artırdığını savundu.
+- Cumhurbaşkanı kararıyla kurumlar vergisindeki bir istisna oranının sıfırlandığı aktarıldı.
+- Kararı incelemediğini belirten Başak, vergi istisnalarının vatandaşların yükünü artırdığını savundu.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Ozlem Gurses](https://www.youtube.com/watch?v=FlwAX-gkPXA&t=349s) (⏱️ 05:49-09:05)
-- [Serdar Akinan](https://www.youtube.com/watch?v=Kkz3a39GTaE&t=2485s) (⏱️ 41:25-47:24)
-- [Unsal Unlu](https://www.youtube.com/watch?v=qKm8MLh9UWs&t=2251s) (⏱️ 37:31-38:07)
+- [Ozlem Gurses](https://www.youtube.com/watch?v=KtEEReHM_uY) (⏱️ 00:00-10:02)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=WrVYQVtdwa8&t=1506s) (⏱️ 25:06-26:48)
 
 ---
 
-## 5. Yoksulluk Verileri Geçim Sıkıntısını Ortaya Koydu
+## 5. S-400’lerin Akıbeti Hakkında Açıklama Talebi
 
-- Göreli yoksulluk %13,3, yoksulluk veya sosyal dışlanma riski %27,8 olarak açıklandı.
-- Risk çocuklarda %36,8, 18-64 yaş grubunda %25, yaşlılarda %24,5 olarak ölçüldü.
-- TÜİK verilerine göre yoksulluk sınırı %47,9 artarak 178.403 liraya yükseldi.
-- Nüfusun %26,7’si iki günde bir etli öğünün masrafını karşılayamadı.
-- Yaklaşık 13,76 milyon kişi evinin ısınma ihtiyacını karşılamakta zorlandı.
-- Türkiye’de 46 milyondan fazla kişi eskiyen mobilyalarını ekonomik nedenlerle yenileyemedi.
-- Türk-İş, dört kişilik ailenin açlık sınırını 39.801 lira olarak açıkladı.
-- Türk-İş’in hesapladığı dört kişilik aile yoksulluk sınırı 129.646 liraya yükseldi.
-- Bekâr çalışanın aylık yaşam maliyeti kasımda 50.999 lira olarak hesaplandı.
-- Yeni asgari ücret, 36.521 lirayla bekâr çalışanın yaşam maliyetinin %71,6’sını karşılıyor.
+- S-400’lerin Türkiye’den çıkarıldığı iddiaları, sistemlerin akıbeti hakkında tartışma başlattı.
+- Ünsal Ünlü, sistemlerin Rusya’ya bedelsiz iade edildiği iddiasını aktardı.
+- Endonezya’nın alımdan vazgeçtiği de öne sürüldü; bu iddialar doğrulanmadı.
+- Ünlü, yetkililerin sistemlerin elden çıkarıldığını Pentagon’a bildirdiğini öne sürdü.
+- Zeyrek, Bakanlığın sistemlerin ayrıldığını açıkladığını, ancak varış noktasını paylaşmadığını aktardı.
+- Zeyrek, ödenen 2,5 milyar doların geri alınıp alınmadığını sordu.
+- Gelirin Hazine’ye aktarılıp aktarılmadığının açıklanmasını, zarar varsa sorumlulara işlem yapılmasını istedi.
+- Peskov, sistemlerin Türkiye’den çıkarılması konusunun Türk yetkililerle görüşüldüğünü söyledi.
+- Kremlin Sözcüsü, S-400’leri Rusya’ya değil, Türkiye’ye ait sistemler olarak nitelendirdi.
+- Programda, Afrika’ya askeri kargo uçuşları ve BAE’nin rolüne ilişkin haberler aktarıldı.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=fcZPsSx-oCM&t=948s) (⏱️ 15:48-17:35)
-- [Cigdem Toker](https://www.youtube.com/watch?v=vEmxNeHag9M&t=24s) (⏱️ 00:24-00:45)
-- [Unsal Unlu](https://www.youtube.com/watch?v=YMagjwoStAU&t=339s) (⏱️ 05:39-08:02)
+- [Unsal Unlu](https://www.youtube.com/watch?v=GrQEMNjzyTI&t=111s) (⏱️ 01:51-02:45)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=WrVYQVtdwa8&t=710s) (⏱️ 11:50-13:30)
 
 ---
 
-## 6. Barış Sürecinde Koordinasyon Kurulu ve Demirtaş’ın Mesajı
+## 6. Kürt Meselesindeki Süreç ve Güvenlik Tartışmaları
 
-- DEM Parti, Öcalan koordinatörlüğünde Barış ve Demokratik Toplum Koordinasyonu kurulduğunu duyurdu.
-- Kurul, 27 Aralık’ta İmralı’da toplandı; kuruluşu iki gün sonra duyuruldu.
-- Ebru Günay ve Saruhan Oluç sözcü seçildi; diğer üyeler açıklanmadı.
-- Kurulun silahsızlanma, geri dönüş ve topluma uyum çalışmalarını koordine etmesi bekleniyor.
-- Öcalan’ın resmî statüsü ve örgüt yöneticilerinin geleceği konusundaki belirsizlikler sürüyor.
-- Demirtaş, onurlu barışın yoksulluğu azaltması, demokrasiyi ve adaleti geliştirmesi gerektiğini söyledi.
-- Demirtaş’ın mesajı, silahsızlanmaya ve Kürt siyasetinin demokratik mücadelesine destek olarak değerlendirildi.
-- Girasun, Aktaş’ın eleştirilerini değerlendirirken önceki sürecin bitişinde tüm aktörleri sorumlu gördü.
-- Girasun, Kürt siyasetinin yenilenerek farklı toplumsal kesimlerle bağlarını güçlendirmesi gerektiğini savundu.
-- Girasun, 2027’de ilerleme öngördü; seçim takviminin süreci zorlaştırabileceği uyarısında bulundu.
+- Yıl sonunda kayyımların kaldırılması ve tutuklulara yönelik iyileştirmeler sınırlı kaldı.
+- Ahmet Özer görevine iade edilmedi, görevden uzaklaştırılma süresi yeniden uzatıldı.
+- Öcalan koordinatörlüğündeki kurulun İmralı’da toplandığı aktarılırken, üyelerinin tamamı kamuoyuna açıklanmadı.
+- Değerlendirmelerde kalıcı hukuki değişikliklerin gerçekleşmediği, dönüş takviminin belirsiz kaldığı belirtildi.
+- Özdağ, vatandaşlık ve yerel yönetimlerle ilgili anayasa değişikliği açıklamalarını eleştirdi.
+- Özdağ, PKK’nın silah bırakmadığını ve bölgedeki siyasi faaliyetlerini sürdürdüğünü savundu.
+- Özdağ, halkın desteklemediğini savunduğu süreci Türkiye’nin bütünlüğü açısından riskli buldu.
+- Özdağ, S-400’lerin mülkiyetten çıktığı açıklamasını eleştirerek, sistemlerin akıbetinin bilinmediğini söyledi.
+- Siper sistemlerinin S-400 kapasitesini karşılamadığını, eşdeğer savunma sistemi konmadığını savundu.
+- F-35 alımının belirsizliğine değinen Özdağ, hava savunmasının zayıfladığını ileri sürdü.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Unsal Unlu](https://www.youtube.com/watch?v=YMagjwoStAU&t=499s) (⏱️ 08:19-10:03)
-- [Onlar TV](https://www.youtube.com/watch?v=cl2E1qSb3uw&t=387s) (⏱️ 06:27-21:40)
-- [Rusen Cakir](https://www.youtube.com/watch?v=j9PLV2j7X-s&t=28s) (⏱️ 00:28-35:41)
+- [Rusen Cakir](https://www.youtube.com/watch?v=DzyGErJfuIo&t=571s) (⏱️ 09:31-16:55)
+- [Serdar Akinan](https://www.youtube.com/watch?v=uZM1n6QsWbA&t=63s) (⏱️ 01:03-11:14)
 
 ---
 
-## 7. Geçim Sıkıntısı ve Ekonomide Daralma Tartışılıyor
+## 7. Asgari Ücret Açlık Sınırının Altında Kaldı
 
-- Yorumcular, yüksek fiyatların hanelerin alım gücünü ve tüketimini düşürdüğünü belirtiyor.
-- Gürses, kuaförlerden turizme kadar birçok sektörde müşteri kaybı yaşandığını aktarıyor.
-- Programlarda sanayide işten çıkarmaların arttığı ve genç işsizliğinin yüksekliği vurgulanıyor.
-- Birçok hanenin tatil, mobilya ve düzenli et tüketiminden uzaklaştığı belirtiliyor.
-- Akyıl, özel sektörde yılbaşı maaş zamlarının yüzde 20'de kalabileceğini öngörüyor.
-- Zeyrek, elektrik ve doğalgazda yüzde 21 zam ihtimalini gündeme getiriyor.
-- Akyıl, baskılanan döviz kurundaki ani yükselişlerin fiyatları artırabileceği uyarısında bulunuyor.
-- Borsada kalıcı toparlanma için ekonomik görünümün ve denetimin iyileşmesi gerektiği belirtiliyor.
-- Akyıl, altındaki dalgalanmalarda ABD faiz beklentilerinin etkili olduğunu ifade ediyor.
-- Zeyrek, 2027'de seçim atmosferiyle emeklilere ve asgari ücrete zam bekliyor.
+- Haberdeki altyazıya göre asgari ücret 28.075 liradan 36.521 liraya yükseltildi.
+- Türk-İş'e göre 39.801 liralık açlık sınırı, asgari ücreti 3.280 lira aştı.
+- Yoksulluk sınırı 129.646, bekâr çalışanın yaşam maliyeti 51.400 lira olarak açıklandı.
+- Ünsal Ünlü, ücret artışını enflasyon ve temel giderler karşısında yetersiz buldu.
+- Yıl boyunca madenciler, öğretmenler, emekliler ve gaziler hak arama eylemleri yaptı.
+- TÜİK'e göre kasımda işsizlik 0,9 puan artarak yüzde 9,3'e yükseldi.
+- TÜİK, kasım ayında işsiz sayısını 3 milyon 352 bin olarak açıkladı.
+- Genç işsizliği yüzde 18,1'e, genç kadınlarda işsizlik ise yüzde 26,4'e yükseldi.
+- Daha kapsamlı hesaplanan geniş tanımlı işsizlik oranı yüzde 31,4 olarak açıklandı.
+- Fatih Erbakan, işsizlik ve şirket kapanışları nedeniyle ekonomik müdahale gerektiğini savundu.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Ozlem Gurses](https://www.youtube.com/watch?v=FlwAX-gkPXA&t=77s) (⏱️ 01:17-02:38)
-- [Bahar Feyzan](https://www.youtube.com/watch?v=dBrpH4yNbzE&t=2119s) (⏱️ 35:19-54:46)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=fcZPsSx-oCM&t=1522s) (⏱️ 25:22-26:35)
+- [Deniz Zeyrek](https://www.youtube.com/watch?v=WrVYQVtdwa8&t=1802s) (⏱️ 30:02-30:39)
+- [Unsal Unlu](https://www.youtube.com/watch?v=GrQEMNjzyTI&t=826s) (⏱️ 13:46-17:15)
 
 ---
 
-## 8. S-400’lerin Türkiye’den Ayrılışında Belirsizlikler Sürüyor
+## 8. Savunma Projelerinde İlerleme ve Tedarik Belirsizliği
 
-- Milli Savunma Bakanlığı, S-400 hava savunma sistemlerinin Türkiye’den ayrıldığını açıkladı.
-- Sistemlerin nereye gönderildiği, satılıp satılmadığı ve olası satış bedeli açıklanmadı.
-- Endonezya, daha önce sistemleri satın alacağı yönündeki haberleri resmen reddetmişti.
-- Haberlerde, olası satışta Rusya’nın onayı gerektiğinden alıcı seçeneklerinin sınırlı olduğu belirtildi.
-- Türkiye, 2019’da S-400 sistemlerini satın almasının ardından F-35 programından çıkarılmıştı.
-- Türkiye’nin programdaki ortak üreticiliği sona erdi, beklenen uçaklar teslim edilmedi.
-- Sistemlerin gönderilmesinin F-35 erişimini sağlayabileceği değerlendiriliyor, ancak dönüş koşulları belirsizliğini koruyor.
-- Sürecin ilerlemesi için ABD’li bakanların Kongre’ye bildirimde bulunması gerektiği aktarılıyor.
-- Yaptırımların F-16 ve KAAN uçaklarına motor teminini de etkileyebileceği belirtiliyor.
-- Haberlerde, sistemlerin gönderilme koşullarının kamuoyuna daha ayrıntılı biçimde açıklanması istendi.
-
-**Bu haberi kapsayan muhabirler:**
-
-- [Cigdem Toker](https://www.youtube.com/watch?v=vEmxNeHag9M&t=875s) (⏱️ 14:35-15:13)
-- [Murat Yetkin](https://www.youtube.com/watch?v=n4k-U9_EDtk&t=304s) (⏱️ 05:04-15:35)
-- [Inan Demirel](https://www.youtube.com/watch?v=uWExwGhUz9g&t=2708s) (⏱️ 45:08-47:07)
-
----
-
-## 9. İsmail Bayram'ın Ölümü ve Şantaj İddiaları
-
-- Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümüne ilişkin soruşturma sürüyor.
-- Eşi, Bayram'ın ölümünden önce yaklaşık üç gün şantaja uğradığını söyledi.
-- Aileden 15 milyon lira istendiği, yabancı numaralardan tehditler geldiği öne sürüldü.
-- Şantajda kullanıldığı iddia edilen görüntülerin yapay zekâyla üretilip üretilmediği araştırılıyor.
-- Okul çalışanı tutuklandı; bir öğrenci hakkında ev hapsi kararı verildi.
-- Bir kaynak, ayrıca başka bir öğrencinin de tutuklandığını bildirdi.
-- Bayram hakkındaki taciz iddiaları ve tuzak kurulduğu savı henüz doğrulanmadı.
-- Uzmanlar, kayıp telefonun, dijital cihazların, banka hesaplarının ve kamera kayıtlarının incelenmesini öneriyor.
-- UCİM, dosyayı izlediğini belirterek öğrencilerin önceki başvurularının nasıl değerlendirildiğinin araştırılmasını istedi.
-- Konuklar, masumiyet karinesi, çocukların güvenliği ve sahte görüntülere karşı hukuki korumayı vurguladı.
+- Savunma sanayii projeleri, 2026'nın olumlu gelişmeleri arasında gösterilen başlıklardan oldu.
+- KAAN'ın ilk kapsamlı test uçuşunu gerçekleştirdiği, motor tedarikinde belirsizliklerin sürdüğü aktarıldı.
+- Ümit Özdağ, yerli savaş uçağı motorunda henüz sonuç alınamadığını belirtti.
+- Özdağ, ABD'den planlanan motor tedarikinin ağır şartlarla karşılaştığını ve gerçekleşmediğini söyledi.
+- Mevcut F-16 motorlarıyla sınırlı üretim yapılabileceğini, sonraki üretimin belirsizliğini vurguladı.
+- Kızılelma, dünyadaki ilk insansız savaş uçağı örneklerinden biri olarak tanımlandı.
+- S-400'lerin gönderilmesi ve F-35'lerin geleceği hakkındaki belirsizliklerin devam ettiği belirtildi.
+- Roket, hava aracı ve gemi projelerinin savunmayı ve caydırıcılığı güçlendirdiği belirtildi.
+- Özdağ, savunma projelerinin seçim propagandası amacıyla kullanılmasına yönelik eleştirilerde bulundu.
+- Altay tankındaki motor ve üretici değişikliklerini projelerin gecikmesine örnek gösterdi.
 
 **Bu haberi kapsayan muhabirler:**
 
-- [Ozlem Gurses](https://www.youtube.com/watch?v=FlwAX-gkPXA&t=4224s) (⏱️ 70:24-94:30)
-- [Deniz Zeyrek](https://www.youtube.com/watch?v=fcZPsSx-oCM&t=1353s) (⏱️ 22:33-24:16)
-
----
-
-## 10. Gıda Ticaretinde Yeni Düzenlemeler Gündemde
-
-- Yeni hal yasası taslağının ocak ayında Meclis’e sunulması bekleniyor.
-- Cumhurbaşkanı Erdoğan, düzenleme çalışmalarının hızlandırılması ve yakından izlenmesi talimatını verdi.
-- Tüccardan tüccara satış kısıtlanarak aracıların ve fiyat farkının azaltılması hedefleniyor.
-- Hal dışındaki tüccarların marketlere, manavlara ve pazarcılara doğrudan satışının yasaklanması planlanıyor.
-- Denetim yetkisinin belediyelerden Ticaret Bakanlığı’na devredilmesi de taslak kapsamında gündemde.
-- Kayıt dışı ticaret ve stokçuluk için cezaların artırılması planlanıyor.
-- Gıda etiketlerine ilişkin yeni kuralların 1 Ocak’ta yürürlüğe girmesi bekleniyor.
-- Döner, peynir ve baklavanın içeriği etiketlerde daha açık belirtilecek.
-- Margarin tereyağı, yer fıstıklı baklava yalnızca fıstıklı diye tanıtılamayacak.
-- Yanıltıcı ifadelerle doğallık izlenimi veren görseller sınırlandırılacak, uygunsuz ürünler satılamayacak.
-
-**Bu haberi kapsayan muhabirler:**
-
-- [Unsal Unlu](https://www.youtube.com/watch?v=qKm8MLh9UWs&t=159s) (⏱️ 02:39-09:12)
-- [Inan Demirel](https://www.youtube.com/watch?v=uWExwGhUz9g&t=1920s) (⏱️ 32:00-35:56)
+- [Murat Yetkin](https://www.youtube.com/watch?v=6f5qk8Vp1pE&t=530s) (⏱️ 08:50-10:42)
+- [Serdar Akinan](https://www.youtube.com/watch?v=uZM1n6QsWbA&t=675s) (⏱️ 11:15-18:46)
 
 ---
 
